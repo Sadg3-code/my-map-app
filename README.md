@@ -54,3 +54,22 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Lisäohjeita:
+
+Tehkää .env tiedosto my-map-app kansioon ja lisätkää sen sisällöksi:
+GOOGLE_MAPS_ANDROID_API_KEY=AIzaSyA6Cj9UB3yT06XttKYeKv4WJuo6jvPHArM
+
+Sitten ajakaa yllä oleva:
+
+```bash
+npm install
+```
+
+Ja sen lisäksi android emulaattorilla:
+
+```bash
+npx expo run:android
+```
+
+
