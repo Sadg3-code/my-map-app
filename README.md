@@ -60,13 +60,13 @@ Join our community of developers creating universal apps.
 Tehkää .env tiedosto my-map-app kansioon ja lisätkää sen sisällöksi:
 GOOGLE_MAPS_ANDROID_API_KEY=AIzaSyA6Cj9UB3yT06XttKYeKv4WJuo6jvPHArM
 
-Sitten ajakaa yllä oleva:
+Sitten ajakaa alla olevat komennot bashissa:
 
 ```bash
 npm install
 ```
 
-Ja sen lisäksi android emulaattorilla:
+Ja sen lisäksi android emulaattoria käyttäessä:
 
 ```bash
 npx expo run:android
