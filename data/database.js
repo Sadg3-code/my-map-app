@@ -1,0 +1,168 @@
+import * as SQLite from "expo-sqlite";
+import ravintolat from "./data.json";
+
+//avataan teitokanta
+const dbPromise = SQLite.openDatabaseAsync("database.db");
+
+export async function initDatabase() {
+  const db = await dbPromise;
+  //luodaan ravintolat taulu
+  await db.execAsync(`
+        PRAGMA foreign_keys = OFF;
+        DROP TABLE IF EXISTS lounaat;
+        DROP TABLE IF EXISTS ravintolat;
+        PRAGMA foreign_keys = ON;
+
+        CREATE TABLE IF NOT EXISTS ravintolat (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        nimi TEXT NOT NULL,
+        osoite TEXT,
+        url TEXT,
+        koordinaatit TEXT
+        );
+    `);
+
+  //luodaan lounaat taulu
+  await db.execAsync(`
+        CREATE TABLE IF NOT EXISTS lounaat (
+        lounas_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        ravintola_id INTEGER,
+        nimi TEXT,
+        pvm TEXT,
+        lounas TEXT,
+        hinta REAL,
+        aukiolo TEXT,
+        FOREIGN KEY (ravintola_id) REFERENCES ravintolat(id)
+        );
+    `);
+
+  /**
+   * Lisätään JSON tiedot SQLITE tietokantaan.
+   */
+  await db.withTransactionAsync(async () => {
+    //poistetaan tietokannan taulujen sisältö
+    await db.runAsync("DELETE FROM lounaat");
+    await db.runAsync("DELETE FROM ravintolat");
+
+    //lisätään kukin ravintola erikseen. Tiedot: ravintolan nimi, Ravintolan osoite, Ravintolan oma Url osoite, ja sen koordinaatit
+    for (const ravintola of ravintolat) {
+      //tallennetaan luotu alkio result muuttujaan jotta voidaan ottaa ravintolan uniikki id talteen luonaiden tietokantaan
+      //sqlitessä siis voi näköjään tehdä itestään uniikit id:t alkioille.
+      const result = await db.runAsync(
+        `INSERT OR REPLACE INTO ravintolat
+                (nimi, osoite, url, koordinaatit)
+                VALUES (?, ?, ?, ?)`,
+        ravintola.RestaurantName,
+        ravintola.osoite ?? null,
+        ravintola.RestaurantUrl ?? null,
+        ravintola.koordinaatit ?? null,
+      );
+
+      //haetaan juuri tehdyn ravintolan id
+      const ravintolaId = result.lastInsertRowId;
+
+      //käydään jokaisen ravintolan alla olevat päiväkohtaiset ruokat läpi
+      for (const paiva of ravintola.MenusForDays ?? []) {
+        for (const ruoka of paiva.SetMenus) {
+          //haetaan ruokan nimi, hinta ja lounas
+          // ?? null, koska ruokan nimi, hinta ja lounas ovat voi olla tyhjiä
+          const nimi = ruoka.Name ?? null;
+          const hinta = ruoka.Price ?? null;
+          //ruoka.Components on lista JSON tietokannassa joten tehdään siitä tässävaiheessa vain yksi merkkijono jotta saadaan laitettua se tietokantaan
+          const lounas = ruoka.Components?.join(", ") ?? null;
+
+          await db.runAsync(
+            `INSERT INTO lounaat
+                    (ravintola_id, nimi, pvm, lounas, hinta, aukiolo)
+                    VALUES (?, ?, ?, ?, ?, ?)`,
+            ravintolaId,
+            nimi,
+            paiva.Date ?? null,
+            lounas,
+            hinta,
+            paiva.LunchTime ?? null,
+          );
+        }
+      }
+    }
+  });
+}
+
+/**
+ * Palauttaa SQL-tietokannasta listan ravintoloista
+ * esimerkkidata (listan yksi alkio):
+ * {"id": 14,
+ *  "koordinaatit": null,
+ *  "nimi": "Bistro Mattilanniemi",
+ *  "osoite": null,
+ *  "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/muut-avoimet-ravintolat/kaupungit/jyvaskyla/bistro-mattilanniemi/"
+ * }
+ */
+export async function getRavintolat() {
+  const db = await dbPromise;
+
+  return db.getAllAsync("SELECT * FROM ravintolat ORDER BY nimi ASC");
+}
+
+/**
+ * palauttaa kaikki listassa olevat lounaat. voidaan identifioida ravaintolan id:n avulla.
+ * esimerkkidata (listan yksi alkio):
+ * {"aukiolo": "10:45–16:00",
+ *  "hinta": null,
+ *  "lounas": "Liha-makaronilaatikkoa (G, M) (M, G, KELA), Igorin kanaa (maidoton) (M, G, KELA)",
+ *  "lounas_id": 39,
+ *  "nimi": "Gluteeniton lounas 1",
+ *  "pvm": "2026-10-14T00:00:00+00:00",
+ *  "ravintola_id": 2,
+ *  "ravintolan_nimi": "Ravintola Ilokivi"
+ * }
+ */
+export async function getLounaat() {
+  const db = await dbPromise;
+
+  return db.getAllAsync(`
+    SELECT
+      lounaat.*,
+      ravintolat.nimi AS ravintolan_nimi
+    FROM lounaat
+    JOIN ravintolat
+      ON ravintolat.id = lounaat.ravintola_id
+    ORDER BY lounaat.pvm
+  `);
+}
+
+/**
+KÄYTTÖ:
+
+//importataan data tiedostosta
+import { getLounaat, getRavintolat, initDatabase } from "../../data/database"; //polku pitää vaihtaa oikeaksi!!!
+
+export default function DataBaseTesti() {
+  useEffect(() => {
+    async function testi() { //async funktio, jotta voidaan käyttää await 
+      try { //try catch, jotta sain virheet näkymään
+        await initDatabase();
+
+        const ravintolat = await getRavintolat();
+        const lounaat = await getLounaat();
+
+        console.log("Tietokanta toimii");
+        console.log("Ravintoloita:", ravintolat.length);
+        console.log(ravintolat);
+
+        console.log("Lounaat listattuna: ", lounaat);
+      } catch (error) {
+        console.error("Tietokantavirhe:", error);
+      }
+    }
+
+    testi();
+  }, []); // [] tarkoittaa, että useEffect:n sisällä suoritetaan vain ensimmäisen renderöinnin jälkeen eikä uudestaan
+
+  return (
+    <View>
+    </View>
+  );
+}
+
+ */
