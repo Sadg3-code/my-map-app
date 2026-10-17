@@ -1,9 +1,14 @@
-import { Platform, ScrollView, Text, View } from "react-native";
+import { Platform } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { Collapsible } from "@/components/ui/collapsible";
+import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 import items from "../../data/data.json";
+
+import * as mod from "@/components/collapsible-list";
+console.log(Object.keys(mod));
+
+
 
 export default function ListPage() {
   const safeAreaInsets = useSafeAreaInsets();
@@ -11,6 +16,7 @@ export default function ListPage() {
     ...safeAreaInsets,
     bottom: safeAreaInsets.bottom + BottomTabInset + Spacing.three,
   };
+
   const contentPlatformStyle = Platform.select({
     android: {
       paddingTop: insets.top,
@@ -25,17 +31,10 @@ export default function ListPage() {
   });
 
   return (
-    <ScrollView
+    <CollapsibleList
+      data={items}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
-    >
-      <View>
-        {items.map((item) => (
-          <Collapsible title={item.RestaurantName}>
-            <Text>{item.RestaurantUrl}</Text>
-          </Collapsible>
-        ))}
-      </View>
-    </ScrollView>
+    />
   );
 }
