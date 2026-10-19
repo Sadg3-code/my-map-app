@@ -72,4 +72,8 @@ Ja sen lisäksi android emulaattoria käyttäessä:
 npx expo run:android
 ```
 
+Databasen toimintaan tarvitsee ajaa:
 
+```bash
+npx expo install expo-sqlite
+```
