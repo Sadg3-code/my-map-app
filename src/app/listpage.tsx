@@ -8,10 +8,12 @@ import items from "../../data/data.json";
 import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
 
+import { useLocalSearchParams } from "expo-router";
 
 
 export default function ListPage() {
   const safeAreaInsets = useSafeAreaInsets();
+  const { open } = useLocalSearchParams<{ open?: string }>();
   const insets = {
     ...safeAreaInsets,
     bottom: safeAreaInsets.bottom + BottomTabInset + Spacing.three,
@@ -33,6 +35,7 @@ export default function ListPage() {
   return (
     <CollapsibleList
       data={items}
+      openName={open}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
     />
