@@ -1,11 +1,11 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
-    FlatList,
-    FlatListProps,
-    Linking,
-    Pressable,
-    StyleSheet,
-    View,
+  FlatList,
+  FlatListProps,
+  Linking,
+  Pressable,
+  StyleSheet,
+  View,
 } from "react-native";
 
 import { ThemedText } from "@/components/themed-text";
@@ -59,15 +59,28 @@ function RestaurantRow({ item, expanded, onToggle }: RowProps) {
 }
 
 type Props = Omit<
-  FlatListProps<Restaurant>,
-  "renderItem" | "keyExtractor"
->;
+FlatListProps<Restaurant>, "renderItem" | "keyExtractor"
+> & {
+  openName?: string;
+};
 
 const getKey = (item: Restaurant) => item.RestaurantUrl ?? item.RestaurantName;
 
-export function CollapsibleList(props: Props) {
+export function CollapsibleList({openName, ...props}: Props) {
     const [expandedKey, setExpandedKey] = useState<string | null>(null);
-    
+    const listRef = useRef<FlatList<Restaurant>>(null);
+
+    useEffect(() => {
+    if (!openName || !props.data) return;
+    const list = Array.from(props.data);
+    const index = list.findIndex((r) => r.RestaurantName === openName);
+    if (index === -1) return;
+
+    setExpandedKey(getKey(list[index]));
+    listRef.current?.scrollToIndex({ index, animated: true });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [openName]);
+
   return (
     <FlatList
       ItemSeparatorComponent={() => <View style={styles.separator} />}
@@ -84,6 +97,12 @@ export function CollapsibleList(props: Props) {
             }
           />
         );
+      }}
+      ref={listRef}
+      onScrollToIndexFailed={({ index }) => {
+        setTimeout(() => {
+          listRef.current?.scrollToIndex({ index, animated: true });
+        }, 300);
       }}
       {...props}
     />
