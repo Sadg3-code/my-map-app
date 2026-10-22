@@ -3,6 +3,8 @@
     "RestaurantName": "Ravintola Piato",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
     "PriceHeader": null,
+    "osoite": "Mattilanniemi 2, 40100 Jyväskylä",
+    "koordinaatit": "62.2323, 25.7369",
     "Footer": "Piaton salaatti- ja keittobuffet löytyy kahvilan edustalta. Keitto- ja salaattilounaan voi maksaa kahvilan kassalle. Keittolounas klo 10.30-14.00",
     "MenusForDays": [
       {
@@ -138,6 +140,8 @@
     "RestaurantName": "Ravintola Ilokivi",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
     "PriceHeader": null,
+    "osoite": "Keskussairaalantie 2, 40600 Jyväskylä",
+    "koordinaatit": "62.2372, 25.7279",
     "Footer": null,
     "MenusForDays": [
       {
@@ -378,6 +382,8 @@
     "RestaurantName": "Kahvila Syke",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-syke/",
     "PriceHeader": null,
+    "osoite": "Keskussairaalantie 4, 40600 Jyväskylä",
+    "koordinaatit": "62.2367, 25.7253",
     "Footer": null,
     "MenusForDays": [
       {
@@ -469,6 +475,8 @@
     "RestaurantName": "Ravintola Tilia",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
     "PriceHeader": null,
+    "osoite": "Seminaarinkatu 15, 40100 Jyväskylä",
+    "koordinaatit": "62.2368, 25.7335",
     "Footer": null,
     "MenusForDays": [
       {
@@ -543,6 +551,8 @@
     "RestaurantName": "Kahvila Belvedere",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-belvedere/",
     "PriceHeader": null,
+    "osoite": "Keskussairaalantie 4, 40620 Jyväskylä",
+    "koordinaatit": "62.2369, 25.7281",
     "Footer": null,
     "MenusForDays": [
       {
@@ -600,6 +610,8 @@
     "RestaurantName": "Ravintola Lozzi",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
     "PriceHeader": null,
+    "osoite": "Keskussairaalantie 4, 40620 Jyväskylä",
+    "koordinaatit": "62.2369, 25.7281",
     "Footer": null,
     "MenusForDays": [
       {
@@ -671,6 +683,8 @@
     "RestaurantName": "Ravintola Uno",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/",
     "PriceHeader": null,
+    "osoite": "Alvar Aallon katu 9, 40600 Jyväskylä",
+    "koordinaatit": "62.2343, 25.7322",
     "Footer": null,
     "MenusForDays": [
       {
@@ -761,6 +775,8 @@
     "RestaurantName": "Henkilöstöravintola Kvarkki",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/ylistonrinne/kahvila-kvarkki/",
     "PriceHeader": null,
+    "osoite": "Survontie 9, 40500 Jyväskylä",
+    "koordinaatit": "62.2319, 25.7388",
     "Footer": null,
     "MenusForDays": [
       {
@@ -813,6 +829,8 @@
     "RestaurantName": "Ravintola Ylistö",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
     "PriceHeader": null,
+    "osoite": "Survontie 9, 40500 Jyväskylä",
+    "koordinaatit": "62.2323, 25.7397",
     "Footer": null,
     "MenusForDays": [
       {
@@ -904,6 +922,8 @@
     "RestaurantName": "Ravintola Rentukka",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
     "PriceHeader": null,
+    "osoite": "Taitoniekantie 9, 40740 Jyväskylä",
+    "koordinaatit": "62.2536, 25.7063",
     "Footer": null,
     "MenusForDays": [
       {
@@ -1092,6 +1112,8 @@
     "RestaurantName": "Normaalikoulu",
     "RestaurantUrl": "https://www.semma.fi/ravintolat/muut/normaalikoulu/",
     "PriceHeader": null,
+    "osoite": "Pitkäkatu 8, 40700 Jyväskylä",
+    "koordinaatit": "62.2389, 25.7236",
     "Footer": null,
     "MenusForDays": [
       {
@@ -1152,286 +1174,8 @@
     "RestaurantName": "Jyväskylä YO, kirjasto Lähde, Ravintola Taide ja kahvila Tiede",
     "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/jyvaskyla/taide/",
     "PriceHeader": null,
-    "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
-    "MenusForDays": [
-      {
-        "Date": "2026-10-08T00:00:00+00:00",
-        "LunchTime": "10:30–18:00",
-        "SetMenus": [
-          {
-            "SortOrder": 5,
-            "Name": "Teemalounas Ranska, tule maistamaan",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Broilerkeittoa à la Provencale (A, L, M, VS)",
-              "Krutonkeja (A, L, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 6,
-            "Name": "Teemalounas Ranska, tule maistamaan",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Burgundinpataa (A, G, L, M, VS)",
-              "Perunamuusia (*, A, G, ILM, L)"
-            ]
-          },
-          {
-            "SortOrder": 7,
-            "Name": "Teemalounas Ranska, tule maistamaan. Erikoisannos grillistä klo 15.00 saakka",
-            "Price": "Opiskelija 4,82€ / Jatko-opiskelija 7,96€ / Henkilökunta / Vierailija 8,49€    ",
-            "Components": [
-              "Turskafileetä tomaatti-sipulikastikkeessa (A, G, L, M, VS)",
-              "Perunamuusia (*, A, G, ILM, L)",
-              "Grillattuja kasviksia (G, L, M, Veg, VS)"
-            ]
-          },
-          {
-            "SortOrder": 9,
-            "Name": "Teemalounas Ranska, tule maistamaan",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Ratatouillea ja soijapapua (*, A, G, ILM, L, M, Veg, VS)",
-              "Riisiä (G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 10,
-            "Name": "Teemalounas Ranska, tule maistamaan",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Sipulikeittoa, krutonkeja ja juustoa\n (*, A, ILM, L)"
-            ]
-          },
-          {
-            "SortOrder": 14,
-            "Name": "Teemalounas Ranska, tule maistamaan",
-            "Price": "Opiskelija / Jatko-opiskelija / Henkilökunta / Vierailija 1,20€",
-            "Components": []
-          },
-          {
-            "SortOrder": 32,
-            "Name": "Wicked Rabbit kahvila Tieteessä klo 11.00- 13.30  ",
-            "Price": "Opiskelija 5,50€ / Jatko-opiskelija 8,51€ / Henkilökunta / Vierailija 9,70€",
-            "Components": [
-              "Sipulikeittoa ja krutonkeja (*, A, ILM, L, M, Veg)",
-              "Paahdettuja siemeniä (G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 34,
-            "Name": null,
-            "Price": null,
-            "Components": [
-              "Pinsa, kurpitsaa ja vegaanista Ndujaa (A, L, M, Veg, VS)"
-            ]
-          },
-          {
-            "SortOrder": 35,
-            "Name": null,
-            "Price": null,
-            "Components": [
-              "Puolukkavispipuuroa (A, L, M, Veg)",
-              "Vegaanista vaniljakastiketta (A, G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 36,
-            "Name": null,
-            "Price": null,
-            "Components": [
-              "Caesarsalaattia (A, G, L, M, Veg, VS)",
-              "Kauden kasvis (G, L, M, Veg)",
-              "Kauden hedelmä (G, L, M, Veg)",
-              "Chili-mangochutneyta (G, L, M, Veg)",
-              "Marinoitua kurkkua (G, L, M, Veg)",
-              "Porkkana-inkiväärishotti (G, L, M, Veg)",
-              "Basilikamarinoituja kirsikkatomaatteja (G, L, M, Veg)",
-              "Yrtti-valkosipulimaustettuja linssejä (G, ILM, L, M, Veg, VS)",
-              "Marinoidut kalamataoliivit (A, G, L, M, Veg, VS)"
-            ]
-          },
-          {
-            "SortOrder": 37,
-            "Name": null,
-            "Price": null,
-            "Components": ["Grillattuja kasviksia (G, L, M, Veg, VS)"]
-          },
-          {
-            "SortOrder": 43,
-            "Name": null,
-            "Price": null,
-            "Components": ["Paahdettua sipulia ja kesäkurpitsaa (G, L, M, Veg)"]
-          }
-        ]
-      },
-      {
-        "Date": "2026-10-09T00:00:00+00:00",
-        "LunchTime": "10:30–18:00",
-        "SetMenus": [
-          {
-            "SortOrder": 24,
-            "Name": "Keitto tarjolla klo 15.00 saakka",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": ["Yrttistä porkkanasosekeittoa\n (*, A, G, ILM, L)"]
-          },
-          {
-            "SortOrder": 25,
-            "Name": "Lounas",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Punajuuri falafelpihvejä (G, ILM, L, M, Veg)",
-              "Kukkakaali-tzatzikia (A, G, ILM, L, M, Veg, VS)",
-              "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 26,
-            "Name": "Lounas",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Broileria teriyakikastikkeessa (*, A, G, ILM, L, M, VS)",
-              "Tummaa riisiä (*, G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 27,
-            "Name": "Lounas",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Rapeita kalapyöryköitä (*, A, G, ILM, L)",
-              "Tartarjogurttia\n (*, A, G, L)",
-              "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 29,
-            "Name": "Jälkiruoka",
-            "Price": "Opiskelija / Jatko-opiskelija / Henkilökunta / Vierailija 1,20€",
-            "Components": ["Limeposset (A, G, L)"]
-          },
-          {
-            "SortOrder": 30,
-            "Name": "Popup kitchen",
-            "Price": "Opiskelija 4,82€ / Jatko-opiskelija 7,96€ / Henkilökunta / Vierailija 8,49€",
-            "Components": [
-              "Pannupizza, paahdettua kukkakaalia, pestoa ja cashewpähkinää\n (A, ILM, L)",
-              "Karamellisoitua bataattia (G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 32,
-            "Name": "Wicked Rabbit kahvila Tieteessä klo 11.00- 13.30  ",
-            "Price": "Opiskelija 5,50€ / Jatko-opiskelija 8,51€ / Henkilökunta / Vierailija 9,70€",
-            "Components": [
-              "Yrttistä porkkanasosekeittoa\n (*, A, G, ILM, L)",
-              "Paahdettuja siemeniä (G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 34,
-            "Name": null,
-            "Price": null,
-            "Components": [
-              "Vehnätortillaa (A, L, M, Veg)",
-              "Maissipaneroitua tofua - Taco Fried Tofu (A, G, ILM, L, M, Veg)",
-              "Guacamolea (G, L, M, Veg, VS)",
-              "Korianterigurttia (A, G, L, M, Veg)",
-              "Limellä ja oreganolla maustettua riisiä (A, G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 35,
-            "Name": null,
-            "Price": null,
-            "Components": ["Limeposset (A, G, L)"]
-          },
-          {
-            "SortOrder": 36,
-            "Name": null,
-            "Price": null,
-            "Components": [
-              "Caesarsalaattia (A, G, L, M, Veg, VS)",
-              "Seesamilla ja harissalla maustettua kukkakaalisalaattia (A, G, L, VS)",
-              "Risoni-pastaa ja kesäkurpitsaa (A, L, M, Veg, VS)",
-              "Harissalla maustettuja belugalinsseja & valkopapuja (A, L, M, Veg, VS)",
-              "Kauden kasvis (G, L, M, Veg)",
-              "Kauden hedelmä (G, L, M, Veg)",
-              "Chili-mangochutneyta (G, L, M, Veg)",
-              "Marinoitua kurkkua (G, L, M, Veg)",
-              "Hummusta (*, A, G, L, M, Veg, VS)",
-              "Vinaigrettea (G, L, M, Veg)",
-              "Porkkana-inkiväärishotti (G, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 37,
-            "Name": null,
-            "Price": null,
-            "Components": ["Karamellisoitua bataattia (G, L, M, Veg)"]
-          },
-          {
-            "SortOrder": 43,
-            "Name": null,
-            "Price": null,
-            "Components": ["Satokauden kasviksia (G, L, M, Veg)"]
-          }
-        ]
-      },
-      {
-        "Date": "2026-10-10T00:00:00+00:00",
-        "LunchTime": "11:00–15:30",
-        "SetMenus": [
-          {
-            "SortOrder": 25,
-            "Name": "Lounas",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Kanaton kukkakaali-punajuurigratiini ja paahdettuja siemeniä\n (*, A, G, ILM, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 26,
-            "Name": "Lounas",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": ["Makkarakeittoa (*, A, G, L, M)"]
-          },
-          {
-            "SortOrder": 27,
-            "Name": "Lounas",
-            "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "Components": [
-              "Broilerinugetteja (A, L, M)",
-              "Currymajoneesia (A, G, L, M)",
-              "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-            ]
-          },
-          {
-            "SortOrder": 29,
-            "Name": "Jälkiruoka",
-            "Price": "Opiskelija / Jatko-opiskelija / Henkilökunta / Vierailija 1,20€",
-            "Components": ["Mustaherukkamoussea\n (A, G, L, M, Veg)"]
-          },
-          {
-            "SortOrder": 43,
-            "Name": null,
-            "Price": null,
-            "Components": ["Satokauden kasviksia (G, L, M, Veg)"]
-          }
-        ]
-      },
-      {
-        "Date": "2026-10-11T00:00:00+00:00",
-        "LunchTime": null,
-        "SetMenus": []
-      }
-    ],
-    "ErrorText": null
-  },
-  {
-    "RestaurantName": "Jyväskylä YO, kirjasto Lähde, Ravintola Taide ja kahvila Tiede",
-    "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/jyvaskyla/taide/",
-    "PriceHeader": null,
+    "osoite": "Seminaarinkatu 15 B, 40100 Jyväskylä",
+    "koordinaatit": "62.2372, 25.7339",
     "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
     "MenusForDays": [
       {
@@ -1712,6 +1456,8 @@
     "RestaurantName": "Bistro Mattilanniemi",
     "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/muut-avoimet-ravintolat/kaupungit/jyvaskyla/bistro-mattilanniemi/",
     "PriceHeader": null,
+    "osoite": "Mattilanniemi 6, 40100 Jyväskylä",
+    "koordinaatit": "62.2335, 25.7363",
     "Footer": "OPISKELIJARUOKAILU ON KESÄTAUOLLA 23.8. asti.\nOpiskelijaruokailu starttaa jälleen 24.8.2026 klo 11.30-13.00\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa.\nHenkilökuntamme antaa lisätietoja kysyttäessä. Kiitos ymmärryksestänne!",
     "MenusForDays": [
       {
