@@ -14,7 +14,6 @@ urls = [
     "https://www.semma.fi/menuapi/feed/json?costNumber=1416&language=fi",
     "https://www.semma.fi/menuapi/feed/json?costNumber=1411&language=fi",
     "https://www.compass-group.fi/menuapi/feed/json?costNumber=0301&language=fi",
-    "https://www.compass-group.fi/menuapi/feed/json?costNumber=0301&language=fi",
     "https://www.compass-group.fi/menuapi/feed/json?costNumber=3081&language=fi"
 ]
 
