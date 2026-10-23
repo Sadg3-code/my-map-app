@@ -123,6 +123,16 @@ export async function getLounaat() {
   return db.getAllAsync(`SELECT * FROM lounaat`);
 }
 
+export async function getRavintolanLounaat(ravintolaId) {
+  const db = await dbPromise;
+
+  return db.getAllAsync(`
+    SELECT * FROM lounaat 
+    WHERE ravintola_id = ?`, 
+    [ravintolaId]
+  );
+}
+
 /**
 KÄYTTÖ:
 
