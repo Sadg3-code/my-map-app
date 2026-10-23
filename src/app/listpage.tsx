@@ -5,13 +5,6 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
-<<<<<<< HEAD
-import * as mod from "@/components/collapsible-list";
-console.log(Object.keys(mod));
-
-
-import { getLounaat, getRavintolat, initDatabase } from "../../data/database";
-=======
 import { getRavintolat, initDatabase } from "../../data/database";
 
 import * as mod from "@/components/collapsible-list";
