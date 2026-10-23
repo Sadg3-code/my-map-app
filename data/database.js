@@ -120,15 +120,7 @@ export async function getRavintolat() {
 export async function getLounaat() {
   const db = await dbPromise;
 
-  return db.getAllAsync(`
-    SELECT
-      lounaat.*,
-      ravintolat.nimi AS ravintolan_nimi
-    FROM lounaat
-    JOIN ravintolat
-      ON ravintolat.id = lounaat.ravintola_id
-    ORDER BY lounaat.pvm
-  `);
+  return db.getAllAsync(`SELECT * FROM lounaat`);
 }
 
 /**
