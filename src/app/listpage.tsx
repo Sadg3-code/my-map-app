@@ -11,7 +11,6 @@ import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
 
 import { useLocalSearchParams } from "expo-router";
->>>>>>> d369961a64724458e100e1462d0ca923218e061c
 
 export default function ListPage() {
   /**type Ravintola = {
