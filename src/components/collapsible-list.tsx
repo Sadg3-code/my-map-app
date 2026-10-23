@@ -13,12 +13,14 @@ import {
 import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { Spacing } from "@/constants/theme";
+import { RestaurantMenu } from "@/components/restaurant-menu";
 
 
 export type Restaurant = {
   RestaurantName: string;
   RestaurantUrl: string;
   OpeningHours?: string; 
+  Lounaat?: any[];
 };
 
 
@@ -54,16 +56,21 @@ function RestaurantRow({ item, expanded, onToggle }: RowProps) {
 
 
       {expanded && (
+        <View style={styles.details}>
         <Pressable
           onPress={() => Linking.openURL(item.RestaurantUrl)}
           style={styles.details}
         >
           <ThemedText style={styles.link}>{item.RestaurantUrl}</ThemedText>
         </Pressable>
+
+        <RestaurantMenu lounaat={item.Lounaat ?? []} />
+        </View>
       )}
     </ThemedView>
   );
 }
+
 
 
 type Props = Omit<
