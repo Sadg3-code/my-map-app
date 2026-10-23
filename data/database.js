@@ -15,10 +15,10 @@ export async function initDatabase() {
 
         CREATE TABLE IF NOT EXISTS ravintolat (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
-        nimi TEXT NOT NULL,
+        RestaurantName TEXT NOT NULL,
         osoite TEXT,
-        url TEXT,
-        koordinaatit TEXT
+        RestaurantUrl TEXT,
+        koordinaatit TEXTni
         );
     `);
 
@@ -50,7 +50,7 @@ export async function initDatabase() {
       //sqlitessä siis voi näköjään tehdä itestään uniikit id:t alkioille.
       const result = await db.runAsync(
         `INSERT OR REPLACE INTO ravintolat
-                (nimi, osoite, url, koordinaatit)
+                (RestaurantName, osoite, RestaurantUrl, koordinaatit)
                 VALUES (?, ?, ?, ?)`,
         ravintola.RestaurantName,
         ravintola.osoite ?? null,
@@ -93,15 +93,15 @@ export async function initDatabase() {
  * esimerkkidata (listan yksi alkio):
  * {"id": 14,
  *  "koordinaatit": null,
- *  "nimi": "Bistro Mattilanniemi",
+ *  "RestaurantName": "Bistro Mattilanniemi",
  *  "osoite": null,
- *  "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/muut-avoimet-ravintolat/kaupungit/jyvaskyla/bistro-mattilanniemi/"
+ *  "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/muut-avoimet-ravintolat/kaupungit/jyvaskyla/bistro-mattilanniemi/"
  * }
  */
 export async function getRavintolat() {
   const db = await dbPromise;
 
-  return db.getAllAsync("SELECT * FROM ravintolat ORDER BY nimi ASC");
+  return db.getAllAsync("SELECT * FROM ravintolat ORDER BY RestaurantName ASC");
 }
 
 /**
