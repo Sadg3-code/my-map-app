@@ -71,7 +71,9 @@ export function CollapsibleList({openName, ...props}: Props) {
     const listRef = useRef<FlatList<Restaurant>>(null);
 
     useEffect(() => {
-    if (!openName || !props.data) return;
+    if (!openName || !props.data) {
+      return;
+    }
     const list = Array.from(props.data);
     const index = list.findIndex((r) => r.RestaurantName === openName);
     if (index === -1) return;
