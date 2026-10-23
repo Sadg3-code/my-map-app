@@ -1,22 +1,27 @@
 import { useEffect, useState } from "react";
-import { Platform, ScrollView, Text, View } from "react-native";
+import { Platform } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { Collapsible } from "@/components/ui/collapsible";
+import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
-import { getLounaat, getRavintolat, initDatabase } from "../../data/database";
+import { getRavintolat, initDatabase } from "../../data/database";
+
+import * as mod from "@/components/collapsible-list";
+console.log(Object.keys(mod));
+
+import { useLocalSearchParams } from "expo-router";
 
 export default function ListPage() {
-  type Ravintola = {
+  /**type Ravintola = {
     id: number;
     koordinaatit: string;
     osoite: string;
     nimi: string;
     url: string;
-  };
+  };*/
 
-  const [ravintolat, setRavintolat] = useState<Ravintola[]>([]);
+  const [ravintolat, setRavintolat] = useState<any[]>([]);
 
   useEffect(() => {
     async function data() {
@@ -28,13 +33,13 @@ export default function ListPage() {
         const ravintolat = await getRavintolat();
         setRavintolat(ravintolat);
 
-        const lounaat = await getLounaat();
+        //const lounaat = await getLounaat();
 
-        console.log("Tietokanta toimii");
-        console.log("Ravintoloita:", ravintolat.length);
-        console.log(ravintolat);
+        //console.log("Tietokanta toimii");
+        //console.log("Ravintoloita:", ravintolat.length);
+        //console.log(ravintolat);
 
-        console.log("Lounaat listattuna: ", lounaat);
+        //console.log("Lounaat listattuna: ", lounaat);
       } catch (error) {
         console.error("Tietokantavirhe:", error);
       }
@@ -44,6 +49,7 @@ export default function ListPage() {
   }, []);
 
   const safeAreaInsets = useSafeAreaInsets();
+  const { open } = useLocalSearchParams<{ open?: string }>();
   const insets = {
     ...safeAreaInsets,
     bottom: safeAreaInsets.bottom + BottomTabInset + Spacing.three,
@@ -62,19 +68,11 @@ export default function ListPage() {
   });
 
   return (
-    <ScrollView
+    <CollapsibleList
+      data={ravintolat}
+      openName={open}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
-    >
-      <View>
-        {ravintolat.map((item) => (
-          <Collapsible title={item.nimi}>
-            <Text>{item.url}</Text>
-            <Text>{item.osoite}</Text>
-            <Text>{item.koordinaatit}</Text>
-          </Collapsible>
-        ))}
-      </View>
-    </ScrollView>
+    />
   );
 }
