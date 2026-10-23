@@ -1,3 +1,4 @@
+import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
   FlatList,
@@ -8,9 +9,11 @@ import {
   View,
 } from "react-native";
 
+
 import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { Spacing } from "@/constants/theme";
+
 
 export type Restaurant = {
   RestaurantName: string;
@@ -18,8 +21,10 @@ export type Restaurant = {
   OpeningHours?: string; 
 };
 
-// Placeholder 
-const PLACEHOLDER_HOURS = "10.00–14.00";
+
+
+const router = useRouter();
+
 
 type RowProps = {
   item: Restaurant;
@@ -27,24 +32,26 @@ type RowProps = {
   onToggle: () => void;
 };
 
+
 function RestaurantRow({ item, expanded, onToggle }: RowProps) {
-   return (
-  
-    <ThemedView style={styles.row}>
-      <Pressable
-        onPress={onToggle}
-        accessibilityRole="button"
-        accessibilityState={{ expanded }}
-        style={styles.header}
-      >
-        <View style={styles.headerText}>
-          <ThemedText style={styles.name}>{item.RestaurantName}</ThemedText>
+ return (
+ 
+  <ThemedView style={styles.row}>
+   <Pressable
+    onPress={onToggle}
+    accessibilityRole="button"
+    accessibilityState={{ expanded }}
+    style={styles.header}
+   >
+    <View style={styles.headerText}>
+     <ThemedText style={styles.name}>{item.RestaurantName}</ThemedText>
           <ThemedText style={styles.hours}>
-            Open {item.OpeningHours ?? PLACEHOLDER_HOURS}
+          {item.OpeningHours ? `Open ${item.OpeningHours}` : ""}
           </ThemedText>
         </View>
         <ThemedText style={styles.chevron}>{expanded ? "▾" : "▸"}</ThemedText>
       </Pressable>
+
 
       {expanded && (
         <Pressable
@@ -58,30 +65,37 @@ function RestaurantRow({ item, expanded, onToggle }: RowProps) {
   );
 }
 
+
 type Props = Omit<
 FlatListProps<Restaurant>, "renderItem" | "keyExtractor"
 > & {
   openName?: string;
 };
 
-const getKey = (item: Restaurant) => item.RestaurantUrl ?? item.RestaurantName;
+
+const getKey = (item: Restaurant) => item.RestaurantName ?? item.RestaurantUrl;
+
 
 export function CollapsibleList({openName, ...props}: Props) {
     const [expandedKey, setExpandedKey] = useState<string | null>(null);
     const listRef = useRef<FlatList<Restaurant>>(null);
 
+
     useEffect(() => {
-    if (!openName || !props.data) {
-      return;
-    }
+    if (!openName || !props.data) return;
     const list = Array.from(props.data);
     const index = list.findIndex((r) => r.RestaurantName === openName);
     if (index === -1) return;
 
+
     setExpandedKey(getKey(list[index]));
     listRef.current?.scrollToIndex({ index, animated: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [openName]);
+    router.setParams({ open: undefined });
+
+
+  }, [openName, props.data]);
+
 
   return (
     <FlatList
@@ -110,6 +124,7 @@ export function CollapsibleList({openName, ...props}: Props) {
     />
   );
 }
+
 
 const styles = StyleSheet.create({
   row: {

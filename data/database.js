@@ -132,6 +132,14 @@ export async function getRavintolanLounaat(ravintolaId) {
     [ravintolaId]
   );
 }
+export async function getAukiolot() {
+  const db = await dbPromise;
+   return db.getAllAsync(`
+    SELECT DISTINCT ravintola_id, pvm, aukiolo
+    FROM lounaat
+    WHERE aukiolo IS NOT NULL
+   `);
+}
 
 /**
 KÄYTTÖ:
