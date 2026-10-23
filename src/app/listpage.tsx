@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
-import { getAukiolot, getRavintolat } from "../../data/database";
+import { getAukiolot, getRavintolat , getLounaat} from "../../data/database";
 
 import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
@@ -13,7 +13,7 @@ console.log(Object.keys(mod));
 import { useLocalSearchParams } from "expo-router";
 
 export default function ListPage() {
-  /**type Ravintola = {
+  /**type Ravintola = { 
     id: number;
     koordinaatit: string;
     osoite: string;
@@ -33,9 +33,10 @@ export default function ListPage() {
 useEffect(() => {
   async function data() {
     try {
-      const [rows, aukiolot] = await Promise.all([
+      const [rows, aukiolot, lounaat] = await Promise.all([
         getRavintolat(),
         getAukiolot(),
+        getLounaat(),
       ]);
 
 
@@ -50,11 +51,19 @@ useEffect(() => {
         }
       }
 
+      const lounaatById = new Map<number, any[]>();
+      for (const l of lounaat as any[]) {
+        const list = lounaatById.get(l.ravintola_id) ?? [];
+         list.push(l);
+         lounaatById.set(l.ravintola_id, list);
+       }
+
 
       setRavintolat(
         (rows as any[]).map((r) => ({
           ...r,
           OpeningHours: hoursById.get(r.id), // undefined if none for today
+          Lounaat: lounaatById.get(r.id) ?? [],
         })),
       );
 
