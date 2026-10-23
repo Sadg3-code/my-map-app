@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
-import { getRavintolat, initDatabase } from "../../data/database";
+import { getAukiolot, getRavintolat } from "../../data/database";
 
 import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
@@ -23,30 +23,59 @@ export default function ListPage() {
 
   const [ravintolat, setRavintolat] = useState<any[]>([]);
 
-  useEffect(() => {
-    async function data() {
-      //async funktio, jotta voidaan käyttää await
-      try {
-        //try catch, jotta sain virheet näkymään
-        await initDatabase();
+  function weekdayOf(pvm: string) {
+  return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
+}
 
-        const ravintolat = await getRavintolat();
-        setRavintolat(ravintolat);
 
-        //const lounaat = await getLounaat();
 
-        //console.log("Tietokanta toimii");
-        //console.log("Ravintoloita:", ravintolat.length);
-        //console.log(ravintolat);
+  
+useEffect(() => {
+  async function data() {
+    try {
+      const [rows, aukiolot] = await Promise.all([
+        getRavintolat(),
+        getAukiolot(),
+      ]);
 
-        //console.log("Lounaat listattuna: ", lounaat);
-      } catch (error) {
-        console.error("Tietokantavirhe:", error);
-      }
-    }
 
-    data();
-  }, []);
+      const today = new Date().getDay(); // today's weekday on the device
+
+
+      // restaurant id -> opening hours for today's weekday
+      const hoursById = new Map<number, string>();
+      for (const a of aukiolot) {
+        if (a.pvm && a.aukiolo && weekdayOf(a.pvm) === today) {
+          hoursById.set(a.ravintola_id, a.aukiolo);
+        }
+      }
+
+
+      setRavintolat(
+        (rows as any[]).map((r) => ({
+          ...r,
+          OpeningHours: hoursById.get(r.id), // undefined if none for today
+        })),
+      );
+
+
+        //const lounaat = await getLounaat();
+
+
+        //console.log("Tietokanta toimii");
+        //console.log("Ravintoloita:", ravintolat.length);
+        //console.log(ravintolat);
+
+
+        //console.log("Lounaat listattuna: ", lounaat);
+      } catch (error) {
+        console.error("Tietokantavirhe:", error);
+      }
+    }
+
+
+    data();
+  }, []);
 
   const safeAreaInsets = useSafeAreaInsets();
   const { open } = useLocalSearchParams<{ open?: string }>();
