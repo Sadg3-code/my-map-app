@@ -57,8 +57,7 @@ Join our community of developers creating universal apps.
 
 ## Lisäohjeita:
 
-Tehkää .env tiedosto my-map-app kansioon ja lisätkää sen sisällöksi:
-GOOGLE_MAPS_ANDROID_API_KEY=AIzaSyA6Cj9UB3yT06XttKYeKv4WJuo6jvPHArM
+Tehkää .env tiedosto my-map-app kansioon ja lisätkää sen sisällöksi: Kysy Jonathanilta API avainta jos päässyt poistumaan
 
 Sitten ajakaa alla olevat komennot bashissa:
 
