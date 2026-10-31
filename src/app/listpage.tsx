@@ -1,16 +1,17 @@
 import { useEffect, useState } from "react";
-import { Platform } from "react-native";
+import { Platform, StyleSheet, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
-import { getAukiolot, getRavintolat , getLounaat} from "../../data/database";
+import { getAukiolot, getLounaat, getRavintolat } from "../../data/database";
 
 import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
 
 import { useLocalSearchParams } from "expo-router";
+
 
 export default function ListPage() {
   /**type Ravintola = { 
@@ -23,6 +24,11 @@ export default function ListPage() {
 
   const [ravintolat, setRavintolat] = useState<any[]>([]);
 
+  const [haku, setHaku] = useState("");
+
+  const suodatetut = ravintolat.filter((r) =>
+    r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase()),
+);
   function weekdayOf(pvm: string) {
   return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
 }
@@ -88,13 +94,21 @@ useEffect(() => {
 
   const safeAreaInsets = useSafeAreaInsets();
   const { open } = useLocalSearchParams<{ open?: string }>();
+  
+  useEffect(() => {
+  if (open) setHaku("");
+  }, [open]);
+  
   const insets = {
     ...safeAreaInsets,
     bottom: safeAreaInsets.bottom + BottomTabInset + Spacing.three,
   };
+
+   const searchPlatformStyle = { paddingTop: insets.top + 8 };
+
   const contentPlatformStyle = Platform.select({
     android: {
-      paddingTop: insets.top,
+      //paddingTop: insets.top,
       paddingLeft: insets.left,
       paddingRight: insets.right,
       paddingBottom: insets.bottom,
@@ -105,12 +119,40 @@ useEffect(() => {
     },
   });
 
-  return (
+return (
+  <View style={{ flex: 1 }}>
+    <View style={[styles.searchBox, searchPlatformStyle]}>
+      <TextInput
+        value={haku}
+        onChangeText={setHaku}
+        placeholder="Hae ravintolaa..."
+        placeholderTextColor="#888"
+        autoCorrect={false}
+        autoCapitalize="none"
+        spellCheck={false}
+        clearButtonMode="while-editing"
+        style={styles.searchInput}
+      />
+    </View>
+
     <CollapsibleList
-      data={ravintolat}
+      data={suodatetut}
       openName={open}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
     />
-  );
+  </View>
+);
 }
+const styles = StyleSheet.create({
+  searchBox: { paddingHorizontal: 16, paddingBottom: 8 },
+  searchInput: {
+    borderWidth: 1,
+    borderColor: "#888",
+    borderRadius: 10,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    fontSize: 16,
+    color: "#888",
+  },
+});
