@@ -13,10 +13,7 @@
                         "SortOrder": 17,
                         "Name": "Lounas",
                         "Price": null,
-                        "Components": [
-                            "Pulled chicken -patonkia (A, L, VS)",
-                            "Tomaatti-mozzarellapatonkia (A, VL, VS)"
-                        ]
+                        "Components": []
                     },
                     {
                         "SortOrder": 22,
@@ -37,15 +34,6 @@
                         ]
                     },
                     {
-                        "SortOrder": 25,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Broileripataa Sweet & Sour A, G, L, M, VS, * ()",
-                            " ()"
-                        ]
-                    },
-                    {
                         "SortOrder": 27,
                         "Name": "Lounas",
                         "Price": null,
@@ -58,16 +46,15 @@
                         "SortOrder": 29,
                         "Name": "From the table",
                         "Price": null,
-                        "Components": []
+                        "Components": [
+                            "Kiovalaista broileria ja paahdettuja kasviksia ()"
+                        ]
                     },
                     {
                         "SortOrder": 31,
                         "Name": "From The Grill",
                         "Price": null,
-                        "Components": [
-                            "Burger pekonilla (A, L, M)",
-                            "Ranskalaisia perunoita (A, L, M, Veg, G)"
-                        ]
+                        "Components": []
                     }
                 ]
             },
@@ -271,7 +258,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.232523466529535, 25.737143555782566",
+        "koordinaatit": "62.232523466529535, 25.737143555782566",
         "osoite": "Mattilanniemi 2, 40100 Jyväskylä"
     },
     {
@@ -514,7 +501,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.235124671359195, 25.731022799117525",
+        "koordinaatit": "62.235124671359195, 25.731022799117525",
         "osoite": "Keskussairaalantie 2, 40600 Jyväskylä"
     },
     {
@@ -888,7 +875,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.23472156083213, 25.7284676981236",
+        "koordinaatit": "62.23472156083213, 25.7284676981236",
         "osoite": "Keskussairaalantie 4, 40600 Jyväskylä"
     },
     {
@@ -1010,7 +997,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.237860174261506, 25.735359928635155",
+        "koordinaatit": "62.237860174261506, 25.735359928635155",
         "osoite": "Seminaarinkatu 15, 40100 Jyväskylä"
     },
     {
@@ -1119,7 +1106,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.236255475616375, 25.732362686459776",
+        "koordinaatit": "62.236255475616375, 25.732362686459776",
         "osoite": "Seminaarinkatu 15, 40100 Jyväskylä"
     },
     {
@@ -1150,7 +1137,7 @@
                     },
                     {
                         "SortOrder": 19,
-                        "Name": "From the table",
+                        "Name": "From the table (klo 10.30-16)",
                         "Price": null,
                         "Components": [
                             "Rapeaa kanaa korealaisittain - Chicken Gochujang (A, L, M)"
@@ -1210,7 +1197,7 @@
                     },
                     {
                         "SortOrder": 19,
-                        "Name": "From the table",
+                        "Name": "From the table (klo 10.30-16)",
                         "Price": null,
                         "Components": [
                             "Pepperonipannupizza ja grillatua paprikaa (A, L)"
@@ -1253,7 +1240,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.23564616618964, 25.731021028800402",
+        "koordinaatit": "62.23564616618964, 25.731021028800402",
         "osoite": "Keskussairaalantie 4, 40620 Jyväskylä"
     },
     {
@@ -1415,7 +1402,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.234024663141895, 25.732730171131266",
+        "koordinaatit": "62.234024663141895, 25.732730171131266",
         "osoite": "Alvar Aallon katu 9, 40600 Jyväskylä"
     },
     {
@@ -1499,7 +1486,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.22956187574303, 25.739578026950536",
+        "koordinaatit": "62.22956187574303, 25.739578026950536",
         "osoite": "Survontie 9, 40500 Jyväskylä"
     },
     {
@@ -1647,7 +1634,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.23017977707861, 25.741492186488653",
+        "koordinaatit": "62.23017977707861, 25.741492186488653",
         "osoite": "Survontie 9, 40500 Jyväskylä"
     },
     {
@@ -1697,11 +1684,7 @@
                         "SortOrder": 15,
                         "Name": "Paistopiste",
                         "Price": null,
-                        "Components": [
-                            "Rapeaa kanaa korealaisittain - Chicken Gochujang (A, L, M)",
-                            "Limemajoneesia (A, G, L)",
-                            "Haudutettuja viipaleperunoita (A, G, ILM, L)"
-                        ]
+                        "Components": []
                     },
                     {
                         "SortOrder": 18,
@@ -1967,7 +1950,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.24844013648593, 25.70939269997115",
+        "koordinaatit": "62.24844013648593, 25.70939269997115",
         "osoite": "Taitoniekantie 9, 40740 Jyväskylä"
     },
     {
@@ -2078,7 +2061,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.23977245524492, 25.735199026951804",
+        "koordinaatit": "62.23977245524492, 25.735199026951804",
         "osoite": "Pitkäkatu 1, 40100 Jyväskylä"
     },
     {
@@ -2600,7 +2583,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.23803813485137, 25.73555008091931",
+        "koordinaatit": "62.23803813485137, 25.73555008091931",
         "osoite": "Seminaarinkatu 15 B, 40100 Jyväskylä"
     },
     {
@@ -2820,7 +2803,7 @@
             }
         ],
         "ErrorText": null,
-        "Koordinaatit": "62.23324795889539, 25.73845530975302",
+        "koordinaatit": "62.23324795889539, 25.73845530975302",
         "osoite": "Mattilanniemi 6, 40100 Jyväskylä"
     }
 ]
