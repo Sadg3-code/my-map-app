@@ -2,7 +2,7 @@ name: Päivittäinen datan päivitys
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # 04:00 UTC
+    - cron: "42 4 * * *"   #06:42 Suomen aikaan (github actions tietoliikenne saattaa viivyttää päivitystä.)
   workflow_dispatch:
 
 permissions:
