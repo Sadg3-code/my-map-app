@@ -1,3 +1,9 @@
+import { Coords, distanceInKm, formatDistance, parseCoords } from "@/components/distance-calculator";
+import useLocation from "@/components/location";
+import { RestaurantMenu } from "@/components/restaurant-menu";
+import { ThemedText } from "@/components/themed-text";
+import { ThemedView } from "@/components/themed-view";
+import { Spacing } from "@/constants/theme";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -9,18 +15,12 @@ import {
   View,
 } from "react-native";
 
-
-import { ThemedText } from "@/components/themed-text";
-import { ThemedView } from "@/components/themed-view";
-import { Spacing } from "@/constants/theme";
-import { RestaurantMenu } from "@/components/restaurant-menu";
-
-
 export type Restaurant = {
   RestaurantName: string;
   RestaurantUrl: string;
   OpeningHours?: string; 
   Lounaat?: any[];
+  Koordinaatit?: string;
 };
 
 
@@ -32,11 +32,18 @@ type RowProps = {
   item: Restaurant;
   expanded: boolean;
   onToggle: () => void;
+  userLocation: Coords | null; 
 };
 
 
-function RestaurantRow({ item, expanded, onToggle }: RowProps) {
- return (
+function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
+  const restaurantCoords = parseCoords(item.Koordinaatit);
+  const distance =
+    userLocation && restaurantCoords
+      ? formatDistance(distanceInKm(userLocation, restaurantCoords))
+      : null;
+
+  return (
  
   <ThemedView style={styles.row}>
    <Pressable
@@ -48,7 +55,12 @@ function RestaurantRow({ item, expanded, onToggle }: RowProps) {
     <View style={styles.headerText}>
      <ThemedText style={styles.name}>{item.RestaurantName}</ThemedText>
           <ThemedText style={styles.hours}>
-          {item.OpeningHours ? `Open ${item.OpeningHours}` : ""}
+          {[
+      item.OpeningHours ? `Open ${item.OpeningHours}` : null,
+      distance ? `${distance} away` : null,
+    ]
+      .filter(Boolean)
+      .join(" · ")}
           </ThemedText>
         </View>
         <ThemedText style={styles.chevron}>{expanded ? "▾" : "▸"}</ThemedText>
@@ -86,7 +98,7 @@ const getKey = (item: Restaurant) => item.RestaurantName ?? item.RestaurantUrl;
 export function CollapsibleList({openName, ...props}: Props) {
     const [expandedKey, setExpandedKey] = useState<string | null>(null);
     const listRef = useRef<FlatList<Restaurant>>(null);
-
+    const { location: userLocation } = useLocation();
 
     useEffect(() => {
     if (!openName || !props.data) return;
@@ -108,12 +120,13 @@ export function CollapsibleList({openName, ...props}: Props) {
     <FlatList
       ItemSeparatorComponent={() => <View style={styles.separator} />}
       keyExtractor={getKey}
-      extraData={expandedKey}
+      extraData={[expandedKey, userLocation]}
       renderItem={({ item }) => {
         const key = getKey(item);
         return (
           <RestaurantRow
            item={item}
+           userLocation={userLocation}
            expanded={expandedKey === key}
             onToggle={() =>
               setExpandedKey((current) => (current === key ? null : key))
