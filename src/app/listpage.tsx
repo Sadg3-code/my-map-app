@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Platform, StyleSheet, TextInput, View } from "react-native";
+import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { CollapsibleList } from "@/components/collapsible-list";
@@ -12,6 +12,13 @@ console.log(Object.keys(mod));
 
 import { useLocalSearchParams } from "expo-router";
 
+//import { Ionicons } from "@expo/vector-icons";
+
+  function weekdayOf(pvm: string) {
+  return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
+}
+
+  type Jarjestys = "aakkos" | "kaanteinen";
 
 export default function ListPage() {
   /**type Ravintola = { 
@@ -26,13 +33,23 @@ export default function ListPage() {
 
   const [haku, setHaku] = useState("");
 
+  const [jarjestys, setJarjestys] = useState<Jarjestys>("aakkos");
+  const [valikkoAuki, setValikkoAuki] = useState(false);
+
   const suodatetut = ravintolat.filter((r) =>
     r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase()),
-);
-  function weekdayOf(pvm: string) {
-  return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
-}
-
+    )
+    .sort((a, b) => {
+    if (jarjestys === "aakkos") {
+      return a.RestaurantName.localeCompare(b.RestaurantName, "fi");
+    }
+    if (jarjestys === "kaanteinen") {
+      return b.RestaurantName.localeCompare(a.RestaurantName, "fi");
+    }
+    return 0;
+  });
+  
+  const onAktiivinen = jarjestys !== "aakkos";
 
 
   
@@ -121,6 +138,44 @@ useEffect(() => {
 
 return (
   <View style={{ flex: 1 }}>
+      <Modal
+        visible={valikkoAuki}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setValikkoAuki(false)}
+      >
+        <Pressable style={styles.backdrop} onPress={() => setValikkoAuki(false)}>
+          <View style={[styles.menu, { top: insets.top + 60 }]}>
+            <Text style={styles.menuTitle}>Lajittele</Text>
+
+            <Pressable
+              style={styles.menuItem}
+              onPress={() => {
+                setJarjestys("aakkos");
+                setValikkoAuki(false);
+              }}
+            >
+              <Text style={styles.menuText}>Aakkosjärjestys (A–Ö)</Text>
+              {jarjestys === "aakkos" && (
+                <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
+              )}
+            </Pressable>
+              <Pressable
+                style={styles.menuItem}
+                onPress={() => {
+                  setJarjestys("kaanteinen");
+                  setValikkoAuki(false);
+                }}
+              >
+                <Text style={styles.menuText}>Käänteinen (Ö–A) [testi]</Text>
+                {jarjestys === "kaanteinen" && (
+                  <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
+                )}
+              </Pressable>
+            {/* myöhemmin: Etäisyys-vaihtoehto tähän */}
+          </View>
+        </Pressable>
+      </Modal>
     <View style={[styles.searchBox, searchPlatformStyle]}>
       <TextInput
         value={haku}
@@ -133,6 +188,20 @@ return (
         clearButtonMode="while-editing"
         style={styles.searchInput}
       />
+      <Pressable
+        onPress={() => setValikkoAuki(true)}
+        hitSlop={8}
+        accessibilityRole="button"
+        accessibilityLabel="Valitse lajittelu"
+        style={[
+          styles.filterButton,
+          onAktiivinen && { borderColor: "#2f80ed", backgroundColor: "#e8f1fd" },
+        ]}
+      >
+        <Text style={{ fontSize: 22, color: onAktiivinen ? "#2f80ed" : "#888" }}>
+          ⚙
+        </Text>
+      </Pressable>
     </View>
 
     <CollapsibleList
@@ -145,14 +214,52 @@ return (
 );
 }
 const styles = StyleSheet.create({
-  searchBox: { paddingHorizontal: 16, paddingBottom: 8 },
+  searchBox: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    paddingHorizontal: 16,
+    paddingBottom: 8,
+  },
   searchInput: {
+    flex: 1,
     borderWidth: 1,
     borderColor: "#888",
     borderRadius: 10,
     paddingHorizontal: 12,
     paddingVertical: 8,
     fontSize: 16,
-    color: "#888",
+    color: "#333",
   },
+  filterButton: {
+    width: 44,
+    height: 44,
+    borderRadius: 10,
+    borderWidth: 1,
+    borderColor: "#888",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  backdrop: { flex: 1, backgroundColor: "rgba(0,0,0,0.25)" },
+  menu: {
+    position: "absolute",
+    right: 16,
+    minWidth: 220,
+    backgroundColor: "#fff",
+    borderRadius: 12,
+    padding: 8,
+    elevation: 6,
+    shadowColor: "#000",
+    shadowOpacity: 0.2,
+    shadowRadius: 8,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  menuTitle: { fontWeight: "600", fontSize: 14, color: "#666", padding: 8 },
+  menuItem: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    padding: 12,
+  },
+  menuText: { fontSize: 16, color: "#222" },
 });
