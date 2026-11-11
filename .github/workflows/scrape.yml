@@ -19,7 +19,7 @@ jobs:
           python-version: "3.12"
 
       - run: pip install requests
-      - run: python data/data.py
+      - run: python data.py
         working-directory: data
 
       - name: Commit if changed # GitHub actions botin virallinen user.name ja email. Käytännössä nämä voivat olla mitä tahansa.
