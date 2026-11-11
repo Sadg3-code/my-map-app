@@ -258,14 +258,6 @@
                         ]
                     },
                     {
-                        "SortOrder": 11,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Kermaista kirjolohikeittoa (L, G, KELA)"
-                        ]
-                    },
-                    {
                         "SortOrder": 12,
                         "Name": "Gluteeniton lounas 1",
                         "Price": null,
@@ -636,17 +628,13 @@
                         "SortOrder": 3,
                         "Name": "Keitto",
                         "Price": null,
-                        "Components": [
-                            "Täyteläistä kalakeittoa\n (*, A, G, ILM, L)"
-                        ]
+                        "Components": []
                     },
                     {
                         "SortOrder": 34,
                         "Name": "Lounas",
                         "Price": null,
-                        "Components": [
-                            "Täyteläisen maustettua broileria - Broileria Tikka Masala (*, A, G, L, VS)"
-                        ]
+                        "Components": []
                     }
                 ]
             },
