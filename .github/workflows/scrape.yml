@@ -20,6 +20,7 @@ jobs:
 
       - run: pip install requests
       - run: python data/data.py
+        working-directory: data
 
       - name: Commit if changed # GitHub actions botin virallinen user.name ja email. Käytännössä nämä voivat olla mitä tahansa.
         run: |
