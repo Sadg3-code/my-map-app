@@ -6,23 +6,18 @@ const dbPromise = SQLite.openDatabaseAsync("database.db");
 
 export async function initDatabase() {
   const db = await dbPromise;
-  //luodaan ravintolat taulu
+  //luodaan ravintolat taulu jos sitä ei vielä ole
   await db.execAsync(`
-        PRAGMA foreign_keys = OFF;
-        DROP TABLE IF EXISTS lounaat;
-        DROP TABLE IF EXISTS ravintolat;
-        PRAGMA foreign_keys = ON;
-
         CREATE TABLE IF NOT EXISTS ravintolat (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         RestaurantName TEXT NOT NULL,
         osoite TEXT,
         RestaurantUrl TEXT,
-        koordinaatit TEXTni
+        koordinaatit TEXT
         );
     `);
 
-  //luodaan lounaat taulu
+  //luodaan lounaat taulu jos sitä ei vielä ole
   await db.execAsync(`
         CREATE TABLE IF NOT EXISTS lounaat (
         lounas_id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -39,8 +34,9 @@ export async function initDatabase() {
   /**
    * Lisätään JSON tiedot SQLITE tietokantaan.
    */
+  try {
   await db.withTransactionAsync(async () => {
-    //poistetaan tietokannan taulujen sisältö
+    //poistetaan tietokannan taulujen sisältö jotta ei synny duplikaatteja kun päivitetään dataa
     await db.runAsync("DELETE FROM lounaat");
     await db.runAsync("DELETE FROM ravintolat");
 
@@ -68,6 +64,7 @@ export async function initDatabase() {
           // ?? null, koska ruokan nimi, hinta ja lounas ovat voi olla tyhjiä
           const nimi = ruoka.Name ?? null;
           const hinta = ruoka.Price ?? null;
+
           //ruoka.Components on lista JSON tietokannassa joten tehdään siitä tässävaiheessa vain yksi merkkijono jotta saadaan laitettua se tietokantaan
           const lounas = ruoka.Components?.join(", ") ?? null;
 
@@ -86,6 +83,9 @@ export async function initDatabase() {
       }
     }
   });
+  } catch (error) {
+    console.error("Transaktio epäonnistui:", error);
+  }
 }
 
 /**
@@ -123,15 +123,12 @@ export async function getLounaat() {
   return db.getAllAsync(`SELECT * FROM lounaat`);
 }
 
-export async function getRavintolanLounaat(ravintolaId) {
-  const db = await dbPromise;
-
-  return db.getAllAsync(`
-    SELECT * FROM lounaat 
-    WHERE ravintola_id = ?`, 
-    [ravintolaId]
-  );
-}
+/**
+ * kaikki aukiolot
+ * DISTRINCT poistaa kaikki duplikaatit, 
+ * eli jos on samana päivänä monta lounasta niin ei palauteta jokaisen luonaan aukioloaikaa, koska ne on samat.
+ * @returns 
+ */
 export async function getAukiolot() {
   const db = await dbPromise;
    return db.getAllAsync(`
