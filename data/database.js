@@ -51,7 +51,7 @@ export async function initDatabase() {
         ravintola.RestaurantName,
         ravintola.osoite ?? null,
         ravintola.RestaurantUrl ?? null,
-        ravintola.Koordinaatit ?? null,
+        ravintola.koordinaatit ?? null,
       );
 
       //haetaan juuri tehdyn ravintolan id
