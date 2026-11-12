@@ -32,9 +32,8 @@ for url in urls:
 
             all_data.extend(data)
 
-        # Jos sivu palauttaa yksittäisen sanakirjan
         else:
-            data["Koordinaatit"] = url[2]
+            data["koordinaatit"] = url[2]
             data["osoite"] = url[1]
 
             all_data.append(data)

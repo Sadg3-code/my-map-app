@@ -21,17 +21,11 @@ import { useLocalSearchParams } from "expo-router";
   type Jarjestys = "aakkos" | "kaanteinen";
 
 export default function ListPage() {
-  /**type Ravintola = { 
-    id: number;
-    koordinaatit: string;
-    osoite: string;
-    nimi: string;
-    url: string;
-  };*/
 
   const [ravintolat, setRavintolat] = useState<any[]>([]);
 
   const [haku, setHaku] = useState("");
+
 
   const [jarjestys, setJarjestys] = useState<Jarjestys>("aakkos");
   const [valikkoAuki, setValikkoAuki] = useState(false);
@@ -52,28 +46,31 @@ export default function ListPage() {
   const onAktiivinen = jarjestys !== "aakkos";
 
 
-  
+  
 useEffect(() => {
-  async function data() {
-    try {
-      const [rows, aukiolot, lounaat] = await Promise.all([
-        getRavintolat(),
-        getAukiolot(),
+  async function data() {
+    try {
+      //haetaan Ravintolat, aukiolot ja Lounaat databasesta.
+      const [rows, aukiolot, lounaat] = await Promise.all([
+        getRavintolat(),
+        getAukiolot(),
         getLounaat(),
-      ]);
+      ]);
 
 
-      const today = new Date().getDay(); // today's weekday on the device
+      const today = new Date().getDay(); // today's weekday on the device
 
+      // Tallennetaan tämän päivän aukioloajat ravintolan id:n perusteella.
+      // Avaimena on ravintolan id ja arvona kyseisen päivän aukioloaika.
+      const hoursById = new Map<number, string>();
+      for (const a of aukiolot) {
+        if (a.pvm && a.aukiolo && weekdayOf(a.pvm) === today) {
+          hoursById.set(a.ravintola_id, a.aukiolo);
+        }
+      }
 
-      // restaurant id -> opening hours for today's weekday
-      const hoursById = new Map<number, string>();
-      for (const a of aukiolot) {
-        if (a.pvm && a.aukiolo && weekdayOf(a.pvm) === today) {
-          hoursById.set(a.ravintola_id, a.aukiolo);
-        }
-      }
-
+      // Map, jossa jokaisella ravintolalla on oma lounaslistansa.
+      // Avaimena ravintolan id ja arvona kyseiseen ravintolaan kuuluvat lounaat.
       const lounaatById = new Map<number, any[]>();
       for (const l of lounaat as any[]) {
         const list = lounaatById.get(l.ravintola_id) ?? [];
@@ -81,33 +78,21 @@ useEffect(() => {
          lounaatById.set(l.ravintola_id, list);
        }
 
-
-      setRavintolat(
-        (rows as any[]).map((r) => ({
-          ...r,
-          OpeningHours: hoursById.get(r.id), // undefined if none for today
+      //Lisätään ravintolat listaan kullekkin ravintolalle lista sen lounaista (ei päiväerotteluja yms.)
+      setRavintolat(
+        (rows as any[]).map((r) => ({
+          ...r,
+          OpeningHours: hoursById.get(r.id), // undefined if none for today
           Lounaat: lounaatById.get(r.id) ?? [],
-        })),
-      );
+        })),
+      );
+      } catch (error) {
+        console.error("Tietokantavirhe:", error);
+      }
+    }
 
-
-        //const lounaat = await getLounaat();
-
-
-        //console.log("Tietokanta toimii");
-        //console.log("Ravintoloita:", ravintolat.length);
-        //console.log(ravintolat);
-
-
-        //console.log("Lounaat listattuna: ", lounaat);
-      } catch (error) {
-        console.error("Tietokantavirhe:", error);
-      }
-    }
-
-
-    data();
-  }, []);
+    data();
+  }, []);
 
   const safeAreaInsets = useSafeAreaInsets();
   const { open } = useLocalSearchParams<{ open?: string }>();
