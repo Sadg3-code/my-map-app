@@ -6,70 +6,6 @@
         "Footer": "Piaton salaatti- ja keittobuffet löytyy kahvilan edustalta. Keitto- ja salaattilounaan voi maksaa kahvilan kassalle. Keittolounas klo 10.30-14.00",
         "MenusForDays": [
             {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–16:30",
-                "SetMenus": [
-                    {
-                        "SortOrder": 17,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Pulled pork patonki / Tomaatti-feta patonki ()"
-                        ]
-                    },
-                    {
-                        "SortOrder": 22,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Porkkanaohukaisia (*, A, ILM, L)",
-                            "Hillottua puolukkaa (G, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 26,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Broileria sinihomejuustokastikkeessa (*, A, G, ILM, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 28,
-                        "Name": "Keitto",
-                        "Price": null,
-                        "Components": [
-                            "Hernekeittoa (*, A, G, ILM, L, M)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 29,
-                        "Name": "From the table",
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 31,
-                        "Name": "From The Grill",
-                        "Price": null,
-                        "Components": [
-                            "Classic Briossi hampurilainen ()",
-                            "Rapeat ranskalaiset ()"
-                        ]
-                    },
-                    {
-                        "SortOrder": 32,
-                        "Name": "Jälkiruoka",
-                        "Price": null,
-                        "Components": [
-                            "Meidän keittiön pannukakkua (A, L)",
-                            "Hilloa (G, L, M, Veg)",
-                            "Kermavaahtoa (A, G, L)"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–15:30",
                 "SetMenus": [
@@ -162,58 +98,8 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:45–16:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 5,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Tomaatti-mozzarella-pesto pizzaa (L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 7,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Tomaatti-mozzarella-pesto pizzaa (vegaanisena) (Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 9,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Kebab-kastiketta (L, G, KELA)",
-                            "Riisiä (G, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 10,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Itämeren kalapuikkoja (M, G, KELA, SOIJATON, *)",
-                            "Yrttikermaviiliä (L, G)",
-                            "Yrtti-kauragurttia (M, Veg)",
-                            "Perunaa (G, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 12,
-                        "Name": "Gluteeniton lounas 1",
-                        "Price": null,
-                        "Components": [
-                            "Tomaatti-mozzarella-pesto pizzaa (gluteeniton) (L, G)"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-11-13T00:00:00+00:00",
-                "LunchTime": "10:45–16:00",
+                "LunchTime": "10:45–12:30",
                 "SetMenus": [
                     {
                         "SortOrder": 5,
@@ -222,7 +108,7 @@
                         "Components": [
                             "Kasvis-papukroketteja (M, G, Veg, KELA, *)",
                             "Currymajoneesia (M, L, G)",
-                            "Tilli-ruohosipulikermaviiliä (L, G)",
+                            "Yrttikermaviiliä (L, G)",
                             "Perunaa (G, Veg)"
                         ]
                     },
@@ -232,7 +118,7 @@
                         "Price": null,
                         "Components": [
                             "Kasvis-papukroketteja (M, G, Veg, KELA, *)",
-                            "Tilli-ruohosipulikauragurttia (G, Veg)",
+                            "Yrtti-kauragurttia (M, Veg)",
                             "Perunaa (G, Veg)"
                         ]
                     },
@@ -243,6 +129,14 @@
                         "Components": [
                             "Uunimakkaraa (L, G)",
                             "Perunasosetta (L, G)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 11,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Tomaatti-mozzarella-pesto pizzaa (L)"
                         ]
                     },
                     {
@@ -412,6 +306,47 @@
                         ]
                     }
                 ]
+            },
+            {
+                "Date": "2026-11-19T00:00:00+00:00",
+                "LunchTime": "10:45–16:00",
+                "SetMenus": [
+                    {
+                        "SortOrder": 5,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Ruokaisaa linssipataa (G, Veg, KELA, ILM, SOIJATON)",
+                            "Riisiä (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 9,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kinkku-pekonipastaa (L, KELA)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 10,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kana-parmesaanileikkeitä (gluteeniton) (L, G)",
+                            "Sweet chili -kermaviilikastiketta (L, G)",
+                            "Kuorellisia paahdettuja perunoita (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 12,
+                        "Name": "Gluteeniton lounas 1",
+                        "Price": null,
+                        "Components": [
+                            "Kinkku-pekonipastaa (gluteeniton, maidoton) (M, G, KELA)"
+                        ]
+                    }
+                ]
             }
         ],
         "ErrorText": null,
@@ -424,47 +359,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "11:00–13:30",
-                "SetMenus": [
-                    {
-                        "SortOrder": 2,
-                        "Name": "Vegaaninen lounas",
-                        "Price": null,
-                        "Components": [
-                            "Basilikalla maustettua soijarouhelasagnettea (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 10,
-                        "Name": "Keittolounas",
-                        "Price": null,
-                        "Components": [
-                            "Nakkiborssikeittoa (A, G, L, M)",
-                            "Smetanaa (A, G, ILM, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 15,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Basilikalla maustettua soijarouhelasagnettea (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 19,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Broileripyöryköitä (*, A, L, M, VS)",
-                            "Harissalla maustettua linssitomaattikastiketta (*, A, G, L, M, Veg, VS)",
-                            "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "11:00–13:30",
@@ -527,38 +421,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": [
-                    {
-                        "SortOrder": 1,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Tofua, kasviksia ja pähkinää -Tahu goreng Indonesia (*, A, G, ILM, L, M, Veg, VS)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 5,
-                        "Name": "Paistopistelounas linjastosta",
-                        "Price": null,
-                        "Components": [
-                            "Kanaa Kiovan tapaan (A, L, VS)",
-                            "Pestorossojogurttia (A, G, VL, VS)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 34,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Jauhelihapihvejä ja metsäsienikastiketta (*, A, L)",
-                            "Perunamuusia (*, A, G, ILM, L)"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": [
@@ -603,29 +465,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": [
-                    {
-                        "SortOrder": 14,
-                        "Name": "Keitto",
-                        "Price": null,
-                        "Components": [
-                            "Nakkiborssikeittoa (A, G, L, M)",
-                            "Smetanaa (A, G, ILM, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 15,
-                        "Name": "Salaattilounas",
-                        "Price": null,
-                        "Components": [
-                            " (A, G, L)"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": [
@@ -668,38 +507,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–18:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 6,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Mausteista kasvispataa\n (*, A, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 12,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Bolognesekastiketta (*, A, G, L, M, VS)",
-                            "Luomutäysjyväpastaa\n (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 19,
-                        "Name": "From the table (klo 10.30-16)",
-                        "Price": null,
-                        "Components": [
-                            "Briossi BRG, Crispy fish, aiolia & pikkelöityä kurkkua (A, ILM, L)",
-                            "Maalaisranskalaisia (G, L, M, Veg)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–14:00",
@@ -745,50 +552,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–14:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 5,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Mausteista kasvispataa\n (*, A, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 16,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 23,
-                        "Name": "Paistopistelounas linjasta",
-                        "Price": null,
-                        "Components": [
-                            "Rapea porsaanleike (A, G, L, M)",
-                            "Valkosipuli-jogurttikastiketta (*, A, G, L, VS)",
-                            "Lohkoperunoita (G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 25,
-                        "Name": "Keitto",
-                        "Price": null,
-                        "Components": [
-                            "Thaimaalaista broilerikeittoa\n (*, A, G, ILM, L, M)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 27,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": []
-                    }
-                ]
-            },
-            {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–14:00",
                 "SetMenus": [
@@ -798,6 +561,14 @@
                         "Price": null,
                         "Components": [
                             "BBQ maustettua seitanpastaa ja rapeaa sipulia\n (*, A, ILM, L, M, Veg, VS)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 16,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kasvisbolognesetäytteiset paprikat (*, A, G, ILM, L)"
                         ]
                     },
                     {
@@ -842,23 +613,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–13:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 23,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Rapeita kalapaloja (*, A, ILM, L, M)",
-                            "Yrttikermaviilikastiketta (A, G, ILM, L)",
-                            "Porsaan grillipihviä ja bearnaisekastiketta (A, G)",
-                            "Fava-kasviscurrya (*, G, L, M, Veg)"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–13:00",
                 "SetMenus": [
@@ -868,7 +622,8 @@
                         "Price": null,
                         "Components": [
                             "Täyteläisen maustettua broileria - Broileria Tikka Masala (*, A, G, L, VS)",
-                            "Lämmintä pulled pork-pekonileipää, hapankaalia ja pikkelöityä punasipulia (A, L, VS)"
+                            "Lämmintä pulled pork-pekonileipää, hapankaalia ja pikkelöityä punasipulia (A, L, VS)",
+                            "Vegaanista burgerpastaa (*, A, L, ILM, M, Veg)"
                         ]
                     }
                 ]
@@ -894,37 +649,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–14:30",
-                "SetMenus": [
-                    {
-                        "SortOrder": 5,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Fava-kasviscurrya\n (*, G, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 31,
-                        "Name": "Paistopistelounas linjasta",
-                        "Price": null,
-                        "Components": [
-                            "Porsaan grillipihviä cheddar-chilikastikkeessa (A, G, L, VS)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 36,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Rapeita kalapaloja (*, A, ILM, L, M)",
-                            "Yrttikermaviilikastiketta (A, G, ILM, L)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–13:30",
@@ -968,62 +692,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "11:00–19:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 3,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Basilikalla maustettua soijarouhelasagnettea (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 6,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 10,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Basilikalla maustettua soijarouhelasagnettea (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 11,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Broileripyöryköitä (*, A, L, M, VS)",
-                            "Harissalla maustettua linssitomaattikastiketta (*, A, G, L, M, Veg, VS)",
-                            "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 13,
-                        "Name": "Keittolounas",
-                        "Price": null,
-                        "Components": [
-                            "Hernekeittoa (*, A, G, ILM, L, M)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 18,
-                        "Name": "Jälkiruoka",
-                        "Price": null,
-                        "Components": [
-                            "Mansikkahilloa (G, L, M, Veg)",
-                            "Meidän keittiön pannukakkua (A, L)",
-                            "Kermavaahtoa (A, G, L)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "11:00–19:00",
@@ -1125,8 +793,7 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Kasvisbolognesea\n (*, A, G, ILM, L, M, Veg)",
-                            "Riisiä (G, L, M, Veg)"
+                            "Basilikalla maustettua soijarouhelasagnettea *, A, L, M, Veg, ILM ()"
                         ]
                     },
                     {
@@ -1140,8 +807,7 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Kasvisbolognesea\n (*, A, G, ILM, L, M, Veg)",
-                            "Riisiä (G, L, M, Veg)"
+                            "Basilikalla maustettua soijarouhelasagnettea *, A, L, M, Veg, ILM ()"
                         ]
                     },
                     {
@@ -1178,31 +844,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": [
-                    {
-                        "SortOrder": 3,
-                        "Name": "KASVISLOUNAS",
-                        "Price": null,
-                        "Components": [
-                            "Meidän keittiön feta-mustapapupihvejä (A, ILM, L)",
-                            "Perunamuusia (*, A, G, ILM, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 5,
-                        "Name": "LOUNAS",
-                        "Price": null,
-                        "Components": [
-                            "Uunimakkaraa (G, L, M)",
-                            "Perunamuusia (*, A, G, ILM, L)",
-                            "Ketsuppia (G, L, M, Veg)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1247,92 +888,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–18:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 24,
-                        "Name": "Keitto tarjolla klo 15.00 saakka",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 25,
-                        "Name": "Lounas",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": [
-                            "Basilikalla maustettua soijarouhelasagnettea (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 26,
-                        "Name": "Lounas",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": [
-                            "Possua paprika-herkkusienikastikkeessa (*, A, G, L, M, VS) ja paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 27,
-                        "Name": "Lounas",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": [
-                            "Broileripyöryköitä (*, A, L, M, VS), harissalla maustettua linssitomaattikastiketta (*, A, G, L, M, Veg, VS) ja paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 29,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 30,
-                        "Name": "Jälkiruoka",
-                        "Price": "Opiskelija / Jatko-opiskelija / Henkilökunta / Vierailija 1,20€",
-                        "Components": [
-                            "Pähkinäisiä kanelipäärynöitä (A, G, L, M, Veg) ja vegaanista vaniljakastiketta (A, G, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 31,
-                        "Name": "Popup kitchen",
-                        "Price": "Opiskelija 4,82€ / Jatko-opiskelija 7,96€ / Henkilökunta / Vierailija 8,49€",
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 33,
-                        "Name": "Wicked Rabbit kahvila Tieteessä klo 11.00- 13.30  ",
-                        "Price": "Opiskelija 5,50€ / Jatko-opiskelija 8,51€ / Henkilökunta / Vierailija 9,70€",
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 35,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 36,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 37,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 38,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–18:00",
@@ -1497,58 +1052,6 @@
         "PriceHeader": null,
         "Footer": "OPISKELIJARUOKAILU ON KESÄTAUOLLA 23.8. asti.\nOpiskelijaruokailu starttaa jälleen 24.8.2026 klo 11.30-13.00\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa.\nHenkilökuntamme antaa lisätietoja kysyttäessä. Kiitos ymmärryksestänne!",
         "MenusForDays": [
-            {
-                "Date": "2026-11-12T00:00:00+00:00",
-                "LunchTime": "10:30–13:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 4,
-                        "Name": "POP UP KITCHEN",
-                        "Price": "14,00€",
-                        "Components": [
-                            "KOJACHI | BAO BUN´S 2 KPL CRISPY CHICKEN JA PIKKELÖITYÄ CHILIÄ  A, L ()"
-                        ]
-                    },
-                    {
-                        "SortOrder": 17,
-                        "Name": "So Vegan",
-                        "Price": "3,10€ opiskelijat",
-                        "Components": [
-                            "Sisilialaista seitanpastaa (*, A, ILM, L, M, Veg, VS)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 22,
-                        "Name": "So Good",
-                        "Price": "3,10€ opiskelijat",
-                        "Components": [
-                            "Tomaattista kebabkastiketta kasviksilla (G, L, M) ja riisiä (*, G, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 25,
-                        "Name": "So Hungry",
-                        "Price": "13,80€",
-                        "Components": [
-                            "Turskaa tillikastikkeessa (*, A, L) ja paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 36,
-                        "Name": "So Sweet",
-                        "Price": "2,00€ opiskelijat",
-                        "Components": [
-                            "Mariannerahkaa (A, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 37,
-                        "Name": "So Sweet",
-                        "Price": "2,00€ opiskelijat",
-                        "Components": []
-                    }
-                ]
-            },
             {
                 "Date": "2026-11-13T00:00:00+00:00",
                 "LunchTime": "10:30–13:00",
