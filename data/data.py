@@ -16,6 +16,27 @@ urls = [
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0301&language=fi", "Seminaarinkatu 15 B, 40100 Jyväskylä", "62.23803813485137, 25.73555008091931"],
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=3081&language=fi", "Mattilanniemi 6, 40100 Jyväskylä", "62.23324795889539, 25.73845530975302"]
 ]
+# https://www.compass-group.fi/menuapi/feed/json?costNumber=0812&language=fi | Reaktori | Korkeakoulunkatu 7 33720 Tampere | 61.44990807788989, 23.858966413491732 (samanlainen kun jkl ravintoloilla)
+# https://www.compass-group.fi/menuapi/feed/json?costNumber=0815&language=fi | Minerva | Kanslerinrinne 1 33100 Tampere | 61.49355040746741, 23.777954557672178 (samanlainen kun jkl ravintoloilla)
+# https://www.sodexo.fi/ruokalistat/output/weekly_json/116 | Ravintola Linna | Sodexo Linna, Kalevantie 5, 33100 Tampere | 61.49568154879737, 23.777784305110735 (erilainen kun jkl ravintoloilla)
+# https://www.sodexo.fi/ruokalistat/output/weekly_json/111 | Ravintola Hertsi | Sodexo Ravintola Hertsi, Korkeakoulunkatu 4, 33720 Tampere | 61.45148150501903, 23.856271986436173 (erilainen kun jkl ravintoloilla)
+
+# EI LÖYDY JSON DATAA
+# https://juvenes.fi/konehuone/
+# https://juvenes.fi/alakuppila/
+# https://juvenes.fi/ylakuppila/
+# https://juvenes.fi/yo-ravintola/
+# https://juvenes.fi/rata/
+# https://juvenes.fi/frenckell/
+# https://juvenes.fi/arvo/
+# https://juvenes.fi/lea/ | kahvila
+# https://pikante.fi/toimipaikka/ravintola-finn-medi/
+# https://pikante.fi/lounaslistat-tays-hatanpaa/
+# https://pikante.fi/lounaslistat-tays-kampus/
+# https://pikante.fi/lounaslistat-pikante-ravintola-kupari/
+# https://pikante.fi/lounaslistat-pikante-ravintola-saippuatehdas/
+# https://pikante.fi/toimipaikka/ravintola-misteli/
+# https://www.campusravita.fi/
 
 all_data = []
 
