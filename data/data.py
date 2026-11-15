@@ -14,10 +14,19 @@ urls = [
     ["https://www.semma.fi/menuapi/feed/json?costNumber=1416&language=fi", "Taitoniekantie 9, 40740 Jyväskylä", "62.24844013648593, 25.70939269997115"],
     ["https://www.semma.fi/menuapi/feed/json?costNumber=1411&language=fi", "Pitkäkatu 1, 40100 Jyväskylä", "62.23977245524492, 25.735199026951804"],
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0301&language=fi", "Seminaarinkatu 15 B, 40100 Jyväskylä", "62.23803813485137, 25.73555008091931"],
-    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=3081&language=fi", "Mattilanniemi 6, 40100 Jyväskylä", "62.23324795889539, 25.73845530975302"]
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=3081&language=fi", "Mattilanniemi 6, 40100 Jyväskylä", "62.23324795889539, 25.73845530975302"],
+    
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0436&language=fi", "Korkeakoulunkatu 7 33720 Tampere", "61.450668520781875, 23.858455994877254"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=043601&language=fi", "Kanslerinrinne 1 33100 Tampere", "61.493367403032714, 23.7799320405038"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0437&language=fi", "Sodexo Linna, Kalevantie 5, 33100 Tampere", "61.4954229573746, 23.77783126933993"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0439&language=fi", "Sodexo Ravintola Hertsi, Korkeakoulunkatu 4, 33720 Tampere", "61.45008672727586, 23.856681111665946"],
+    
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0812&language=fi", "Korkeakoulunkatu 7 33720 Tampere", "61.45083259952387, 23.85854182556098"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0815&language=fi", "Kanslerinrinne 1 33100 Tampere", "61.49335716213214, 23.78000714235205"]
 ]
-# https://www.compass-group.fi/menuapi/feed/json?costNumber=0812&language=fi | Reaktori | Korkeakoulunkatu 7 33720 Tampere | 61.44990807788989, 23.858966413491732 (samanlainen kun jkl ravintoloilla)
-# https://www.compass-group.fi/menuapi/feed/json?costNumber=0815&language=fi | Minerva | Kanslerinrinne 1 33100 Tampere | 61.49355040746741, 23.777954557672178 (samanlainen kun jkl ravintoloilla)
+
+#Tampere:
+
 # https://www.sodexo.fi/ruokalistat/output/weekly_json/116 | Ravintola Linna | Sodexo Linna, Kalevantie 5, 33100 Tampere | 61.49568154879737, 23.777784305110735 (erilainen kun jkl ravintoloilla)
 # https://www.sodexo.fi/ruokalistat/output/weekly_json/111 | Ravintola Hertsi | Sodexo Ravintola Hertsi, Korkeakoulunkatu 4, 33720 Tampere | 61.45148150501903, 23.856271986436173 (erilainen kun jkl ravintoloilla)
 
@@ -37,6 +46,30 @@ urls = [
 # https://pikante.fi/lounaslistat-pikante-ravintola-saippuatehdas/
 # https://pikante.fi/toimipaikka/ravintola-misteli/
 # https://www.campusravita.fi/
+
+#Kuopio:
+
+# https://antell.fi/lounas/kuopio/round/ | Antell Round | Microkatu 1, 70211 Kuopio | ei dataa
+
+#oulu
+
+# https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Apila/Page/Restaurant | Ravintola Apila | Kajaanintie 50, 90029 OYS Oulu |
+# https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kanerva/Page/Restaurant | Ravintola Kanerva | Peltolantie 5 90230 OULU |
+# https://juvenes.fi/juve/ | Café Juve | Erkki Koiso-Kanttilankatu, 90570 Oulu |
+# https://mealdoo.com/fi/week/uniresta/campus/h2ocampus | H2O Campus | Paavo Havaksen tie 5f Oulun yliopisto, Linnanmaan kampus, 90570 Oulu |
+# https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/oulu/kantakortteli/ | Kantakortteli | Albertinkatu 16 90100 Oulu |
+# https://juvenes.fi/alwari/ | Ravintola Alwari | Kiviharjuntie 4,90220 Oulu
+# https://juvenes.fi/foobar/ | Restaurant Foobar | Pentti Kaiteran katu 1, ovi R, 90014 Oulun yliopisto |
+# https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka | Ravintolat Hilla ja Mustikka | Biologintie 5 90014 Oulu |
+# https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kielo/Page/Restaurant | Ravintola Kielo | Kajaanintie 50, 90029 OYS Oulu |
+# https://juvenes.fi/mara/ | Restaurant Mara | Erkki Koiso-Kanttilankatu, 90570 Oulu | 
+# https://juvenes.fi/medisiina/ | Ravintola Medisiina | Aapistie 5 A, 90220 Oulu | 
+# https://ravintolapekuri.fi/lounas/ | Ravintola Pekuri | Kauppakortteli Pekurin 4. kerros Torikatu 15–17, 90100, Oulu 
+# https://www.uniresta.fi/preludi/ | Ravintola Preludi | Leevi Madetojan katu 1-3, PL 4, 90140 Oulu
+# https://juvenes.fi/ravintola-kerttu/ | Restaurant Kerttu | Pentti Kaiteran katu 1, 90570 Oulu | 
+# https://juvenes.fi/voltti/ | Ravintola Voltti | Erkki Koiso-Kanttilankatu, 90570 Oulu | 
+
+
 
 all_data = []
 
