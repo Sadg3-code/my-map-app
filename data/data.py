@@ -15,12 +15,10 @@ urls = [
     ["https://www.semma.fi/menuapi/feed/json?costNumber=1411&language=fi", "Pitkäkatu 1, 40100 Jyväskylä", "62.23977245524492, 25.735199026951804"],
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0301&language=fi", "Seminaarinkatu 15 B, 40100 Jyväskylä", "62.23803813485137, 25.73555008091931"],
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=3081&language=fi", "Mattilanniemi 6, 40100 Jyväskylä", "62.23324795889539, 25.73845530975302"],
-    
-    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0436&language=fi", "Korkeakoulunkatu 7 33720 Tampere", "61.450668520781875, 23.858455994877254"],
-    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=043601&language=fi", "Kanslerinrinne 1 33100 Tampere", "61.493367403032714, 23.7799320405038"],
-    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0437&language=fi", "Sodexo Linna, Kalevantie 5, 33100 Tampere", "61.4954229573746, 23.77783126933993"],
-    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0439&language=fi", "Sodexo Ravintola Hertsi, Korkeakoulunkatu 4, 33720 Tampere", "61.45008672727586, 23.856681111665946"],
-    
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0436&language=fi", "Yliopistonranta 1 C, 70600 Kuopio", "62.89528473001774, 27.64111552503977"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=043601&language=fi", "Yliopistonrinne 3 70210 Kuopio", "62.895505390986855, 27.641537242328944"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0437&language=fi", "Yliopistonranta 8 E, 70210 Kuopio", "62.89301678467886, 27.635722185872137"],
+    ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0439&language=fi", "Savilahdentie 6, 70210 Kuopio", "62.891008733965705, 27.636581842230115"],
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0812&language=fi", "Korkeakoulunkatu 7 33720 Tampere", "61.45083259952387, 23.85854182556098"],
     ["https://www.compass-group.fi/menuapi/feed/json?costNumber=0815&language=fi", "Kanslerinrinne 1 33100 Tampere", "61.49335716213214, 23.78000714235205"]
 ]
