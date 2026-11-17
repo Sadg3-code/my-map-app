@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import {
-    FlatList,
-    Modal,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View
+  FlatList,
+  Modal,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View
 } from 'react-native';
 
 const kaupungit = [
@@ -15,6 +15,7 @@ const kaupungit = [
   { id: '5', nimi: 'Tampere', arvo: 'Tampere' },
   { id: '6', nimi: 'Turku', arvo: 'Turku' },
   { id: '7', nimi: 'Oulu', arvo: 'Oulu' },
+  { id: '8', nimi: 'Kuopio', arvo: 'Kuopio' },
 ];
 
 interface KaupunkiValikkoProps {
