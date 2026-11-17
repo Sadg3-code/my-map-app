@@ -18,7 +18,25 @@ import { useLocalSearchParams } from "expo-router";
   return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
 }
 
-  type Jarjestys = "aakkos" | "kaanteinen";
+function parseHours(h?: string) {
+  if (!h) return null;
+  const m = h.match(/(\d{1,2})[.:](\d{2})\s*[–—-]\s*(\d{1,2})[.:](\d{2})/);
+  if (!m) return null;
+  const open = Number(m[1]) * 60 + Number(m[2]);
+  let close = Number(m[3]) * 60 + Number(m[4]);
+  if (close <= open) close += 24 * 60; // sulkeutuu yli keskiyön
+  return { open, close };
+}
+
+function openStatus(h: string | undefined, nowMin: number) {
+  const p = parseHours(h);
+  if (!p) return { group: 2, key: 0 };
+  if (nowMin >= p.open && nowMin < p.close) return { group: 0, key: -p.close };
+  if (nowMin < p.open) return { group: 1, key: p.open };
+  return { group: 2, key: 0 };
+}
+
+  type Jarjestys = "aakkos" | "kaanteinen" | "aukiolo";
 
 export default function ListPage() {
 
@@ -39,6 +57,14 @@ export default function ListPage() {
     }
     if (jarjestys === "kaanteinen") {
       return b.RestaurantName.localeCompare(a.RestaurantName, "fi");
+    }
+    if (jarjestys === "aukiolo") {
+      const nowMin = new Date().getHours() * 60 + new Date().getMinutes();
+      const sa = openStatus(a.OpeningHours, nowMin);
+      const sb = openStatus(b.OpeningHours, nowMin);
+      if (sa.group !== sb.group) return sa.group - sb.group;
+      if (sa.key !== sb.key) return sa.key - sb.key;
+      return a.RestaurantName.localeCompare(b.RestaurantName, "fi");
     }
     return 0;
   });
@@ -157,6 +183,18 @@ return (
                   <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
                 )}
               </Pressable>
+              <Pressable
+                style={styles.menuItem}
+                onPress={() => {
+                  setJarjestys("aukiolo");
+                  setValikkoAuki(false);
+                }}
+              >
+                <Text style={styles.menuText}>Aukiolo</Text>
+                {jarjestys === "aukiolo" && (
+                  <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
+                )}
+              </Pressable>
             {/* myöhemmin: Etäisyys-vaihtoehto tähän */}
           </View>
         </Pressable>
@@ -184,7 +222,7 @@ return (
         ]}
       >
         <Text style={{ fontSize: 22, color: onAktiivinen ? "#2f80ed" : "#888" }}>
-          ⚙
+          ≡
         </Text>
       </Pressable>
     </View>
