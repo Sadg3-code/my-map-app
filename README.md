@@ -76,3 +76,9 @@ Databasen toimintaan tarvitsee ajaa:
 ```bash
 npx expo install expo-sqlite
 ```
+
+Sijaintitoimintoa varten tarvitaan:
+
+```bash
+npx expo install expo-location
+```
