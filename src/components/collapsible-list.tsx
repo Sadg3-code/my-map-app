@@ -20,13 +20,14 @@ export type Restaurant = {
   RestaurantUrl: string;
   OpeningHours?: string; 
   Lounaat?: any[];
-  Koordinaatit?: string;
+  koordinaatit?: string;
 };
 
 
 
 const router = useRouter();
-
+const { location: userLocation, error } = useLocation();
+console.log("LIST hook:", userLocation, error);
 
 type RowProps = {
   item: Restaurant;
@@ -37,11 +38,12 @@ type RowProps = {
 
 
 function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
-  const restaurantCoords = parseCoords(item.Koordinaatit);
+  //console.log(item.RestaurantName, userLocation, item.koordinaatit, (item as any).koordinaatit);
+  const restaurantCoords = parseCoords(item.koordinaatit);
   const distance =
     userLocation && restaurantCoords
       ? formatDistance(distanceInKm(userLocation, restaurantCoords))
-      : null;
+      : "location unknown";
 
   return (
  

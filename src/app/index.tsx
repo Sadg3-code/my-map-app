@@ -33,15 +33,15 @@ export default function App() {
         style={styles.map}
         provider={PROVIDER_GOOGLE}
         initialRegion={{
-          latitude: 62.2322,
-          longitude: 25.7368,
+          latitude: location?.latitude || 62.2322,
+          longitude: location?.longitude || 25.7368,
           latitudeDelta: 0.05,
           longitudeDelta: 0.05,
         }}
       >
         <Marker
             title="olet tässä"
-            coordinate={{ longitude: location?.longitude  || 25.7368, latitude: location?.latitude || 62.2322 }}
+            coordinate={{ longitude: location?.longitude  || 62.244810, latitude: location?.latitude || 62.2322 }}
             pinColor="blue"
           />
         {ravintolat.map((ravintola) => (

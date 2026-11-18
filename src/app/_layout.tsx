@@ -7,7 +7,7 @@ import { initDatabase } from "../../data/database";
 
 import { AnimatedSplashOverlay } from '@/components/animated-icon';
 import AppTabs from '@/components/app-tabs';
-
+import { LocationProvider } from "@/components/location";
 
 SplashScreen.preventAutoHideAsync();
 
@@ -15,12 +15,14 @@ SplashScreen.preventAutoHideAsync();
 export default function TabLayout() {
  const colorScheme = useColorScheme();
  return (
+  <LocationProvider>
   <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
     <AnimatedSplashOverlay />
      <DatabaseGate>
       <AppTabs />
      </DatabaseGate>
   </ThemeProvider>
+  </LocationProvider>
  );
 }
 
