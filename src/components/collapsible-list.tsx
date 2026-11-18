@@ -20,7 +20,7 @@ export type Restaurant = {
   RestaurantUrl: string;
   OpeningHours?: string; 
   Lounaat?: any[];
-  Koordinaatit?: string;
+  koordinaatit?: string;
 };
 
 
@@ -37,7 +37,7 @@ type RowProps = {
 
 
 function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
-  const restaurantCoords = parseCoords(item.Koordinaatit);
+  const restaurantCoords = parseCoords(item.koordinaatit);
   const distance =
     userLocation && restaurantCoords
       ? formatDistance(distanceInKm(userLocation, restaurantCoords))
@@ -57,7 +57,7 @@ function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
           <ThemedText style={styles.hours}>
           {[
       item.OpeningHours ? `Open ${item.OpeningHours}` : null,
-      distance ? `${distance} away` : null,
+      distance ? `${distance} away` : "Location unknown",
     ]
       .filter(Boolean)
       .join(" · ")}
