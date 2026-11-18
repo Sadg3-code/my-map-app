@@ -33,8 +33,8 @@ export default function App() {
         style={styles.map}
         provider={PROVIDER_GOOGLE}
         initialRegion={{
-          latitude: 62.2322,
-          longitude: 25.7368,
+          latitude: location?.latitude || 62.2322,
+          longitude: location?.longitude || 25.7368,
           latitudeDelta: 0.05,
           longitudeDelta: 0.05,
         }}
