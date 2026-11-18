@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import KaupunkiValikko from "@/components/city-selection";
 import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
@@ -30,9 +31,18 @@ export default function ListPage() {
   const [jarjestys, setJarjestys] = useState<Jarjestys>("aakkos");
   const [valikkoAuki, setValikkoAuki] = useState(false);
 
-  const suodatetut = ravintolat.filter((r) =>
-    r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase()),
-    )
+  const [valittuKaupunki, setValittuKaupunki] = useState<string | null>(null);
+
+  const suodatetut = ravintolat.filter((r) => {
+      const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase());
+      
+      const trimmattuOsoite = r.osoite.split(" ");
+      const kaupunki = trimmattuOsoite[trimmattuOsoite.length - 1];
+
+      const vastaaKaupunkia = !valittuKaupunki || kaupunki === valittuKaupunki;
+
+      return vastaaHakua && vastaaKaupunkia;
+    })
     .sort((a, b) => {
     if (jarjestys === "aakkos") {
       return a.RestaurantName.localeCompare(b.RestaurantName, "fi");
@@ -187,6 +197,10 @@ return (
           ⚙
         </Text>
       </Pressable>
+      <KaupunkiValikko 
+        valittuKaupunki={valittuKaupunki} 
+        onValitseKaupunki={setValittuKaupunki} 
+      />
     </View>
 
     <CollapsibleList
