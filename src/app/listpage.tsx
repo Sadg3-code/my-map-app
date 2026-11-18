@@ -18,6 +18,7 @@ import { useLocalSearchParams } from "expo-router";
   return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
 }
 
+
 function parseHours(h?: string) {
   if (!h) return null;
   const m = h.match(/(\d{1,2})[.:](\d{2})\s*[–—-]\s*(\d{1,2})[.:](\d{2})/);
