@@ -79,13 +79,21 @@ for url in urls:
         data = response.json()
         if isinstance(data, list):
             for item in data:
-                item["koordinaatit"] = url[2]
+                coords = url[2].split(", ")
+                lon =  coords[1]
+                lat = coords[0]
+                item["Latitude"] = lat
+                item["Longitude"] = lon
                 item["osoite"] = url[1]
 
             all_data.extend(data)
 
         else:
-            data["koordinaatit"] = url[2]
+            coords = url[2].split(", ")
+            lon =  coords[1]
+            lat = coords[0]
+            data["Latitude"] = lat
+            data["Longitude"] = lon
             data["osoite"] = url[1]
 
             all_data.append(data)

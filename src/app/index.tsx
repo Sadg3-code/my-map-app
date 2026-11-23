@@ -47,7 +47,7 @@ export default function App() {
         {ravintolat.map((ravintola) => (
           <Marker
             key={ravintola.id}
-            coordinate={{ latitude: parseFloat(ravintola.koordinaatit.split(',')[0]), longitude: parseFloat(ravintola.koordinaatit.split(',')[1]) }}
+            coordinate={{ latitude: parseFloat(ravintola.Latitude), longitude: parseFloat(ravintola.Longitude) }}
             title={ravintola.RestaurantName}
             description={ravintola.osoite}
             onCalloutPress={() => 
