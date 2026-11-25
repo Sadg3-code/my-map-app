@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -46,6 +47,12 @@ export default function ListPage() {
 
   const [haku, setHaku] = useState("");
 
+  const handleHakuChange = (teksti: string) => {
+    setHaku(teksti);
+    // Päivittää 'haku'-parametrin suoraan navigaattorin muistiin
+    router.setParams({ haku: teksti });
+  };
+
 
   const [jarjestys, setJarjestys] = useState<Jarjestys>("aakkos");
   const [valikkoAuki, setValikkoAuki] = useState(false);
@@ -53,7 +60,7 @@ export default function ListPage() {
   const [valittuKaupunki, setValittuKaupunki] = useState<string | null>(null);
 
   const suodatetut = ravintolat.filter((r) => {
-      const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase());
+      const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase()) || r.osoite.toLowerCase().includes(haku.trim().toLowerCase());
       
       const trimmattuOsoite = r.osoite.split(" ");
       const kaupunki = trimmattuOsoite[trimmattuOsoite.length - 1];
@@ -213,7 +220,7 @@ return (
     <View style={[styles.searchBox, searchPlatformStyle]}>
       <TextInput
         value={haku}
-        onChangeText={setHaku}
+        onChangeText={handleHakuChange}
         placeholder="Hae ravintolaa..."
         placeholderTextColor="#888"
         autoCorrect={false}

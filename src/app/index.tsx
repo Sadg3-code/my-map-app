@@ -1,29 +1,41 @@
-import { useRouter } from "expo-router";
+import { useFocusEffect, useGlobalSearchParams, useRouter } from "expo-router";
 import { StyleSheet, View } from "react-native";
 import MapView, { Marker, PROVIDER_GOOGLE } from "react-native-maps";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { getRavintolat } from "../../data/database";
 import useLocation from "../components/location";
 
 export default function App() {
   const [ravintolat, setRavintolat] = useState<any[]>([]);
   const { location } = useLocation();
+  const { haku } = useGlobalSearchParams<{ haku?: string }>();
+  const [ tallennettuHaku, setTallennettuHaku ] = useState("");
 
-    useEffect(() => {
-      async function data() {
-        //async funktio, jotta voidaan käyttää await
-        try {
-          const ravintolat = await getRavintolat();
-          setRavintolat(ravintolat);
-
-        } catch (error) {
-          console.error("Tietokantavirhe:", error);
-        }
+  //kun vaihdetaan sivua haku on ihan pienen hetken se arvo mikä saadaan listpagesta
+  //siks tallennetaan se tallennettuHakuun. 
+  // useFocusEffect ajetaan kun sivu tulee aktiiviseksi
+  useFocusEffect(
+    useCallback(() => {
+      if (haku !== undefined) {
+        console.log("Sivulle tultiin, haku on:", haku);
+        setTallennettuHaku(haku);
       }
+    }, [haku])
+  );
   
-      data();
-    }, []);
+  useEffect(() => {
+    async function data() {
+      try {
+        const ravintolat = await getRavintolat();
+        setRavintolat(ravintolat);
+      } catch (error) {
+        console.error("Tietokantavirhe:", error);
+      }
+    }
+  
+    data();
+  }, []);
 
 
   const router = useRouter();
