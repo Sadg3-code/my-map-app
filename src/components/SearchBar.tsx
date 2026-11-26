@@ -1,7 +1,5 @@
-import * as Location from "expo-location";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
-  ActivityIndicator,
   FlatList,
   Keyboard,
   StyleSheet,
@@ -12,136 +10,116 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-export type SearchPlace = {
+export type SearchItem = {
+  key: string; 
+  kind: "restaurant" | "city";
+  name: string;
+  subtitle?: string | null;
   latitude: number;
   longitude: number;
-  label: string;
-  delta: number; // suggested zoom: smaller = closer
+  zoom?: number; // Kaupungeille
+  restaurantId?: number; // Kaupungeille
 };
 
 type Props = {
-  onSelectPlace: (place: SearchPlace) => void;
-  biasLocation?: { latitude: number; longitude: number } | null;
+  items: SearchItem[];
+  onSelectItem: (item: SearchItem) => void;
   placeholder?: string;
 };
 
-const formatPlace = (p?: Location.LocationGeocodedAddress) =>
-  p ? [p.name, p.city || p.subregion, p.region, p.country].filter(Boolean).join(", ") : null;
+// Kirjaimet normalisoitu
+const exact = (s: string) => s.normalize("NFC").toLowerCase();
+
+
+const folded = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
 
 export default function SearchBar({
-  onSelectPlace,
-  biasLocation,
-  placeholder = "Hae kaupunkia tai paikkaa",
+  items,
+  onSelectItem,
+  placeholder = "Hae ravintolaa tai kaupunkia",
 }: Props) {
   const insets = useSafeAreaInsets();
   const [query, setQuery] = useState("");
-  const [results, setResults] = useState<SearchPlace[]>([]);
-  const [searching, setSearching] = useState(false);
-  const [error, setError] = useState("");
+  const [open, setOpen] = useState(false);
 
-  // Addresses (contain a number) zoom closer than cities
-  const zoomFor = (q: string) => (/\d/.test(q) ? 0.01 : 0.15);
+  const matches = useMemo(() => {
+    const raw = query.trim();
+    if (!raw) return [];
 
-  const systemSearch = async (q: string): Promise<SearchPlace[]> => {
-    const hits = await Location.geocodeAsync(q);
-    return Promise.all(
-      hits.slice(0, 5).map(async (h) => {
-        let label = q;
-        try {
-          const [p] = await Location.reverseGeocodeAsync({
-            latitude: h.latitude,
-            longitude: h.longitude,
-          });
-          label = formatPlace(p) || q;
-        } catch {}
-        return { latitude: h.latitude, longitude: h.longitude, label, delta: zoomFor(q) };
+    const qExact = exact(raw);
+    const qFolded = folded(raw);
+
+    const scored = items
+      .map((i) => {
+        const text = `${i.name} ${i.subtitle ?? ""}`;
+        let score: number;
+        if (exact(text).includes(qExact)) score = 0;
+        else if (folded(text).includes(qFolded)) score = 2;
+        else return null;
+
+        // Kaupunkeja priorisoidaan hakukyselyssä
+        if (i.kind === "city" && folded(i.name).startsWith(qFolded)) score -= 0.5;
+        return { i, score };
       })
-    );
-  };
+      .filter(Boolean) as { i: SearchItem; score: number }[];
 
-    // Fallback for devices where the system geocoder fails
-  const photonSearch = async (q: string): Promise<SearchPlace[]> => {
-    const bias = biasLocation
-      ? `&lat=${biasLocation.latitude}&lon=${biasLocation.longitude}`
-      : "";
-    const res = await fetch(
-      `https://photon.komoot.io/api/?q=${encodeURIComponent(q)}&limit=5${bias}`
-    );
-    const json = await res.json();
-    return (json.features ?? []).map((f: any) => {
-      const [lng, lat] = f.geometry.coordinates; // GeoJSON order is [lng, lat]
-      const p = f.properties;
-      return {
-        latitude: lat,
-        longitude: lng,
-        label: [p.name, p.city, p.state, p.country].filter(Boolean).join(", "),
-        delta: zoomFor(q),
-      };
-    });
-  };
+    return scored
+      .sort((a, b) => a.score - b.score)
+      .slice(0, 6)
+      .map((s) => s.i);
+  }, [query, items]);
 
-  const select = (place: SearchPlace) => {
+  const select = (item: SearchItem) => {
     Keyboard.dismiss();
-    setResults([]);
-    onSelectPlace(place);
+    setOpen(false);
+    setQuery(item.name);
+    onSelectItem(item);
   };
 
-  const handleSearch = async () => {
-    const q = query.trim();
-    if (!q) return;
-
-    Keyboard.dismiss();
-    setError("");
-    setResults([]);
-    setSearching(true);
-
-    try {
-      let places: SearchPlace[] = [];
-      try {
-        places = await systemSearch(q);
-      } catch {
-        // system geocoder unavailable, fall through to Photon
-      }
-      if (places.length === 0) {
-        places = await photonSearch(q);
-      }
-
-      if (places.length === 0) setError("Ei tuloksia");
-      else if (places.length === 1) select(places[0]);
-      else setResults(places);
-    } catch {
-      setError("Haku epäonnistui, tarkista verkkoyhteys");
-    } finally {
-      setSearching(false);
-    }
+  const handleSubmit = () => {
+    if (matches.length > 0) select(matches[0]); // Enter valitsee ylimmän vaihtoehdon
   };
+
+  const noResults = open && query.trim().length > 0 && matches.length === 0;
 
   return (
     <View style={[styles.container, { top: insets.top + 12 }]}>
-      <View style={styles.inputRow}>
-        <TextInput
-          style={styles.input}
-          placeholder={placeholder}
-          value={query}
-          onChangeText={setQuery}
-          onSubmitEditing={handleSearch}
-          returnKeyType="search"
-          autoCorrect={false}
-        />
-        {searching && <ActivityIndicator style={styles.spinner} />}
-      </View>
+      <TextInput
+        style={styles.input}
+        placeholder={placeholder}
+        value={query}
+        onChangeText={(t) => {
+          setQuery(t);
+          setOpen(true);
+        }}
+        onFocus={() => setOpen(true)}
+        onSubmitEditing={handleSubmit}
+        returnKeyType="search"
+        autoCorrect={false}
+        clearButtonMode="while-editing"
+      />
 
-      {!!error && <Text style={styles.error}>{error}</Text>}
+      {noResults && <Text style={styles.empty}>Ei tuloksia</Text>}
 
-      {results.length > 0 && (
+      {open && matches.length > 0 && (
         <FlatList
           keyboardShouldPersistTaps="handled"
-          data={results}
-          keyExtractor={(_, i) => String(i)}
+          data={matches}
+          keyExtractor={(i) => i.key}
           style={styles.list}
           renderItem={({ item }) => (
             <TouchableOpacity style={styles.row} onPress={() => select(item)}>
-              <Text>{item.label}</Text>
+              <Text style={styles.name}>
+                {item.kind === "city" ? "📍 " : "🍴 "}
+                {item.name}
+              </Text>
+              <Text style={styles.sub}>
+                {item.kind === "city" ? "Kaupunki" : item.subtitle ?? "Ravintola"}
+              </Text>
             </TouchableOpacity>
           )}
         />
@@ -152,18 +130,23 @@ export default function SearchBar({
 
 const styles = StyleSheet.create({
   container: { position: "absolute", width: "90%", alignSelf: "center", zIndex: 1 },
-  inputRow: { justifyContent: "center" },
   input: {
     height: 48,
     borderRadius: 10,
     paddingHorizontal: 16,
-    paddingRight: 44,
     fontSize: 16,
     backgroundColor: "#fff",
     elevation: 4,
   },
-  spinner: { position: "absolute", right: 14 },
-  error: { marginTop: 6, color: "#fff", backgroundColor: "#c0392b", padding: 8, borderRadius: 8 },
-  list: { backgroundColor: "#fff", borderRadius: 10, marginTop: 4, maxHeight: 260, elevation: 4 },
+  empty: {
+    marginTop: 6,
+    padding: 12,
+    borderRadius: 10,
+    backgroundColor: "#fff",
+    elevation: 4,
+  },
+  list: { backgroundColor: "#fff", borderRadius: 10, marginTop: 4, maxHeight: 280, elevation: 4 },
   row: { padding: 14, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: "#ddd" },
+  name: { fontSize: 16 },
+  sub: { fontSize: 13, color: "#666", marginTop: 2 },
 });

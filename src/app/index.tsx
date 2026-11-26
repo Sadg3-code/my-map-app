@@ -1,45 +1,82 @@
 import { useRouter } from "expo-router";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { StyleSheet, View } from "react-native";
 import MapView, { Marker, PROVIDER_GOOGLE } from "react-native-maps";
 
-import { useEffect, useState, useRef } from "react";
 import { getRavintolat } from "../../data/database";
+import SearchBar, { SearchItem } from "../components/SearchBar";
 import useLocation from "../components/location";
-import SearchBar, { SearchPlace } from "../components/SearchBar";
+import { CITIES } from "../../data/kaupungit";
+import { hidePoiStyle } from "../../data/mapstyle"
 
 export default function App() {
   const [ravintolat, setRavintolat] = useState<any[]>([]);
-  const [searchMarker, setSearchMarker] = useState<SearchPlace | null>(null);
   const { location } = useLocation();
   const mapRef = useRef<MapView>(null);
+  const markerRefs = useRef<Record<number, any>>({});
   const router = useRouter();
 
-
-    useEffect(() => {
-      async function data() {
-        //async funktio, jotta voidaan käyttää await
-        try {
-          const ravintolat = await getRavintolat();
-          setRavintolat(ravintolat);
-
-        } catch (error) {
-          console.error("Tietokantavirhe:", error);
-        }
+  useEffect(() => {
+    async function data() {
+      try {
+        setRavintolat(await getRavintolat());
+      } catch (error) {
+        console.error("Tietokantavirhe:", error);
       }
-  
-      data();
-    }, []);
+    }
+    data();
+  }, []);
 
-  const handleSelectPlace = (place: SearchPlace) => {
-    mapRef.current?.animateToRegion(
-      {
-        latitude: place.latitude,
-        longitude: place.longitude,
-        latitudeDelta: place.delta,
-        longitudeDelta: place.delta,
-      },
-      800
-    );
+  // Parsetaan koordinaatit ja filtteröidään ei validit ravintolat haun perusteella
+  const mapped = useMemo(
+    () =>
+      ravintolat.flatMap((r) => {
+        const [lat, lng] = String(r.koordinaatit ?? "").split(",").map(parseFloat);
+        if (isNaN(lat) || isNaN(lng)) return [];
+        return [{ ...r, latitude: lat, longitude: lng }];
+      }),
+    [ravintolat]
+  );
+
+  const searchItems: SearchItem[] = useMemo(
+    () => [
+      ...CITIES.map((c): SearchItem => ({
+        key: `c-${c.name}`,
+        kind: "city",
+        name: c.name,
+        latitude: c.latitude,
+        longitude: c.longitude,
+        zoom: c.zoom,
+      })),
+      ...mapped.map((r): SearchItem => ({
+        key: `r-${r.id}`,
+        kind: "restaurant",
+        name: r.RestaurantName,
+        subtitle: r.osoite,
+        latitude: r.latitude,
+        longitude: r.longitude,
+        restaurantId: r.id,
+      })),
+    ],
+    [mapped]
+  );
+
+  const handleSelectItem = (item: SearchItem) => {
+    // Wait for the keyboard to close, otherwise Android can cancel the animation
+    setTimeout(() => {
+      mapRef.current?.animateCamera(
+        {
+          center: { latitude: item.latitude, longitude: item.longitude },
+          zoom: item.kind === "city" ? item.zoom ?? 12 : 16,
+        },
+        { duration: 800 }
+      );
+
+      // Only restaurants have a callout to open
+      if (item.kind === "restaurant" && item.restaurantId != null) {
+        setTimeout(() => markerRefs.current[item.restaurantId!]?.showCallout(), 900);
+      }
+    }, 300);
   };
 
   return (
@@ -48,6 +85,7 @@ export default function App() {
         ref={mapRef}
         style={styles.map}
         provider={PROVIDER_GOOGLE}
+        customMapStyle={hidePoiStyle}
         initialRegion={{
           latitude: 62.2322,
           longitude: 25.7368,
@@ -63,27 +101,23 @@ export default function App() {
           />
         )}
 
-        {ravintolat.map((ravintola) => {
-          const [lat, lng] = String(ravintola.koordinaatit).split(",").map(parseFloat);
-          if (isNaN(lat) || isNaN(lng)) return null;
-          return (
-            <Marker
-              key={ravintola.id}
-              coordinate={{ latitude: lat, longitude: lng }}
-              title={ravintola.RestaurantName}
-              description={ravintola.osoite}
-              onCalloutPress={() =>
-                router.push({
-                  pathname: "/listpage",
-                  params: { open: ravintola.RestaurantName },
-                })
-              }
-            />
-          );
-        })}
+        {mapped.map((r) => (
+          <Marker
+            key={r.id}
+            ref={(m) => {
+              markerRefs.current[r.id] = m;
+            }}
+            coordinate={{ latitude: r.latitude, longitude: r.longitude }}
+            title={r.RestaurantName}
+            description={r.osoite}
+            onCalloutPress={() =>
+              router.push({ pathname: "/listpage", params: { open: r.RestaurantName } })
+            }
+          />
+        ))}
       </MapView>
 
-      <SearchBar onSelectPlace={handleSelectPlace} biasLocation={location} />
+      <SearchBar items={searchItems} onSelectItem={handleSelectItem} />
     </View>
   );
 }
