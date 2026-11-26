@@ -95,7 +95,7 @@ export default function ListPage() {
     return 0;
   });
   
-  const onAktiivinen = jarjestys !== "sijainti";
+  const onAktiivinen = jarjestys !== "aakkos";
 
 
   
