@@ -446,6 +446,51 @@
                         ]
                     }
                 ]
+            },
+            {
+                "Date": "2026-11-23T00:00:00+00:00",
+                "LunchTime": "10:45–16:00",
+                "SetMenus": [
+                    {
+                        "SortOrder": 5,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Palak Paneer tofusta (M, G, Veg, KELA)",
+                            "Riisiä (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 9,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Rapea ruiskalafilee (M, L, KELA)",
+                            "Lime-jogurttikastiketta (L, G)",
+                            "Perunasosetta (L, G)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 10,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Lihapyöryköitä (M, KELA, MUNATON, *)",
+                            "Kerma-pippurikastiketta (L, KELA)",
+                            "Perunasosetta (L, G)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 12,
+                        "Name": "Gluteeniton lounas 1",
+                        "Price": null,
+                        "Components": [
+                            "Minilihapullia (M, G)",
+                            "Kerma-pippurikastiketta (gluteeniton) (M, L, G)",
+                            "Perunasosetta (maidoton) (M, G, Veg)"
+                        ]
+                    }
+                ]
             }
         ],
         "ErrorText": null,
@@ -1788,7 +1833,9 @@
                         "SortOrder": 29,
                         "Name": null,
                         "Price": null,
-                        "Components": []
+                        "Components": [
+                            "Satokauden kasviksia (G, L, M, Veg)"
+                        ]
                     },
                     {
                         "SortOrder": 30,
