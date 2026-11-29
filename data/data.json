@@ -465,9 +465,13 @@
                         "Price": null,
                         "Components": [
                             "Palak Paneer tofusta (M, G, Veg, KELA)",
+<<<<<<< HEAD
                             "Riisiä (G, Veg)",
                             "Italian kasvispizza (vegaaninen) (Veg)",
                             "Italian kasvispizza (vegaaninen, gluteeniton) (G, Veg)"
+=======
+                            "Riisiä (G, Veg)"
+>>>>>>> 214a87040003ad5d310415b3ecb1d22239582538
                         ]
                     },
                     {
