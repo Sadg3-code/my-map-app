@@ -50,19 +50,32 @@ export default function ListPage() {
   const [jarjestys, setJarjestys] = useState<Jarjestys>("aakkos");
   const [valikkoAuki, setValikkoAuki] = useState(false);
 
+  function haeKaupunki(osoite: string): string {
+  const osat = osoite.split(" ");
+  return osat[osat.length - 1];
+  }
+
+
   const [valittuKaupunki, setValittuKaupunki] = useState<string | null>(null);
 
   const suodatetut = ravintolat.filter((r) => {
       const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase());
       
-      const trimmattuOsoite = r.osoite.split(" ");
-      const kaupunki = trimmattuOsoite[trimmattuOsoite.length - 1];
+      const kaupunki = haeKaupunki(r.osoite);
 
       const vastaaKaupunkia = !valittuKaupunki || kaupunki === valittuKaupunki;
 
       return vastaaHakua && vastaaKaupunkia;
     })
     .sort((a, b) => {
+
+    const kaupunkiVertailu = haeKaupunki(a.osoite).localeCompare(
+    haeKaupunki(b.osoite),
+    "fi"
+    );
+
+    if (kaupunkiVertailu !== 0) return kaupunkiVertailu;
+
     if (jarjestys === "aakkos") {
       return a.RestaurantName.localeCompare(b.RestaurantName, "fi");
     }
@@ -80,6 +93,20 @@ export default function ListPage() {
     return 0;
   });
   
+  const osiot = suodatetut.reduce<{ title: string; data: any[] }[]>((acc, r) => {
+  const kaupunki = haeKaupunki(r.osoite);
+  const viimeinen = acc[acc.length - 1];
+
+  if (viimeinen && viimeinen.title === kaupunki) {
+    viimeinen.data.push(r);
+  } else {
+    acc.push({ title: kaupunki, data: [r] });
+  }
+  return acc;
+  }, []);
+
+console.log(osiot);
+
   const onAktiivinen = jarjestys !== "aakkos";
 
 
@@ -243,7 +270,7 @@ return (
     </View>
 
     <CollapsibleList
-      data={suodatetut}
+      sections={osiot}
       openName={open}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
