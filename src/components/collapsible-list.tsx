@@ -57,8 +57,8 @@ function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
      <ThemedText style={styles.name}>{item.RestaurantName}</ThemedText>
           <ThemedText style={styles.hours}>
           {[
-      item.OpeningHours ? `Open ${item.OpeningHours}` : null,
-      distance ? `${distance} away` : "Location unknown",
+      item.OpeningHours ? `Avoinna ${item.OpeningHours}` : null,
+      distance ? `${distance} päässä` : "Sijaintitietoja ei saatavilla",
     ]
       .filter(Boolean)
       .join(" · ")}
