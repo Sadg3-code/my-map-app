@@ -7,12 +7,12 @@ import { Spacing } from "@/constants/theme";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
-  FlatList,
-  FlatListProps,
   Linking,
   Pressable,
+  SectionList,
+  SectionListProps,
   StyleSheet,
-  View,
+  View
 } from "react-native";
 
 export type Restaurant = {
@@ -85,8 +85,11 @@ function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
 
 
 
+type Section = { title: string; data: Restaurant[] };
+
 type Props = Omit<
-FlatListProps<Restaurant>, "renderItem" | "keyExtractor"
+  SectionListProps<Restaurant, Section>,
+  "renderItem" | "keyExtractor"
 > & {
   openName?: string;
 };
@@ -97,30 +100,40 @@ const getKey = (item: Restaurant) => item.RestaurantName ?? item.RestaurantUrl;
 
 export function CollapsibleList({openName, ...props}: Props) {
     const [expandedKey, setExpandedKey] = useState<string | null>(null);
-    const listRef = useRef<FlatList<Restaurant>>(null);
+    const listRef = useRef<SectionList<Restaurant, Section>>(null);
     const { location: userLocation } = useLocation();
 
     useEffect(() => {
-    if (!openName || !props.data) return;
-    const list = Array.from(props.data);
-    const index = list.findIndex((r) => r.RestaurantName === openName);
-    if (index === -1) return;
+    if (!openName || !props.sections) return;
 
-
-    setExpandedKey(getKey(list[index]));
-    listRef.current?.scrollToIndex({ index, animated: true });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    router.setParams({ open: undefined });
+    for (let s = 0; s < props.sections.length; s++) {
+    const i = props.sections[s].data.findIndex(
+      (r) => r.RestaurantName === openName
+    );
+    if (i !== -1) {
+      setExpandedKey(getKey(props.sections[s].data[i]));
+      listRef.current?.scrollToLocation({
+        sectionIndex: s,
+        itemIndex: i,
+        animated: true,
+      });
+      router.setParams({ open: undefined });
+      return;
+    }
+  }
 
 
   }, [openName, props.data]);
 
 
   return (
-    <FlatList
+    <SectionList
       ItemSeparatorComponent={() => <View style={styles.separator} />}
       keyExtractor={getKey}
       extraData={[expandedKey, userLocation]}
+      renderSectionHeader={({ section }) => (
+      <ThemedText style={styles.sectionHeader}>{section.title}</ThemedText>
+      )}
       renderItem={({ item }) => {
         const key = getKey(item);
         return (
@@ -135,11 +148,6 @@ export function CollapsibleList({openName, ...props}: Props) {
         );
       }}
       ref={listRef}
-      onScrollToIndexFailed={({ index }) => {
-        setTimeout(() => {
-          listRef.current?.scrollToIndex({ index, animated: true });
-        }, 300);
-      }}
       {...props}
     />
   );
@@ -163,4 +171,5 @@ const styles = StyleSheet.create({
   details: { marginTop: Spacing.two },
   link: { textDecorationLine: "underline" },
   separator: { height: Spacing.two },
+  sectionHeader: { fontSize: 18, fontWeight: "700", paddingVertical: Spacing.two },
 });
