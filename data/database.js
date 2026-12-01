@@ -6,6 +6,20 @@ const dbPromise = SQLite.openDatabaseAsync("database.db");
 
 export async function initDatabase() {
   const db = await dbPromise;
+
+  const cols = await db.getAllAsync("PRAGMA table_info(ravintolat)");
+  const names = cols.map((c) => c.name);
+  const stale =
+    names.length > 0 &&
+    !(names.includes("RestaurantName") && names.includes("RestaurantUrl"));
+
+  if (stale) {
+    // lounaat ensin, koska siinä on viiteavain ravintolat-tauluun
+    await db.execAsync(`
+      DROP TABLE IF EXISTS lounaat;
+      DROP TABLE IF EXISTS ravintolat;
+    `);
+  }
   //luodaan ravintolat taulu jos sitä ei vielä ole
   await db.execAsync(`
         CREATE TABLE IF NOT EXISTS ravintolat (
