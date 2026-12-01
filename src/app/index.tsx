@@ -9,7 +9,7 @@ import useLocation from "../components/location";
 export default function App() {
   const [ravintolat, setRavintolat] = useState<any[]>([]);
   const { location } = useLocation();
-  const { haku } = useGlobalSearchParams<{ haku?: string }>();
+  const { kaupunki } = useGlobalSearchParams<{ kaupunki?: string }>();
   const [ tallennettuHaku, setTallennettuHaku ] = useState("");
 
   //kun vaihdetaan sivua haku on ihan pienen hetken se arvo mikä saadaan listpagesta
@@ -17,11 +17,11 @@ export default function App() {
   // useFocusEffect ajetaan kun sivu tulee aktiiviseksi
   useFocusEffect(
     useCallback(() => {
-      if (haku !== undefined) {
-        console.log("Sivulle tultiin, haku on:", haku);
-        setTallennettuHaku(haku);
+      if (kaupunki !== undefined) {
+        console.log("Sivulle tultiin, kaupunki on:", kaupunki);
+        setTallennettuHaku(kaupunki);
       }
-    }, [haku])
+    }, [kaupunki])
   );
   
   useEffect(() => {

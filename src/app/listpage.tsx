@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -55,6 +56,11 @@ export default function ListPage() {
   const [valikkoAuki, setValikkoAuki] = useState(false);
 
   const [valittuKaupunki, setValittuKaupunki] = useState<string | null>(null);
+
+  function handleValitseKaupunki(arvo: string | null) {
+    setValittuKaupunki(arvo);
+    router.setParams({ kaupunki: arvo || "" });
+  }
 
   const suodatetut = ravintolat.filter((r) => {
       const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase()) || r.osoite.toLowerCase().includes(haku.trim().toLowerCase());
@@ -264,7 +270,7 @@ return (
       </Pressable>
       <KaupunkiValikko 
         valittuKaupunki={valittuKaupunki} 
-        onValitseKaupunki={setValittuKaupunki} 
+        onValitseKaupunki={handleValitseKaupunki} 
       />
     </View>
 
