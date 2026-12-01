@@ -1,20 +1,34 @@
-import { useRouter } from "expo-router";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useFocusEffect, useGlobalSearchParams, useRouter } from "expo-router";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { StyleSheet, View } from "react-native";
 import MapView, { Marker, PROVIDER_GOOGLE } from "react-native-maps";
 
 import { getRavintolat } from "../../data/database";
+import { CITIES } from "../../data/kaupungit";
+import { hidePoiStyle } from "../../data/mapstyle";
 import SearchBar, { SearchItem } from "../components/SearchBar";
 import useLocation from "../components/location";
-import { CITIES } from "../../data/kaupungit";
-import { hidePoiStyle } from "../../data/mapstyle"
 
 export default function App() {
   const [ravintolat, setRavintolat] = useState<any[]>([]);
   const { location } = useLocation();
+  const { kaupunki } = useGlobalSearchParams<{ kaupunki?: string }>();
+  const [ tallennettuHaku, setTallennettuHaku ] = useState("");
   const mapRef = useRef<MapView>(null);
   const markerRefs = useRef<Record<number, any>>({});
   const router = useRouter();
+
+  //kun vaihdetaan sivua haku on ihan pienen hetken se arvo mikä saadaan listpagesta
+  //siks tallennetaan se tallennettuHakuun. 
+  // useFocusEffect ajetaan kun sivu tulee aktiiviseksi
+  useFocusEffect(
+    useCallback(() => {
+      if (kaupunki !== undefined) {
+        setTallennettuHaku(kaupunki);
+        selectCityByName(kaupunki);
+      }
+    }, [kaupunki])
+  );
 
   useEffect(() => {
     async function data() {
@@ -27,11 +41,28 @@ export default function App() {
     data();
   }, []);
 
+
+  const selectCityByName = (name: string) => {
+    const city = CITIES.find((c) => c.name === name);
+    if (!city) return; // not found
+    handleSelectItem(toCityItem(city));
+  };
+
+  const toCityItem = (c: (typeof CITIES)[number]): SearchItem => ({
+    key: `c-${c.name}`,
+    kind: "city",
+    name: c.name,
+    latitude: c.latitude,
+    longitude: c.longitude,
+    zoom: c.zoom,
+  });
+ 
   // Parsetaan koordinaatit ja filtteröidään ei validit ravintolat haun perusteella
   const mapped = useMemo(
     () =>
       ravintolat.flatMap((r) => {
-        const [lat, lng] = String(r.koordinaatit ?? "").split(",").map(parseFloat);
+        const lat = parseFloat(String(r.Latitude).replace(",", "."));
+        const lng = parseFloat(String(r.Longitude).replace(",", "."));
         if (isNaN(lat) || isNaN(lng)) return [];
         return [{ ...r, latitude: lat, longitude: lng }];
       }),
@@ -78,6 +109,7 @@ export default function App() {
       }
     }, 300);
   };
+
 
   return (
     <View style={styles.container}>
