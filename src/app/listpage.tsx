@@ -105,7 +105,7 @@ export default function ListPage() {
   return acc;
   }, []);
 
-console.log(osiot);
+//console.log(osiot);
 
   const onAktiivinen = jarjestys !== "aakkos";
 
