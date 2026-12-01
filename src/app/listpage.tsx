@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { distanceInKm, parseCoords } from "@/components/distance-calculator";
+import useLocation from "@/components/location";
+
 import KaupunkiValikko from "@/components/city-selection";
 import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
@@ -38,7 +41,7 @@ function openStatus(h: string | undefined, nowMin: number) {
   return { group: 2, key: 0 };
 }
 
-  type Jarjestys = "aakkos" | "kaanteinen" | "aukiolo";
+  type Jarjestys = "aakkos" | "kaanteinen" | "aukiolo" | "sijainti";
 
 export default function ListPage() {
 
@@ -46,6 +49,7 @@ export default function ListPage() {
 
   const [haku, setHaku] = useState("");
 
+  const { location } = useLocation();
 
   const [jarjestys, setJarjestys] = useState<Jarjestys>("aakkos");
   const [valikkoAuki, setValikkoAuki] = useState(false);
@@ -75,6 +79,17 @@ export default function ListPage() {
       const sb = openStatus(b.OpeningHours, nowMin);
       if (sa.group !== sb.group) return sa.group - sb.group;
       if (sa.key !== sb.key) return sa.key - sb.key;
+      return a.RestaurantName.localeCompare(b.RestaurantName, "fi");
+    }
+    if (jarjestys === "sijainti") {
+      const ca = parseCoords(a.koordinaatit);
+      const cb = parseCoords(b.koordinaatit);
+      
+      if (location && ca && cb) {
+        return distanceInKm(location, ca) - distanceInKm(location, cb);
+      }
+      if (ca && !cb) return -1; // ilman koordinaatteja loppuun
+      if (!ca && cb) return 1;
       return a.RestaurantName.localeCompare(b.RestaurantName, "fi");
     }
     return 0;
@@ -189,7 +204,7 @@ return (
                   setValikkoAuki(false);
                 }}
               >
-                <Text style={styles.menuText}>Käänteinen (Ö–A) [testi]</Text>
+                <Text style={styles.menuText}>Käänteinen (Ö–A)</Text>
                 {jarjestys === "kaanteinen" && (
                   <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
                 )}
@@ -206,7 +221,18 @@ return (
                   <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
                 )}
               </Pressable>
-            {/* myöhemmin: Etäisyys-vaihtoehto tähän */}
+              <Pressable
+                style={styles.menuItem}
+                onPress={() => {
+                  setJarjestys("sijainti");
+                  setValikkoAuki(false);
+                }}
+              >
+                <Text style={styles.menuText}>Sijainti</Text>
+                {jarjestys === "sijainti" && (
+                  <Text style={{ color: "#2f80ed", fontSize: 18 }}>✓</Text>
+                )}
+              </Pressable>
           </View>
         </Pressable>
       </Modal>
