@@ -222,7 +222,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.232523466529535, 25.737143555782566",
+        "Latitude": "62.232523466529535",
+        "Longitude": "25.737143555782566",
         "osoite": "Mattilanniemi 2, 40100 Jyväskylä"
     },
     {
@@ -408,7 +409,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.235124671359195, 25.731022799117525",
+        "Latitude": "62.235124671359195",
+        "Longitude": "25.731022799117525",
         "osoite": "Keskussairaalantie 2, 40600 Jyväskylä"
     },
     {
@@ -598,7 +600,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23472156083213, 25.7284676981236",
+        "Latitude": "62.23472156083213",
+        "Longitude": "25.7284676981236",
         "osoite": "Keskussairaalantie 4, 40600 Jyväskylä"
     },
     {
@@ -736,7 +739,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.237860174261506, 25.735359928635155",
+        "Latitude": "62.237860174261506",
+        "Longitude": "25.735359928635155",
         "osoite": "Seminaarinkatu 15, 40100 Jyväskylä"
     },
     {
@@ -828,7 +832,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.236255475616375, 25.732362686459776",
+        "Latitude": "62.236255475616375",
+        "Longitude": "25.732362686459776",
         "osoite": "Seminaarinkatu 15, 40100 Jyväskylä"
     },
     {
@@ -964,7 +969,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23564616618964, 25.731021028800402",
+        "Latitude": "62.23564616618964",
+        "Longitude": "25.731021028800402",
         "osoite": "Keskussairaalantie 4, 40620 Jyväskylä"
     },
     {
@@ -1119,7 +1125,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.234024663141895, 25.732730171131266",
+        "Latitude": "62.234024663141895",
+        "Longitude": "25.732730171131266",
         "osoite": "Alvar Aallon katu 9, 40600 Jyväskylä"
     },
     {
@@ -1203,7 +1210,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.22956187574303, 25.739578026950536",
+        "Latitude": "62.22956187574303",
+        "Longitude": "25.739578026950536",
         "osoite": "Survontie 9, 40500 Jyväskylä"
     },
     {
@@ -1342,7 +1350,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23017977707861, 25.741492186488653",
+        "Latitude": "62.23017977707861",
+        "Longitude": "25.741492186488653",
         "osoite": "Survontie 9, 40500 Jyväskylä"
     },
     {
@@ -1647,7 +1656,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.24844013648593, 25.70939269997115",
+        "Latitude": "62.24844013648593",
+        "Longitude": "25.70939269997115",
         "osoite": "Taitoniekantie 9, 40740 Jyväskylä"
     },
     {
@@ -1767,7 +1777,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23977245524492, 25.735199026951804",
+        "Latitude": "62.23977245524492",
+        "Longitude": "25.735199026951804",
         "osoite": "Pitkäkatu 1, 40100 Jyväskylä"
     },
     {
@@ -2198,7 +2209,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23803813485137, 25.73555008091931",
+        "Latitude": "62.23803813485137",
+        "Longitude": "25.73555008091931",
         "osoite": "Seminaarinkatu 15 B, 40100 Jyväskylä"
     },
     {
@@ -2411,7 +2423,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23324795889539, 25.73845530975302",
+        "Latitude": "62.23324795889539",
+        "Longitude": "25.73845530975302",
         "osoite": "Mattilanniemi 6, 40100 Jyväskylä"
     },
     {
@@ -2622,7 +2635,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.89528473001774, 27.64111552503977",
+        "Latitude": "62.89528473001774",
+        "Longitude": "27.64111552503977",
         "osoite": "Yliopistonranta 1 C, 70600 Kuopio"
     },
     {
@@ -2821,7 +2835,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.895505390986855, 27.641537242328944",
+        "Latitude": "62.895505390986855",
+        "Longitude": "27.641537242328944",
         "osoite": "Yliopistonrinne 3 70210 Kuopio"
     },
     {
@@ -3063,7 +3078,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.89301678467886, 27.635722185872137",
+        "Latitude": "62.89301678467886",
+        "Longitude": "27.635722185872137",
         "osoite": "Yliopistonranta 8 E, 70210 Kuopio"
     },
     {
@@ -3315,8 +3331,33 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.891008733965705, 27.636581842230115",
+        "Latitude": "62.891008733965705",
+        "Longitude": "27.636581842230115",
         "osoite": "Savilahdentie 6, 70210 Kuopio"
+    },
+    {
+        "RestaurantName": "Cafe Snellari",
+        "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/cafe-snellari/",
+        "Latitude": "62.894475654143456",
+        "Longitude": "27.641174013492947",
+        "osoite": "Yliopistonranta 8 70210 Kuopio",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Antell Round",
+        "RestaurantUrl": "https://antell.fi/lounas/kuopio/round/",
+        "Latitude": "62.88888424175574",
+        "Longitude": "27.62812878179108",
+        "osoite": "Microkatu 1, 70211 Kuopio",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Antell Highway",
+        "RestaurantUrl": "https://antell.fi/lounas/kuopio/highway/",
+        "Latitude": "62.89048913952262",
+        "Longitude": "27.64036440322753",
+        "osoite": "Viestikatu 7, 70600 Kuopio",
+        "Lounaat": []
     },
     {
         "RestaurantName": "Reaktori",
@@ -3689,7 +3730,8 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "61.45083259952387, 23.85854182556098",
+        "Latitude": "61.45083259952387",
+        "Longitude": "23.85854182556098",
         "osoite": "Korkeakoulunkatu 7 33720 Tampere"
     },
     {
@@ -3892,7 +3934,232 @@
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "61.49335716213214, 23.78000714235205",
+        "Latitude": "61.49335716213214",
+        "Longitude": "23.78000714235205",
         "osoite": "Kanslerinrinne 1 33100 Tampere"
+    },
+    {
+        "RestaurantName": "Ravintola Linna",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintola-linna",
+        "Latitude": "61.49543831770664",
+        "Longitude": "23.777809810508593",
+        "osoite": "Kalevantie 5, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Hertsi",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintola-hertsi",
+        "Latitude": "61.45008672727912",
+        "Longitude": "23.85672402584721",
+        "osoite": "Korkeakoulunkatu 4, 33720 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Konehuone",
+        "RestaurantUrl": "https://juvenes.fi/konehuone/",
+        "Latitude": "61.4490120141051",
+        "Longitude": "23.8587597977471",
+        "osoite": "Korkeakoulunkatu 6 A, 33720 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Alakuppila",
+        "RestaurantUrl": "https://juvenes.fi/alakuppila/",
+        "Latitude": "61.4941768020496",
+        "Longitude": "23.779757712276233",
+        "osoite": "Kalevantie 4, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Yläkuppila",
+        "RestaurantUrl": "https://juvenes.fi/ylakuppila/",
+        "Latitude": "61.49419460094926",
+        "Longitude": "23.779774056760914",
+        "osoite": "Kalevantie 4, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "YO Ravintola",
+        "RestaurantUrl": "https://juvenes.fi/yo-ravintola/",
+        "Latitude": "61.49419460094926",
+        "Longitude": "23.779774056760914",
+        "osoite": "Kalevantie 4, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Rata",
+        "RestaurantUrl": "https://juvenes.fi/rata/",
+        "Latitude": "61.50175606186842",
+        "Longitude": "23.802599084681347",
+        "osoite": "Uimalankatu 1 A, 33540 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Frenckell",
+        "RestaurantUrl": "https://juvenes.fi/frenckell/",
+        "Latitude": "61.50020234305936",
+        "Longitude": "23.761023513516978",
+        "osoite": "Frenckellinaukio 2 H, 33210 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Arvo",
+        "RestaurantUrl": "https://juvenes.fi/arvo/",
+        "Latitude": "61.50693942199702",
+        "Longitude": "23.822514198175334",
+        "osoite": "Arvo Ylpön katu 34, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Lea",
+        "RestaurantUrl": "https://juvenes.fi/lea/",
+        "Latitude": "61.50693942199702",
+        "Longitude": "23.822514198175334",
+        "osoite": "Arvo Ylpön katu 34, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Pikante Ravintola Pulssi",
+        "RestaurantUrl": "https://pikante.fi/toimipaikka/ravintola-finn-medi/",
+        "Latitude": "61.506373160420075",
+        "Longitude": "23.812341755846383",
+        "osoite": "Arvo Ylpön katu 4, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Misteli",
+        "RestaurantUrl": "https://pikante.fi/toimipaikka/ravintola-misteli/",
+        "Latitude": "61.504010237683275",
+        "Longitude": "23.81157285525402",
+        "osoite": "Teiskontie 35, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Campusravita",
+        "RestaurantUrl": "https://www.campusravita.fi/",
+        "Latitude": "61.50395753928296",
+        "Longitude": "23.809120691738833",
+        "osoite": "Kuntokatu 3, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Apila",
+        "RestaurantUrl": "https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Apila/Page/Restaurant",
+        "Latitude": "65.01006991719976",
+        "Longitude": "25.519591444843385",
+        "osoite": "Kajaanintie 50, 90029 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Kanerva",
+        "RestaurantUrl": "https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kanerva/Page/Restaurant",
+        "Latitude": "65.01396762210608",
+        "Longitude": "25.513979422116588",
+        "osoite": "Peltolantie 5, 90230 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Juve",
+        "RestaurantUrl": "https://juvenes.fi/juve/",
+        "Latitude": "65.05918283322747",
+        "Longitude": "25.46615878226272",
+        "osoite": "Erkki Koiso-Kanttilankatu, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Kantakortteli",
+        "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/oulu/kantakortteli/",
+        "Latitude": "65.00925315086388",
+        "Longitude": "25.47050373689014",
+        "osoite": "Albertinkatu 16, 90100 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Alwari",
+        "RestaurantUrl": "https://juvenes.fi/alwari/",
+        "Latitude": "65.00902630709356",
+        "Longitude": "25.5095060062074",
+        "osoite": "Kiviharjuntie 4, 90220 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Restaurant Foobar",
+        "RestaurantUrl": "https://juvenes.fi/foobar/",
+        "Latitude": "65.05829109052121",
+        "Longitude": "25.467647052274216",
+        "osoite": "Pentti Kaiteran katu 1, 90014 Oulun yliopisto",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintolat Hilla ja Mustikka",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka",
+        "Latitude": "65.06064803477096",
+        "Longitude": "25.4651218575987",
+        "osoite": "Biologintie 5, 90014 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Kielo",
+        "RestaurantUrl": "https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kielo/Page/Restaurant",
+        "Latitude": "65.00786944556042",
+        "Longitude": "25.514925498817274",
+        "osoite": "Kajaanintie 50, 90029 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Restaurant Mara",
+        "RestaurantUrl": "https://juvenes.fi/mara/",
+        "Latitude": "65.06110900996892",
+        "Longitude": "25.468059316908796",
+        "osoite": "Erkki Koiso-Kanttilankatu, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Medisiina",
+        "RestaurantUrl": "https://juvenes.fi/medisiina/",
+        "Latitude": "65.00740184778311",
+        "Longitude": "25.52492107234973",
+        "osoite": "Aapistie 5 A, 90220 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Pekuri",
+        "RestaurantUrl": "https://ravintolapekuri.fi/lounas/",
+        "Latitude": "65.01198565698287",
+        "Longitude": "25.46805580123459",
+        "osoite": "Torikatu 15-17, 90100 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Preludi",
+        "RestaurantUrl": "https://www.uniresta.fi/preludi/",
+        "Latitude": "65.00321254059034",
+        "Longitude": "25.480151321693043",
+        "osoite": "Leevi Madetojan katu 1-3, 90140 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Restaurant Kerttu",
+        "RestaurantUrl": "https://juvenes.fi/ravintola-kerttu/",
+        "Latitude": "65.05932460679318",
+        "Longitude": "25.46617553106987",
+        "osoite": "Pentti Kaiteran katu 1, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Voltti",
+        "RestaurantUrl": "https://juvenes.fi/voltti/",
+        "Latitude": "65.05829759083036",
+        "Longitude": "25.46673055815405",
+        "osoite": "Erkki Koiso-Kanttilankatu, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Kahvila Puolukka",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka/kahvila-puolukka",
+        "Latitude": "65.0606186139264",
+        "Longitude": "25.465093935732106",
+        "osoite": "Biologintie 5, 90014 Oulu",
+        "Lounaat": []
     }
 ]
