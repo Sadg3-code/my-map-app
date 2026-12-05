@@ -6,24 +6,23 @@
         "Footer": "Piaton salaatti- ja keittobuffet löytyy kahvilan edustalta. Keitto- ja salaattilounaan voi maksaa kahvilan kassalle. Keittolounas klo 10.30-14.00",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": [
                     {
-                        "SortOrder": 6,
+                        "SortOrder": 22,
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Marokkolaisia kasvispihvejä (*, G, ILM, L, M, Veg)",
-                            "Chiligurttia (*, A, G, ILM, L, M, Veg)"
+                            "Currylla maustettuja kukkakaalipyöryköitä - Aloo Gobi  (G, ILM, L, M, Veg, VS)"
                         ]
                     },
                     {
-                        "SortOrder": 26,
+                        "SortOrder": 24,
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Savupalvi-pekonipastaa (*, A, L)"
+                            "Burgundinpataa keittiön tapaan (*, A, G, L, M, VS)"
                         ]
                     },
                     {
@@ -31,20 +30,21 @@
                         "Name": "From the table",
                         "Price": null,
                         "Components": [
-                            "Paahdettua kirjolohta ja satokauden kasviksia (*, A, G, ILM, L, M)",
-                            "Dijon-perunamuusia (*, A, G, ILM, L)"
+                            "Kanaa Kiovan tapaan (A, L, VS)",
+                            "Paahdettuja juureksia (G, L, M, Veg)"
                         ]
                     }
                 ]
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.232523466529535, 25.737143555782566",
+        "Latitude": "62.232523466529535",
+        "Longitude": "25.737143555782566",
         "osoite": "Mattilanniemi 2, 40100 Jyväskylä"
     },
     {
@@ -54,7 +54,7 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-30T00:00:00+00:00",
+                "Date": "2026-12-07T00:00:00+00:00",
                 "LunchTime": "10:45–16:00",
                 "SetMenus": [
                     {
@@ -62,9 +62,9 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Päivän kasvispihvit ()",
-                            "Kurkkutsatsikia (L, G, KELA)",
-                            "Kuorellisia paahdettuja perunoita (G, Veg)"
+                            "Pinaattilettuja (L)",
+                            "Puolukkahilloa (G, Veg)",
+                            "Perunasosetta (L, G)"
                         ]
                     },
                     {
@@ -72,58 +72,8 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Päivän kasvispihvit ()",
-                            "Kurkkutsatsikia (vegaaninen) (M, G)",
-                            "Kuorellisia paahdettuja perunoita (G, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 9,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "TexMex Kanalasagnettea (L, KELA)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 10,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Jauhelihapuikkoja (M, L)",
-                            "Chili-inkiväärikastiketta (L, G)",
-                            "Kuorellisia paahdettuja perunoita (G, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 12,
-                        "Name": "Gluteeniton lounas 1",
-                        "Price": null,
-                        "Components": [
-                            "TexMex Kanalasagnettea (gluteeniton, maidoton) (M, G, KELA)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 13,
-                        "Name": "Gluteeniton lounas 2",
-                        "Price": null,
-                        "Components": [
-                            "Minilihapullia (M, G)",
-                            "Chili-inkiväärikastiketta (maidoton) (M, G, Veg)"
-                        ]
-                    }
-                ]
-            },
-            {
-                "Date": "2026-12-01T00:00:00+00:00",
-                "LunchTime": "10:45–16:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 5,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Kasvisnakkikastiketta (M, G, KELA)",
+                            "Pinaattilettuja (gluteeniton, vegaaninen) (G, Veg, KELA)",
+                            "Puolukkahilloa (G, Veg)",
                             "Perunasosetta (vegaaninen) (M, G, Veg)"
                         ]
                     },
@@ -132,8 +82,8 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Korianteri-limeturskaa MSC (M, MUNATON, SOIJATON)",
-                            "Yrttikermaviiliä (L, G)",
+                            "Rapeita kalapaloja MSC (M, KELA)",
+                            "Sitruunakastiketta (L, KELA)",
                             "Perunasosetta (L, G)"
                         ]
                     },
@@ -142,8 +92,8 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Marry me - kanakastiketta (L, G, KELA)",
-                            "Riisiä (G, Veg)"
+                            "Jauhelihakastiketta (M, KELA)",
+                            "Perunaa (G, Veg)"
                         ]
                     },
                     {
@@ -152,13 +102,21 @@
                         "Price": null,
                         "Components": [
                             "Rapeita kalapaloja (gluteeniton) (M, G)",
-                            "Yrtti-kauragurttia (M, Veg)"
+                            "Sitruunakastiketta (gluteeniton, maidoton) (M, G, KELA)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 13,
+                        "Name": "Gluteeniton lounas 2",
+                        "Price": null,
+                        "Components": [
+                            "Jauhelihakastiketta (gluteeniton) (M, G, KELA)"
                         ]
                     }
                 ]
             },
             {
-                "Date": "2026-12-02T00:00:00+00:00",
+                "Date": "2026-12-08T00:00:00+00:00",
                 "LunchTime": "10:45–16:00",
                 "SetMenus": [
                     {
@@ -166,39 +124,7 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Tofua ja kasviksia teriyakikastikkeessa (G, Veg, KELA)",
-                            "Riisiä (G, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 9,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Tomaattista kalapataa (M, KELA)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 10,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Pyttipannua (M, G)",
-                            "Paistettu kananmuna (M, G)"
-                        ]
-                    }
-                ]
-            },
-            {
-                "Date": "2026-12-03T00:00:00+00:00",
-                "LunchTime": "10:45–16:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 5,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Halloumi pizzaa ()"
+                            "Riisipuuroa (vegaaninen, gluteeniton) (M, G, Veg, KELA)"
                         ]
                     },
                     {
@@ -206,7 +132,13 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Kylmäsavutofu-pikkelisipuli pizzaa (Veg)"
+                            "Perinteistä sienisalaattia (vegaaninen) (G, Veg)",
+                            "Rosollin kastiketta (vegaaninen) (G, Veg)",
+                            "Vöner-joulupaistia (Veg)",
+                            "Sinappi-omenakastiketta (vegaaninen, gluteeniton) (M, G)",
+                            "Lanttulaatikkoa (vegaaninen) (G, Veg)",
+                            "Imellettyä perunalaatikkoa (Veg)",
+                            "Vegaaninen tähtitorttu (Veg)"
                         ]
                     },
                     {
@@ -214,8 +146,52 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Chilikalaa (L, KELA, SOIJATON, SÄILAINEET, *)",
-                            "Keltaista sitruunajogurttia (L, G, KELA)",
+                            "Lohikiusausta (L, G)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 10,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Perinteistä sienisalaattia (L, G)",
+                            "Vihersalaattia joulupöytään ()",
+                            "Herneitä ()",
+                            "Rosolli (G, Veg)",
+                            "Rosollin kastike (L, G)",
+                            "Mustaherukkasilliä (M, G)",
+                            "Perunaa (G, Veg)",
+                            "Perinteistä joulukinkkua (M, G)",
+                            "Ilokiven sinappia (L, G)",
+                            "Sinappi-omenakastiketta (M)",
+                            "Lanttulaatikkoa (L, G)",
+                            "Porkkanalaatikkoa (G, Veg)",
+                            "Perunalaatikkoa (L, G)",
+                            "Tähtitorttu (Veg)",
+                            "Gluteeniton tähtitorttu ()",
+                            "Glögiä ()"
+                        ]
+                    }
+                ]
+            },
+            {
+                "Date": "2026-12-09T00:00:00+00:00",
+                "LunchTime": "10:45–16:00",
+                "SetMenus": [
+                    {
+                        "SortOrder": 5,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kasvispaellaa (M, G, Veg, KELA)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 9,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kalagratiinia (L, KELA)",
                             "Perunaa (G, Veg)"
                         ]
                     },
@@ -224,8 +200,8 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Possua punaviinikastikkeessa (M, G, KELA)",
-                            "Perunaa (G, Veg)"
+                            "Minilihapyöryköitä ja tulista tomaattikastiketta (M, G)",
+                            "Cappelli pastaa (Veg, KELA)"
                         ]
                     },
                     {
@@ -233,15 +209,22 @@
                         "Name": "Gluteeniton lounas 1",
                         "Price": null,
                         "Components": [
-                            "Halloumipizzaa (gluteeniton) (G)",
-                            "Chilikalaa (gluteeniton) (M, G, KELA)",
-                            "Keltaista sitruuna-kauragurttia (M, G, Veg)"
+                            "Kalagratiinia (maidoton, gluteeniton) (M, G, KELA)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 13,
+                        "Name": "Gluteeniton lounas 2",
+                        "Price": null,
+                        "Components": [
+                            "Minilihapyöryköitä ja tulista tomaattikastiketta (M, G)",
+                            "Fusilli pastaa (gluteeniton) (M, G, Veg)"
                         ]
                     }
                 ]
             },
             {
-                "Date": "2026-12-04T00:00:00+00:00",
+                "Date": "2026-12-10T00:00:00+00:00",
                 "LunchTime": "10:45–16:00",
                 "SetMenus": [
                     {
@@ -249,15 +232,10 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Kesäkurpitsaherkkua (L, KELA)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 7,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Kesäkurpitsaherkkua (gluteeniton) (G, Veg, KELA)"
+                            "Kasviskepukoita (G, Veg, KELA)",
+                            "Tomaatti-timjamikastiketta (M, Veg, KELA)",
+                            "Tomaatti-timjamikastiketta (gluteeniton) (M, G, Veg, KELA)",
+                            "Perunaa (G, Veg)"
                         ]
                     },
                     {
@@ -265,8 +243,8 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Hunajaista kalkkunapataa (L, G, KELA)",
-                            "Riisiä (G, Veg)"
+                            "Palermon kanapastaa (L, KELA)",
+                            "Pastaa JBA korispelaajille! ()"
                         ]
                     },
                     {
@@ -274,16 +252,66 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Jättilihapullia (M, L, G)",
-                            "Tomaattikastiketta lihapyöryköille (gluteeniton) (M, G, KELA)",
+                            "Poro-pekonikiusausta (L, G)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 12,
+                        "Name": "Gluteeniton lounas 1",
+                        "Price": null,
+                        "Components": [
+                            "Palermon kanapastaa (gluteeniton) (M, G, KELA)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "Date": "2026-12-11T00:00:00+00:00",
+                "LunchTime": "10:45–16:00",
+                "SetMenus": [
+                    {
+                        "SortOrder": 5,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kookos-tofukorma (G, Veg, KELA)",
+                            "Riisiä (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 9,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Jauhelihapihvejä (M, L, KELA, *)",
+                            "Kerma-pippurikastiketta (L, KELA)",
                             "Paistettuja perunoita \"Steakhouse\" (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 10,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Pesto-kanakastiketta (L, G)",
+                            "Riisiä (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 12,
+                        "Name": "Gluteeniton lounas 1",
+                        "Price": null,
+                        "Components": [
+                            "Jauhelihapihvejä (gluteeniton) (M, G)",
+                            "Kerma-pippurikastiketta (gluteeniton) (M, L, G)"
                         ]
                     }
                 ]
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.235124671359195, 25.731022799117525",
+        "Latitude": "62.235124671359195",
+        "Longitude": "25.731022799117525",
         "osoite": "Keskussairaalantie 2, 40600 Jyväskylä"
     },
     {
@@ -293,18 +321,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23472156083213, 25.7284676981236",
+        "Latitude": "62.23472156083213",
+        "Longitude": "25.7284676981236",
         "osoite": "Keskussairaalantie 4, 40600 Jyväskylä"
     },
     {
@@ -314,18 +343,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.237860174261506, 25.735359928635155",
+        "Latitude": "62.237860174261506",
+        "Longitude": "25.735359928635155",
         "osoite": "Seminaarinkatu 15, 40100 Jyväskylä"
     },
     {
@@ -335,18 +365,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.236255475616375, 25.732362686459776",
+        "Latitude": "62.236255475616375",
+        "Longitude": "25.732362686459776",
         "osoite": "Seminaarinkatu 15, 40100 Jyväskylä"
     },
     {
@@ -356,18 +387,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23564616618964, 25.731021028800402",
+        "Latitude": "62.23564616618964",
+        "Longitude": "25.731021028800402",
         "osoite": "Keskussairaalantie 4, 40620 Jyväskylä"
     },
     {
@@ -377,18 +409,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.234024663141895, 25.732730171131266",
+        "Latitude": "62.234024663141895",
+        "Longitude": "25.732730171131266",
         "osoite": "Alvar Aallon katu 9, 40600 Jyväskylä"
     },
     {
@@ -398,18 +431,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.22956187574303, 25.739578026950536",
+        "Latitude": "62.22956187574303",
+        "Longitude": "25.739578026950536",
         "osoite": "Survontie 9, 40500 Jyväskylä"
     },
     {
@@ -419,18 +453,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23017977707861, 25.741492186488653",
+        "Latitude": "62.23017977707861",
+        "Longitude": "25.741492186488653",
         "osoite": "Survontie 9, 40500 Jyväskylä"
     },
     {
@@ -440,7 +475,7 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": "12:00–17:00",
                 "SetMenus": [
                     {
@@ -448,8 +483,7 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Makean hapanta tofu-kasviswokkia - Tofua Kung Pao (*, A, G, ILM, L, M, Veg, VS)",
-                            "Tummaa riisiä (*, G, L, M, Veg)"
+                            "BBQ-maustettua seitanpastaa L, M, Veg ()"
                         ]
                     },
                     {
@@ -463,8 +497,7 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Makean hapanta tofu-kasviswokkia - Tofua Kung Pao (*, A, G, ILM, L, M, Veg, VS)",
-                            "Tummaa riisiä (*, G, L, M, Veg)"
+                            "BBQ-maustettua seitanpastaa L, M, Veg ()"
                         ]
                     },
                     {
@@ -472,8 +505,7 @@
                         "Name": "Lounas",
                         "Price": null,
                         "Components": [
-                            "Broileria vihreässä currykastikkeessa - Green Curry (*, G, ILM, L, M)",
-                            "Tummaa riisiä (*, G, L, M, Veg)"
+                            "Yrteillä maustettua jauheliha-tomaattipastaa\n (*, A, L, M)"
                         ]
                     },
                     {
@@ -485,18 +517,14 @@
                 ]
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
-                "LunchTime": "12:00–17:00",
+                "Date": "2026-12-06T00:00:00+00:00",
+                "LunchTime": null,
                 "SetMenus": [
                     {
                         "SortOrder": 3,
                         "Name": "Lounas",
                         "Price": null,
-                        "Components": [
-                            "Tex Mex maustettuja kasvispyöryköitä\n (A, G, ILM, L, M, Veg)",
-                            "Chilimajoneesia (A, G, L, M, Veg)",
-                            "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
+                        "Components": []
                     },
                     {
                         "SortOrder": 6,
@@ -508,37 +536,26 @@
                         "SortOrder": 10,
                         "Name": "Lounas",
                         "Price": null,
-                        "Components": [
-                            "Tex Mex maustettuja kasvispyöryköitä\n (A, G, ILM, L, M, Veg)",
-                            "Chilimajoneesia (A, G, L, M, Veg)",
-                            "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
+                        "Components": []
                     },
                     {
                         "SortOrder": 11,
                         "Name": "Lounas",
                         "Price": null,
-                        "Components": [
-                            "Tulista ja aromaattista kanacurrya - Madras Chicken (*, A, G, ILM, L, VS)",
-                            "Tummaa riisiä (*, G, L, M, Veg)"
-                        ]
+                        "Components": []
                     },
                     {
                         "SortOrder": 15,
                         "Name": "Paistopiste",
                         "Price": null,
-                        "Components": [
-                            "Porsaan grillipihvi (*, G, L, M)",
-                            "Mausteista sinappikastiketta (A, G, ILM, L, VS)",
-                            "Lohkoperunoita (G, ILM, L, M, Veg)",
-                            "Paahdettua porkkanaa (G, L, M, Veg)"
-                        ]
+                        "Components": []
                     }
                 ]
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.24844013648593, 25.70939269997115",
+        "Latitude": "62.24844013648593",
+        "Longitude": "25.70939269997115",
         "osoite": "Taitoniekantie 9, 40740 Jyväskylä"
     },
     {
@@ -548,18 +565,19 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23977245524492, 25.735199026951804",
+        "Latitude": "62.23977245524492",
+        "Longitude": "25.735199026951804",
         "osoite": "Pitkäkatu 1, 40100 Jyväskylä"
     },
     {
@@ -569,7 +587,7 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": "11:00–15:30",
                 "SetMenus": [
                     {
@@ -577,7 +595,8 @@
                         "Name": "Lounas",
                         "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
                         "Components": [
-                            "Porkkana-kvinoapyöryköitä (*, G, ILM, L, M, Veg), basilika-soijagurttikastiketta (A, G, ILM, L, M, Veg) ja paahdettua perunaa (*, G, ILM, L, M, Veg)"
+                            "Marokkolaisia kasvispihvejä (*, G, ILM, L, M, Veg)",
+                            "Tummaa riisiä (*, G, L, M, Veg)"
                         ]
                     },
                     {
@@ -585,7 +604,7 @@
                         "Name": "Lounas",
                         "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
                         "Components": [
-                            "Jauhelihakeittoa\n (*, A, G, ILM, L, M)"
+                            "Täyteläistä katkarapukeittoa ja tilliä\n (*, A, G, L)"
                         ]
                     },
                     {
@@ -593,7 +612,7 @@
                         "Name": "Lounas",
                         "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
                         "Components": [
-                            "Sitruunaista rapeaa kalaa (*, A, L, M), tartarjogurttia\n (*, A, G, L) ja paahdettua perunaa (*, G, ILM, L, M, Veg)"
+                            "Jauhelihapyöryköitä (*, A, L, M), ruskeaa kastiketta (*, A, L) ja keitettyjä perunoita (*, A, G, ILM, L, M, Veg)"
                         ]
                     },
                     {
@@ -601,19 +620,20 @@
                         "Name": "Jälkiruoka",
                         "Price": "Opiskelija / Jatko-opiskelija / Henkilökunta / Vierailija 1,20€",
                         "Components": [
-                            "Mansikkamoussea\n (A, G, L, M, Veg)"
+                            "Mustaherukkavispipuuroa ja vegaanista vaniljakastiketta (A, L, M, Veg)"
                         ]
                     }
                 ]
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23803813485137, 25.73555008091931",
+        "Latitude": "62.23803813485137",
+        "Longitude": "25.73555008091931",
         "osoite": "Seminaarinkatu 15 B, 40100 Jyväskylä"
     },
     {
@@ -623,18 +643,19 @@
         "Footer": "OPISKELIJARUOKAILU ON KESÄTAUOLLA 23.8. asti.\nOpiskelijaruokailu starttaa jälleen 24.8.2026 klo 11.30-13.00\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa.\nHenkilökuntamme antaa lisätietoja kysyttäessä. Kiitos ymmärryksestänne!",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.23324795889539, 25.73845530975302",
+        "Latitude": "62.23324795889539",
+        "Longitude": "25.73845530975302",
         "osoite": "Mattilanniemi 6, 40100 Jyväskylä"
     },
     {
@@ -644,18 +665,19 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.89528473001774, 27.64111552503977",
+        "Latitude": "62.89528473001774",
+        "Longitude": "27.64111552503977",
         "osoite": "Yliopistonranta 1 C, 70600 Kuopio"
     },
     {
@@ -665,18 +687,19 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. ",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.895505390986855, 27.641537242328944",
+        "Latitude": "62.895505390986855",
+        "Longitude": "27.641537242328944",
         "osoite": "Yliopistonrinne 3 70210 Kuopio"
     },
     {
@@ -684,48 +707,10 @@
         "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
-        "MenusForDays": [
-            {
-                "Date": "2026-11-28T00:00:00+00:00",
-                "LunchTime": "11:00–13:30",
-                "SetMenus": [
-                    {
-                        "SortOrder": 7,
-                        "Name": "Kasviskeitto",
-                        "Price": "Opiskelija 1,46 € / Henkilökunta 4,59€ / Vierailija 4,59 €",
-                        "Components": [
-                            "Hernesosekeittoa (*, A, G, ILM, L)",
-                            "Paahdettuja siemeniä (G, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 9,
-                        "Name": "Kasvislounas",
-                        "Price": "Opiskelija 1,87 € / Henkilökunta 5,03 € / Vierailija 5,03€",
-                        "Components": [
-                            "Välimeren juusto-kasvispataa\n (*, A, G, ILM, L)",
-                            "Luomutäysjyväpastaa\n (*, A, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 12,
-                        "Name": "Kotiruokalounas",
-                        "Price": "Opiskelija 2,95 € / Henkilökunta 6,19 € / Vierailija 6,22 €",
-                        "Components": [
-                            "Liha-makaronilaatikkoa (A, L)",
-                            "Ketsuppia (G, L, M, Veg)"
-                        ]
-                    }
-                ]
-            },
-            {
-                "Date": "2026-11-29T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            }
-        ],
+        "MenusForDays": [],
         "ErrorText": null,
-        "koordinaatit": "62.89301678467886, 27.635722185872137",
+        "Latitude": "62.89301678467886",
+        "Longitude": "27.635722185872137",
         "osoite": "Yliopistonranta 8 E, 70210 Kuopio"
     },
     {
@@ -735,19 +720,44 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\n ",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "62.891008733965705, 27.636581842230115",
+        "Latitude": "62.891008733965705",
+        "Longitude": "27.636581842230115",
         "osoite": "Savilahdentie 6, 70210 Kuopio"
+    },
+    {
+        "RestaurantName": "Cafe Snellari",
+        "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/cafe-snellari/",
+        "Latitude": "62.894475654143456",
+        "Longitude": "27.641174013492947",
+        "osoite": "Yliopistonranta 8 70210 Kuopio",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Antell Round",
+        "RestaurantUrl": "https://antell.fi/lounas/kuopio/round/",
+        "Latitude": "62.88888424175574",
+        "Longitude": "27.62812878179108",
+        "osoite": "Microkatu 1, 70211 Kuopio",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Antell Highway",
+        "RestaurantUrl": "https://antell.fi/lounas/kuopio/highway/",
+        "Latitude": "62.89048913952262",
+        "Longitude": "27.64036440322753",
+        "osoite": "Viestikatu 7, 70600 Kuopio",
+        "Lounaat": []
     },
     {
         "RestaurantName": "Reaktori",
@@ -756,37 +766,19 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Käytämme ruokien koristeena yrttejä, joita ei ole mainittu tuoteselosteessa. Kysy henkilökunnalta lisätietoja. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
-                "LunchTime": "12:00–15:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 13,
-                        "Name": "So Vegan.",
-                        "Price": "Opiskelija 3,10 € / Henkilökunta 6,62 € / Vieras 9,50 €",
-                        "Components": [
-                            "Falafelpihvejä 2kpl/annos, extra 1,50€/kpl (G, ILM, L, M, Veg)",
-                            "Tzatsikia (*, A, G, ILM, L, M, Veg)",
-                            "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 33,
-                        "Name": "So Hungry.",
-                        "Price": "Opiskelija 3,10 € / Henkilökunta 6,62 € / Vieras 9,50 €",
-                        "Components": [
-                            "Kylmäsavulohipastaa ja tilliä, kysy gluteeniton vaihtoehto (*, A, ILM, L, VS)"
-                        ]
-                    }
-                ]
+                "Date": "2026-12-05T00:00:00+00:00",
+                "LunchTime": null,
+                "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "61.45083259952387, 23.85854182556098",
+        "Latitude": "61.45083259952387",
+        "Longitude": "23.85854182556098",
         "osoite": "Korkeakoulunkatu 7 33720 Tampere"
     },
     {
@@ -796,18 +788,243 @@
         "Footer": "Ravintolassa tarjolla joka päivä myös vegaanivaihtoehto.\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
             {
-                "Date": "2026-11-28T00:00:00+00:00",
+                "Date": "2026-12-05T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             },
             {
-                "Date": "2026-11-29T00:00:00+00:00",
+                "Date": "2026-12-06T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
             }
         ],
         "ErrorText": null,
-        "koordinaatit": "61.49335716213214, 23.78000714235205",
+        "Latitude": "61.49335716213214",
+        "Longitude": "23.78000714235205",
         "osoite": "Kanslerinrinne 1 33100 Tampere"
+    },
+    {
+        "RestaurantName": "Ravintola Linna",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintola-linna",
+        "Latitude": "61.49543831770664",
+        "Longitude": "23.777809810508593",
+        "osoite": "Kalevantie 5, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Hertsi",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintola-hertsi",
+        "Latitude": "61.45008672727912",
+        "Longitude": "23.85672402584721",
+        "osoite": "Korkeakoulunkatu 4, 33720 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Konehuone",
+        "RestaurantUrl": "https://juvenes.fi/konehuone/",
+        "Latitude": "61.4490120141051",
+        "Longitude": "23.8587597977471",
+        "osoite": "Korkeakoulunkatu 6 A, 33720 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Alakuppila",
+        "RestaurantUrl": "https://juvenes.fi/alakuppila/",
+        "Latitude": "61.4941768020496",
+        "Longitude": "23.779757712276233",
+        "osoite": "Kalevantie 4, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Yläkuppila",
+        "RestaurantUrl": "https://juvenes.fi/ylakuppila/",
+        "Latitude": "61.49419460094926",
+        "Longitude": "23.779774056760914",
+        "osoite": "Kalevantie 4, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "YO Ravintola",
+        "RestaurantUrl": "https://juvenes.fi/yo-ravintola/",
+        "Latitude": "61.49419460094926",
+        "Longitude": "23.779774056760914",
+        "osoite": "Kalevantie 4, 33100 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Rata",
+        "RestaurantUrl": "https://juvenes.fi/rata/",
+        "Latitude": "61.50175606186842",
+        "Longitude": "23.802599084681347",
+        "osoite": "Uimalankatu 1 A, 33540 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Frenckell",
+        "RestaurantUrl": "https://juvenes.fi/frenckell/",
+        "Latitude": "61.50020234305936",
+        "Longitude": "23.761023513516978",
+        "osoite": "Frenckellinaukio 2 H, 33210 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Arvo",
+        "RestaurantUrl": "https://juvenes.fi/arvo/",
+        "Latitude": "61.50693942199702",
+        "Longitude": "23.822514198175334",
+        "osoite": "Arvo Ylpön katu 34, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Lea",
+        "RestaurantUrl": "https://juvenes.fi/lea/",
+        "Latitude": "61.50693942199702",
+        "Longitude": "23.822514198175334",
+        "osoite": "Arvo Ylpön katu 34, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Pikante Ravintola Pulssi",
+        "RestaurantUrl": "https://pikante.fi/toimipaikka/ravintola-finn-medi/",
+        "Latitude": "61.506373160420075",
+        "Longitude": "23.812341755846383",
+        "osoite": "Arvo Ylpön katu 4, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Misteli",
+        "RestaurantUrl": "https://pikante.fi/toimipaikka/ravintola-misteli/",
+        "Latitude": "61.504010237683275",
+        "Longitude": "23.81157285525402",
+        "osoite": "Teiskontie 35, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Campusravita",
+        "RestaurantUrl": "https://www.campusravita.fi/",
+        "Latitude": "61.50395753928296",
+        "Longitude": "23.809120691738833",
+        "osoite": "Kuntokatu 3, 33520 Tampere",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Apila",
+        "RestaurantUrl": "https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Apila/Page/Restaurant",
+        "Latitude": "65.01006991719976",
+        "Longitude": "25.519591444843385",
+        "osoite": "Kajaanintie 50, 90029 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Kanerva",
+        "RestaurantUrl": "https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kanerva/Page/Restaurant",
+        "Latitude": "65.01396762210608",
+        "Longitude": "25.513979422116588",
+        "osoite": "Peltolantie 5, 90230 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Café Juve",
+        "RestaurantUrl": "https://juvenes.fi/juve/",
+        "Latitude": "65.05918283322747",
+        "Longitude": "25.46615878226272",
+        "osoite": "Erkki Koiso-Kanttilankatu, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Kantakortteli",
+        "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/oulu/kantakortteli/",
+        "Latitude": "65.00925315086388",
+        "Longitude": "25.47050373689014",
+        "osoite": "Albertinkatu 16, 90100 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Alwari",
+        "RestaurantUrl": "https://juvenes.fi/alwari/",
+        "Latitude": "65.00902630709356",
+        "Longitude": "25.5095060062074",
+        "osoite": "Kiviharjuntie 4, 90220 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Restaurant Foobar",
+        "RestaurantUrl": "https://juvenes.fi/foobar/",
+        "Latitude": "65.05829109052121",
+        "Longitude": "25.467647052274216",
+        "osoite": "Pentti Kaiteran katu 1, 90014 Oulun yliopisto",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintolat Hilla ja Mustikka",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka",
+        "Latitude": "65.06064803477096",
+        "Longitude": "25.4651218575987",
+        "osoite": "Biologintie 5, 90014 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Kielo",
+        "RestaurantUrl": "https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kielo/Page/Restaurant",
+        "Latitude": "65.00786944556042",
+        "Longitude": "25.514925498817274",
+        "osoite": "Kajaanintie 50, 90029 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Restaurant Mara",
+        "RestaurantUrl": "https://juvenes.fi/mara/",
+        "Latitude": "65.06110900996892",
+        "Longitude": "25.468059316908796",
+        "osoite": "Erkki Koiso-Kanttilankatu, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Medisiina",
+        "RestaurantUrl": "https://juvenes.fi/medisiina/",
+        "Latitude": "65.00740184778311",
+        "Longitude": "25.52492107234973",
+        "osoite": "Aapistie 5 A, 90220 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Pekuri",
+        "RestaurantUrl": "https://ravintolapekuri.fi/lounas/",
+        "Latitude": "65.01198565698287",
+        "Longitude": "25.46805580123459",
+        "osoite": "Torikatu 15-17, 90100 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Preludi",
+        "RestaurantUrl": "https://www.uniresta.fi/preludi/",
+        "Latitude": "65.00321254059034",
+        "Longitude": "25.480151321693043",
+        "osoite": "Leevi Madetojan katu 1-3, 90140 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Restaurant Kerttu",
+        "RestaurantUrl": "https://juvenes.fi/ravintola-kerttu/",
+        "Latitude": "65.05932460679318",
+        "Longitude": "25.46617553106987",
+        "osoite": "Pentti Kaiteran katu 1, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Ravintola Voltti",
+        "RestaurantUrl": "https://juvenes.fi/voltti/",
+        "Latitude": "65.05829759083036",
+        "Longitude": "25.46673055815405",
+        "osoite": "Erkki Koiso-Kanttilankatu, 90570 Oulu",
+        "Lounaat": []
+    },
+    {
+        "RestaurantName": "Kahvila Puolukka",
+        "RestaurantUrl": "https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka/kahvila-puolukka",
+        "Latitude": "65.0606186139264",
+        "Longitude": "25.465093935732106",
+        "osoite": "Biologintie 5, 90014 Oulu",
+        "Lounaat": []
     }
 ]
