@@ -6,6 +6,20 @@ const dbPromise = SQLite.openDatabaseAsync("database.db");
 
 export async function initDatabase() {
   const db = await dbPromise;
+
+  const cols = await db.getAllAsync("PRAGMA table_info(ravintolat)");
+  const names = cols.map((c) => c.name);
+  const stale =
+    names.length > 0 &&
+    !(names.includes("RestaurantName") && names.includes("RestaurantUrl"));
+
+  if (stale) {
+    // lounaat ensin, koska siinä on viiteavain ravintolat-tauluun
+    await db.execAsync(`
+      DROP TABLE IF EXISTS lounaat;
+      DROP TABLE IF EXISTS ravintolat;
+    `);
+  }
   //luodaan ravintolat taulu jos sitä ei vielä ole
   await db.execAsync(`
         CREATE TABLE IF NOT EXISTS ravintolat (
@@ -13,7 +27,8 @@ export async function initDatabase() {
         RestaurantName TEXT NOT NULL,
         osoite TEXT,
         RestaurantUrl TEXT,
-        koordinaatit TEXT
+        Latitude TEXT,
+        Longitude TEXT
         );
     `);
 
@@ -31,6 +46,18 @@ export async function initDatabase() {
         );
     `);
 
+  const restaurantColumns = await db.getAllAsync("PRAGMA table_info(ravintolat)");
+  const restaurantColumnNames = new Set(
+    restaurantColumns.map((column) => column.name),
+  );
+
+  if (!restaurantColumnNames.has("Latitude")) {
+    await db.execAsync("ALTER TABLE ravintolat ADD COLUMN Latitude TEXT");
+  }
+  if (!restaurantColumnNames.has("Longitude")) {
+    await db.execAsync("ALTER TABLE ravintolat ADD COLUMN Longitude TEXT");
+  }
+
   /**
    * Lisätään JSON tiedot SQLITE tietokantaan.
    */
@@ -46,12 +73,13 @@ export async function initDatabase() {
       //sqlitessä siis voi näköjään tehdä itestään uniikit id:t alkioille.
       const result = await db.runAsync(
         `INSERT OR REPLACE INTO ravintolat
-                (RestaurantName, osoite, RestaurantUrl, koordinaatit)
-                VALUES (?, ?, ?, ?)`,
+                (RestaurantName, osoite, RestaurantUrl, Latitude, Longitude)
+                VALUES (?, ?, ?, ?, ?)`,
         ravintola.RestaurantName,
         ravintola.osoite ?? null,
         ravintola.RestaurantUrl ?? null,
-        ravintola.koordinaatit ?? null,
+        ravintola.Latitude ?? null,
+        ravintola.Longitude ?? null,
       );
 
       //haetaan juuri tehdyn ravintolan id
@@ -88,16 +116,6 @@ export async function initDatabase() {
   }
 }
 
-/**
- * Palauttaa SQL-tietokannasta listan ravintoloista
- * esimerkkidata (listan yksi alkio):
- * {"id": 14,
- *  "koordinaatit": null,
- *  "RestaurantName": "Bistro Mattilanniemi",
- *  "osoite": null,
- *  "RestaurantUrl": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/muut-avoimet-ravintolat/kaupungit/jyvaskyla/bistro-mattilanniemi/"
- * }
- */
 export async function getRavintolat() {
   const db = await dbPromise;
 

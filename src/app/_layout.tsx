@@ -40,7 +40,6 @@ function DatabaseGate({ children }: { children: React.ReactNode }) {
    });
  }, []);
 
-
  if (error || !dbReady) {
   return (
    <View
