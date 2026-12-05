@@ -12,6 +12,8 @@ import { BottomTabInset, Spacing } from "@/constants/theme";
 
 import { getAukiolot, getLounaat, getRavintolat } from "../../data/database";
 
+import { InfoFooter } from "@/components/info";
+
 import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
 
@@ -306,6 +308,7 @@ return (
       openName={open}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
+      ListFooterComponent={<InfoFooter />}
     />
   </View>
 );
