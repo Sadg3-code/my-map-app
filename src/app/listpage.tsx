@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -14,10 +14,6 @@ import { getAukiolot, getLounaat, getRavintolat } from "../../data/database";
 
 import { InfoFooter } from "@/components/info";
 
-import * as mod from "@/components/collapsible-list";
-console.log(Object.keys(mod));
-
-import { useLocalSearchParams } from "expo-router";
 
 //import { Ionicons } from "@expo/vector-icons";
 
@@ -128,7 +124,6 @@ export default function ListPage() {
   return acc;
   }, []);
 
-//console.log(osiot);
 
   const onAktiivinen = jarjestys !== "aakkos";
 
