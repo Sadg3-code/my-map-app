@@ -1,5 +1,16 @@
 import * as SQLite from "expo-sqlite";
-import ravintolat from "./data.json";
+import varadata from "./data.json"; // mukana oleva varakopio, käytetään vain jos haku epäonnistuu eikä tietokannassa ole mitään
+
+const DATA_URL =
+  "https://raw.githubusercontent.com/Sadg3-code/my-map-app/main/data/data.json";
+
+async function haeRavintolat() {
+  const res = await fetch(DATA_URL);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  if (!Array.isArray(data) || data.length === 0) throw new Error("Tyhjä data");
+  return data;
+}
 
 //avataan teitokanta
 const dbPromise = SQLite.openDatabaseAsync("database.db");
@@ -58,6 +69,15 @@ export async function initDatabase() {
     await db.execAsync("ALTER TABLE ravintolat ADD COLUMN Longitude TEXT");
   }
 
+  let ravintolat;
+  try {
+    ravintolat = await haeRavintolat();
+  } catch (error) {
+    console.warn("Datan haku epäonnistui:", error);
+    const rivi = await db.getFirstAsync("SELECT COUNT(*) AS maara FROM ravintolat");
+    if (rivi.maara > 0) return;   // vanha data säilyy
+    ravintolat = varadata;        // ensimmäinen käynnistys ilman verkkoa
+  }
   /**
    * Lisätään JSON tiedot SQLITE tietokantaan.
    */
