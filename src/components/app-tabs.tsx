@@ -1,33 +1,49 @@
-import { NativeTabs } from "expo-router/unstable-native-tabs";
-import { useColorScheme } from "react-native";
+import { Tabs } from "expo-router";
+import { Image, useColorScheme } from "react-native";
 
 import { Colors } from "@/constants/theme";
 
 export default function AppTabs() {
   const scheme = useColorScheme();
-  const colors = Colors[scheme === "unspecified" ? "light" : scheme];
+  const colors = Colors[scheme === "unspecified" || !scheme ? "light" : scheme];
 
   return (
-    <NativeTabs
-      backgroundColor={colors.background}
-      indicatorColor={colors.backgroundElement}
-      labelStyle={{ selected: { color: colors.text } }}
+    <Tabs
+      detachInactiveScreens={false}
+      screenOptions={{
+        headerShown: false,
+        lazy: false,
+        freezeOnBlur: false,
+        animation: "none",
+        tabBarStyle: { backgroundColor: colors.background },
+        tabBarActiveTintColor: colors.text,
+      }}
     >
-      <NativeTabs.Trigger name="index">
-        <NativeTabs.Trigger.Label>Kartta</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require("@/assets/images/tabIcons/home.png")}
-          renderingMode="template"
-        />
-      </NativeTabs.Trigger>
-
-      <NativeTabs.Trigger name="listpage">
-        <NativeTabs.Trigger.Label>Lista</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require("@/assets/images/tabIcons/explore.png")}
-          renderingMode="template"
-        />
-      </NativeTabs.Trigger>
-    </NativeTabs>
+      <Tabs.Screen
+        name="index"
+        options={{
+          title: "Home",
+          tabBarIcon: ({ color, size }) => (
+            <Image
+              source={require("@/assets/images/tabIcons/home.png")}
+              style={{ width: size, height: size, tintColor: color }}
+            />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="listpage"
+        options={{
+          title: "List Page",
+          tabBarIcon: ({ color, size }) => (
+            <Image
+              source={require("@/assets/images/tabIcons/explore.png")}
+              style={{ width: size, height: size, tintColor: color }}
+            />
+          ),
+        }}
+      />
+      <Tabs.Screen name="explore" options={{ href: null }} />
+    </Tabs>
   );
 }

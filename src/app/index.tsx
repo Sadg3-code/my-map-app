@@ -118,6 +118,7 @@ export default function App() {
         style={styles.map}
         provider={PROVIDER_GOOGLE}
         customMapStyle={hidePoiStyle}
+        showsUserLocation={!!location}
         initialRegion={{
           latitude: location?.latitude || 62.2322,
           longitude: location?.longitude || 25.7368,
@@ -125,17 +126,10 @@ export default function App() {
           longitudeDelta: 0.05,
         }}
       >
-        {location && (
-          <Marker
-            title="olet tässä"
-            coordinate={{ latitude: location.latitude, longitude: location.longitude }}
-            pinColor="blue"
-          />
-        )}
-
         {mapped.map((r) => (
           <Marker
             key={r.id}
+            image = {require("../../assets/images/food-restaurant-icon96px.png")}
             ref={(m) => {
               markerRefs.current[r.id] = m;
             }}
