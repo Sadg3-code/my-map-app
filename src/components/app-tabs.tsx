@@ -25,7 +25,7 @@ export default function AppTabs() {
           title: "Kartta",
           tabBarIcon: ({ color, size }) => (
             <Image
-              source={require("@/assets/images/tabIcons/home.png")}
+              source={require("@/assets/images/tabIcons/map.png")}
               style={{ width: size, height: size, tintColor: color }}
             />
           ),
@@ -37,13 +37,12 @@ export default function AppTabs() {
           title: "Lista",
           tabBarIcon: ({ color, size }) => (
             <Image
-              source={require("@/assets/images/tabIcons/explore.png")}
+              source={require("@/assets/images/tabIcons/layout-list.png")}
               style={{ width: size, height: size, tintColor: color }}
             />
           ),
         }}
       />
-      <Tabs.Screen name="explore" options={{ href: null }} />
     </Tabs>
   );
 }
