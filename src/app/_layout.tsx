@@ -1,25 +1,19 @@
 import { DarkTheme, DefaultTheme, ThemeProvider, useTheme } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
 import { useEffect, useState } from "react";
 import { ActivityIndicator, Text, useColorScheme, View } from 'react-native';
 import { initDatabase } from "../../data/database";
 
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
 import AppTabs from '@/components/app-tabs';
-
-
-SplashScreen.preventAutoHideAsync();
 
 
 export default function TabLayout() {
  const colorScheme = useColorScheme();
  return (
   <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-    <AnimatedSplashOverlay />
-     <DatabaseGate>
+    <DatabaseGate>
       <AppTabs />
-     </DatabaseGate>
+    </DatabaseGate>
   </ThemeProvider>
  );
 }

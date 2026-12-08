@@ -4,10 +4,10 @@ import { StyleSheet, View } from "react-native";
 import MapView, { Marker, PROVIDER_GOOGLE } from "react-native-maps";
 
 import { getRavintolat } from "../../data/database";
+import { CITIES } from "../../data/kaupungit";
+import { hidePoiStyle } from "../../data/mapstyle";
 import SearchBar, { SearchItem } from "../components/SearchBar";
 import useLocation from "../components/location";
-import { CITIES } from "../../data/kaupungit";
-import { hidePoiStyle } from "../../data/mapstyle"
 
 export default function App() {
   const [ravintolat, setRavintolat] = useState<any[]>([]);
@@ -86,6 +86,7 @@ export default function App() {
         style={styles.map}
         provider={PROVIDER_GOOGLE}
         customMapStyle={hidePoiStyle}
+        showsUserLocation={!!location}
         initialRegion={{
           latitude: location?.latitude || 62.2322,
           longitude: location?.longitude || 25.7368,
@@ -93,17 +94,10 @@ export default function App() {
           longitudeDelta: 0.05,
         }}
       >
-        {location && (
-          <Marker
-            title="olet tässä"
-            coordinate={{ latitude: location.latitude, longitude: location.longitude }}
-            pinColor="blue"
-          />
-        )}
-
         {mapped.map((r) => (
           <Marker
             key={r.id}
+            image = {require("../../assets/images/food-restaurant-icon96px.png")}
             ref={(m) => {
               markerRefs.current[r.id] = m;
             }}
