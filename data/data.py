@@ -46,7 +46,7 @@ urls = [
     ["https://juvenes.fi/juve/", "Erkki Koiso-Kanttilankatu, 90570 Oulu", "65.05918283322747, 25.46615878226272", "Café Juve"],
     ["https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/oulu/kantakortteli/", "Albertinkatu 16, 90100 Oulu", "65.00925315086388, 25.47050373689014", "Kantakortteli"],
     ["https://juvenes.fi/alwari/", "Kiviharjuntie 4, 90220 Oulu", "65.00902630709356, 25.5095060062074", "Ravintola Alwari"],
-    ["https://juvenes.fi/foobar/", "Pentti Kaiteran katu 1, 90014 Oulun yliopisto", "65.05829109052121, 25.467647052274216", "Restaurant Foobar"],
+    ["https://juvenes.fi/foobar/", "Pentti Kaiteran katu 1, 90014 Oulu", "65.05829109052121, 25.467647052274216", "Restaurant Foobar"],
     ["https://www.sodexo.fi/ravintolat/ravintolat-hilla-ja-mustikka", "Biologintie 5, 90014 Oulu", "65.06064803477096, 25.4651218575987", "Ravintolat Hilla ja Mustikka"],
     ["https://aromimenu.cgisaas.fi/PPSHPAromieMenus/FI/Default/PPSHP/Kielo/Page/Restaurant", "Kajaanintie 50, 90029 Oulu", "65.00786944556042, 25.514925498817274", "Ravintola Kielo"],
     ["https://juvenes.fi/mara/", "Erkki Koiso-Kanttilankatu, 90570 Oulu", "65.06110900996892, 25.468059316908796", "Restaurant Mara"],
