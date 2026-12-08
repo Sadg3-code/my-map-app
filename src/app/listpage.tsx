@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -10,6 +11,8 @@ import { CollapsibleList } from "@/components/collapsible-list";
 import { BottomTabInset, Spacing } from "@/constants/theme";
 
 import { getAukiolot, getLounaat, getRavintolat } from "../../data/database";
+
+import { InfoFooter } from "@/components/info";
 
 import * as mod from "@/components/collapsible-list";
 console.log(Object.keys(mod));
@@ -62,8 +65,13 @@ export default function ListPage() {
 
   const [valittuKaupunki, setValittuKaupunki] = useState<string | null>(null);
 
+  function handleValitseKaupunki(arvo: string | null) {
+    setValittuKaupunki(arvo);
+    router.setParams({ kaupunki: arvo || "" });
+  }
+
   const suodatetut = ravintolat.filter((r) => {
-      const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase());
+      const vastaaHakua = r.RestaurantName.toLowerCase().includes(haku.trim().toLowerCase()) || r.osoite.toLowerCase().includes(haku.trim().toLowerCase());
       
       const kaupunki = haeKaupunki(r.osoite);
 
@@ -291,7 +299,7 @@ return (
       </Pressable>
       <KaupunkiValikko 
         valittuKaupunki={valittuKaupunki} 
-        onValitseKaupunki={setValittuKaupunki} 
+        onValitseKaupunki={handleValitseKaupunki} 
       />
     </View>
 
@@ -300,6 +308,7 @@ return (
       openName={open}
       contentInset={insets}
       contentContainerStyle={[contentPlatformStyle, { padding: 16 }]}
+      ListFooterComponent={<InfoFooter />}
     />
   </View>
 );

@@ -82,3 +82,11 @@ Sijaintitoimintoa varten tarvitaan:
 ```bash
 npx expo install expo-location
 ```
+
+
+## Miten saat sovelluksen puhelimelle?
+Mene sovelluksen juureen ja kirjoita seuraavat komennot:
+```bash
+cd android
+./gradlew assembleRelease
+```

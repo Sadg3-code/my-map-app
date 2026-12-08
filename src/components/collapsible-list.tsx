@@ -1,4 +1,4 @@
-import { Coords, distanceInKm, formatDistance, parseCoords } from "@/components/distance-calculator";
+import { Coords, distanceInKm, formatDistance } from "@/components/distance-calculator";
 import useLocation from "@/components/location";
 import { RestaurantMenu } from "@/components/restaurant-menu";
 import { ThemedText } from "@/components/themed-text";
@@ -20,7 +20,8 @@ export type Restaurant = {
   RestaurantUrl: string;
   OpeningHours?: string; 
   Lounaat?: any[];
-  koordinaatit?: string;
+  Longitude: string;
+  Latitude: string;
 };
 
 
@@ -37,7 +38,7 @@ type RowProps = {
 
 
 function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
-  const restaurantCoords = parseCoords(item.koordinaatit);
+  const restaurantCoords = { latitude: parseFloat(item.Latitude), longitude: parseFloat(item.Longitude) };
   const distance =
     userLocation && restaurantCoords
       ? formatDistance(distanceInKm(userLocation, restaurantCoords))
@@ -56,8 +57,8 @@ function RestaurantRow({ item, expanded, onToggle, userLocation }: RowProps) {
      <ThemedText style={styles.name}>{item.RestaurantName}</ThemedText>
           <ThemedText style={styles.hours}>
           {[
-      item.OpeningHours ? `Open ${item.OpeningHours}` : null,
-      distance ? `${distance} away` : "Location unknown",
+      item.OpeningHours ? `Avoinna ${item.OpeningHours}` : null,
+      distance ? `${distance} päässä` : "Sijaintitietoja ei saatavilla",
     ]
       .filter(Boolean)
       .join(" · ")}
