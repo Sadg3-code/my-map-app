@@ -17,7 +17,7 @@ export function InfoFooter() {
       {auki && (
         <View style={styles.content}>
           <Text style={styles.text}>
-            Ruokalistat ja aukioloajat: Semma Oy sekä Compass Group Finland (Food & Co)
+            Ruokalistat ja aukioloajat: Semma Oy, Compass Group Finland (Food & Co) ja Unica Oy
           </Text>
           <Text style={styles.text}>
             Ei kaupalliseen käyttöön
