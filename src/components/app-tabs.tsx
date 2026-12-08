@@ -22,7 +22,7 @@ export default function AppTabs() {
       <Tabs.Screen
         name="index"
         options={{
-          title: "Home",
+          title: "Kartta",
           tabBarIcon: ({ color, size }) => (
             <Image
               source={require("@/assets/images/tabIcons/home.png")}
@@ -34,7 +34,7 @@ export default function AppTabs() {
       <Tabs.Screen
         name="listpage"
         options={{
-          title: "List Page",
+          title: "Lista",
           tabBarIcon: ({ color, size }) => (
             <Image
               source={require("@/assets/images/tabIcons/explore.png")}

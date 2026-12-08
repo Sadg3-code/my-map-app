@@ -7,6 +7,7 @@ import { initDatabase } from "../../data/database";
 import AppTabs from '@/components/app-tabs';
 
 
+
 export default function TabLayout() {
  const colorScheme = useColorScheme();
  return (
