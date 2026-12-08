@@ -15,8 +15,6 @@ import { getAukiolot, getLounaat, getRavintolat } from "../../data/database";
 import { InfoFooter } from "@/components/info";
 
 
-//import { Ionicons } from "@expo/vector-icons";
-
   function weekdayOf(pvm: string) {
   return new Date(pvm.slice(0, 10) + "T00:00:00Z").getUTCDay();
 }
