@@ -1,6 +1,6 @@
 import { useFocusEffect, useGlobalSearchParams, useRouter } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { StyleSheet, View } from "react-native";
+import { Image, StyleSheet, View } from "react-native";
 import MapView, { Marker, PROVIDER_GOOGLE } from "react-native-maps";
 
 import { getRavintolat } from "../../data/database";
@@ -129,7 +129,6 @@ export default function App() {
         {mapped.map((r) => (
           <Marker
             key={r.id}
-            image = {require("../../assets/images/food-restaurant-icon96px.png")}
             ref={(m) => {
               markerRefs.current[r.id] = m;
             }}
@@ -139,7 +138,12 @@ export default function App() {
             onCalloutPress={() =>
               router.push({ pathname: "/listpage", params: { open: r.RestaurantName } })
             }
-          />
+          >
+            <Image
+              source={require("../../assets/images/food-restaurant-icon96px.png")}
+              style={styles.markerImage}
+            />
+          </Marker>
         ))}
       </MapView>
 
@@ -151,4 +155,5 @@ export default function App() {
 const styles = StyleSheet.create({
   container: { flex: 1 },
   map: { width: "100%", height: "100%" },
+  markerImage: { width: 32, height: 32 }
 });
