@@ -36,9 +36,11 @@ npx expo install expo-location
 ```
 
 
-## Miten saat sovelluksen puhelimelle?
-Mene sovelluksen juureen ja kirjoita seuraavat komennot:
+## Miten saan sovelluksen puhelimelle? (Vain android)
+Mene kloonatun repon juureen ja kirjoita seuraavat komennot:
 ```bash
 cd android
 ./gradlew assembleRelease
 ```
+
+APK tiedosto löytyy polusta android/app/build/outputs/apk/release/app-release.ap
