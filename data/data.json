@@ -6,37 +6,6 @@
         "Footer": "Piaton salaatti- ja keittobuffet löytyy kahvilan edustalta. Keitto- ja salaattilounaan voi maksaa kahvilan kassalle. Keittolounas klo 10.30-14.00",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": [
-                    {
-                        "SortOrder": 22,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Porkkanapihvejä (A, G, ILM, L, M)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 26,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Nakkistroganoffia (*, A, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 29,
-                        "Name": "From the table",
-                        "Price": null,
-                        "Components": [
-                            "Paneroitua kampelafileetä feta-pinaattitäytteellä\n (A, G)",
-                            "Paahdettuja juureksia (G, L, M, Veg)"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -53,32 +22,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": [
-                    {
-                        "SortOrder": 5,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Kookos-tofukorma (G, Veg, KELA)",
-                            "Riisiä (G, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 9,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": [
-                            "Jauhelihakastiketta (M, KELA)",
-                            "Cappelli pastaa (Veg, KELA)",
-                            "Jauhelihakastiketta (gluteeniton) (M, G, KELA)",
-                            "Fusilli pastaa (gluteeniton) (M, G, Veg)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -380,11 +323,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -401,11 +339,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -424,11 +357,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -446,11 +374,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -467,11 +390,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -501,11 +419,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -522,42 +435,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": [
-                    {
-                        "SortOrder": 3,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 6,
-                        "Name": null,
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 10,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 11,
-                        "Name": "Lounas",
-                        "Price": null,
-                        "Components": []
-                    },
-                    {
-                        "SortOrder": 15,
-                        "Name": "Paistopiste",
-                        "Price": null,
-                        "Components": []
-                    }
-                ]
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -603,7 +480,7 @@
                         "Name": "Paistopiste",
                         "Price": null,
                         "Components": [
-                            "Possunleike keittiön tapaan (A, L, M)",
+                            "Porsaan grillipihvi (A, L, M)",
                             "Bearnaisea\n (A, G)",
                             "Lohkoperunoita (G, ILM, L, M, Veg)",
                             "Paahdettua porkkanaa (G, L, M, Veg)"
@@ -624,11 +501,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -645,48 +517,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": "11:00–15:30",
-                "SetMenus": [
-                    {
-                        "SortOrder": 25,
-                        "Name": "Lounas",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": [
-                            "Rapeita kasvispuikkoja (*, G, L, M, Veg)",
-                            "Harissagurttia (A, G, ILM, L, M, Veg)",
-                            "Perunamuusia (*, A, G, ILM, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 26,
-                        "Name": "Lounas",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": [
-                            "Juustoista riistakeittoa (A, G, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 27,
-                        "Name": "Lounas",
-                        "Price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-                        "Components": [
-                            "Rapeita kalapuikkoja\n (*, A, L, M)",
-                            "Tartarjogurttia\n (*, A, G, L)",
-                            "Perunamuusia (*, A, G, ILM, L)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 30,
-                        "Name": "Jälkiruoka",
-                        "Price": "Opiskelija / Jatko-opiskelija / Henkilökunta / Vierailija 1,20€",
-                        "Components": [
-                            "Vaniljamoussea ja herukkaa (A, L)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -730,11 +560,6 @@
         "Footer": "OPISKELIJARUOKAILU ON KESÄTAUOLLA 23.8. asti.\nOpiskelijaruokailu starttaa jälleen 24.8.2026 klo 11.30-13.00\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa.\nHenkilökuntamme antaa lisätietoja kysyttäessä. Kiitos ymmärryksestänne!",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -751,11 +576,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -785,11 +605,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -806,11 +621,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\n ",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -853,11 +663,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Käytämme ruokien koristeena yrttejä, joita ei ole mainittu tuoteselosteessa. Kysy henkilökunnalta lisätietoja. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -874,11 +679,6 @@
         "PriceHeader": null,
         "Footer": "Ravintolassa tarjolla joka päivä myös vegaanivaihtoehto.\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1121,11 +921,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1175,39 +970,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": "10:30–14:45",
-                "SetMenus": [
-                    {
-                        "SortOrder": 16,
-                        "Name": "ASEMA 2 10.30-18.00",
-                        "Price": "3,10 / 7,90 / 9,90",
-                        "Components": [
-                            "Juures-kvinoapihvejä (*, A, G, ILM, L, M, Veg, VS)",
-                            "Hummuksella maustettua kauragurttia (*, A, G, ILM, L, M, Veg, VS)",
-                            "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 22,
-                        "Name": "ASEMA 2  10.30-18.00",
-                        "Price": "3,10 / 7,90 / 9,90",
-                        "Components": [
-                            "Marry me - juustoista broilerikastiketta  (*, A, G, ILM, L)",
-                            "Riisiä (*, G, L, M, Veg)"
-                        ]
-                    },
-                    {
-                        "SortOrder": 24,
-                        "Name": "Vegaaninen Brunssi Klo 11.00-15.00",
-                        "Price": "5,90 / 13,50",
-                        "Components": [
-                            "Rucolaa ja jääsalaattia, Tomaattia, kurkkua, Marinoituja baby porkkanoita, Marinoituja oliiveja, Hedelmää, Pannuperunoita, Tofukokkelia (sis herkkusieniä ja kesäkurpitsaa) Tex Mex pyöryköitä, Paneroituja kukkakaali-wingsejä, Lime- aiolia, Ohukaisia, mansikkahilloa ja Kauravaahtoa, Smoothie, Omena-kaneli tuorepuuroa, Vegaaninen croissant, Talon suklaa-pähkinälevite, Talon leipää, Hummusta ()"
-                        ]
-                    }
-                ]
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": "11:00–15:45",
                 "SetMenus": [
@@ -1243,11 +1005,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": "11:00–16:00",
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1264,11 +1021,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": "11:00–15:00",
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1287,11 +1039,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": "11:00–15:00",
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1308,11 +1055,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. *Hinnat opiskelija/henkilökunta/muut asiakkaat",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1331,11 +1073,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.\n*Hinnat opiskelija/henkilökunta/muut asiakkaat",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1352,11 +1089,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan ravintolassa tarjolla olevan ruoan soveltuvuuden omaan ruokavalioon. Kiitos ymmärryksestänne.\n\n*Hinnat opiskelija/polkuopinnot/talon henkilökunta/muut asiakkaat.",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1375,11 +1107,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.\n\n*Hinnat opiskelija/henkilökunta/muut asiakkaat",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1396,11 +1123,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n*Hinnat opiskelija/jatko-opiskelija/henkilökunta/muut asiakkaat",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1547,11 +1269,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1568,11 +1285,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. ",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
@@ -1591,11 +1303,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
             {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -1612,21 +1319,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestä.",
         "MenusForDays": [
-            {
-                "Date": "2026-12-12T00:00:00+00:00",
-                "LunchTime": "11:30–14:00",
-                "SetMenus": [
-                    {
-                        "SortOrder": 9,
-                        "Name": null,
-                        "Price": null,
-                        "Components": [
-                            "Jauhelihalasagnea (A, L, VS)",
-                            "Italialaisia kasvispyöryköitä (*, A, G, ILM, L, M, Veg, VS)"
-                        ]
-                    }
-                ]
-            },
             {
                 "Date": "2026-12-13T00:00:00+00:00",
                 "LunchTime": null,
