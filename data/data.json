@@ -105,11 +105,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -137,11 +132,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
         "MenusForDays": [
-            {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": "11:00–15:30",
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
@@ -193,11 +183,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.  ",
         "MenusForDays": [
             {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -214,11 +199,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\n ",
         "MenusForDays": [
-            {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
@@ -260,11 +240,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Käytämme ruokien koristeena yrttejä, joita ei ole mainittu tuoteselosteessa. Kysy henkilökunnalta lisätietoja. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne.",
         "MenusForDays": [
-            {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
@@ -518,11 +493,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -572,11 +542,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": "11:00–14:45",
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": "11:00–15:45",
                 "SetMenus": []
@@ -593,11 +558,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": "11:00–16:00",
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
@@ -616,11 +576,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": "11:00–15:00",
-                "SetMenus": []
-            },
-            {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -637,11 +592,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2026-12-26T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
             {
                 "Date": "2026-12-27T00:00:00+00:00",
                 "LunchTime": null,
