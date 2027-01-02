@@ -65,6 +65,51 @@
                         ]
                     }
                 ]
+            },
+            {
+                "Date": "2027-01-08T00:00:00+00:00",
+                "LunchTime": "10:45–14:00",
+                "SetMenus": [
+                    {
+                        "SortOrder": 5,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Vegepyörykät (M, L, G, Veg)",
+                            "Kurkkutsatsikia (L, G, KELA)",
+                            "Kuorellisia paahdettuja perunoita (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 7,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Vegepyörykät (M, L, G, Veg)",
+                            "Kurkkutsatsikia (vegaaninen) (M, G)",
+                            "Kuorellisia paahdettuja perunoita (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 9,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kirjolohinuggetteja (M, G, KELA, *)",
+                            "Kurkkutsatsikia (L, G, KELA)",
+                            "Kuorellisia paahdettuja perunoita (G, Veg)"
+                        ]
+                    },
+                    {
+                        "SortOrder": 10,
+                        "Name": "Lounas",
+                        "Price": null,
+                        "Components": [
+                            "Kanaa ja kasviksia teriyakikastikkeessa (M, G, KELA)",
+                            "Riisiä (G, Veg)"
+                        ]
+                    }
+                ]
             }
         ],
         "ErrorText": null,
@@ -156,11 +201,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": null,
-                "SetMenus": []
-            },
-            {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -194,11 +234,6 @@
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\t                         \n\t\t\t\t\t\n\n",
         "MenusForDays": [
             {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "11:00–14:00",
-                "SetMenus": []
-            },
-            {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": "11:00–15:30",
                 "SetMenus": []
@@ -220,11 +255,6 @@
         "PriceHeader": null,
         "Footer": "OPISKELIJARUOKAILU ON KESÄTAUOLLA 23.8. asti.\nOpiskelijaruokailu starttaa jälleen 24.8.2026 klo 11.30-13.00\nHuomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa.\nHenkilökuntamme antaa lisätietoja kysyttäessä. Kiitos ymmärryksestänne!",
         "MenusForDays": [
-            {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "10:30–13:00",
-                "SetMenus": []
-            },
             {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": null,
@@ -280,11 +310,6 @@
         "PriceHeader": null,
         "Footer": "Huomioithan, että ravintolassa käytetyt raaka-aineet saattavat vaihtua suunnitellusta ja siten verkkosivuilla julkaistut dieettimerkinnät ja tuoteselosteet voivat poiketa todellisesta tarjonnasta. Kehotamme allergisia henkilöitä aina tarkastamaan tarjotun ruuan soveltuvuus omaan ruokavalioon ravintolassa. Kiitos ymmärryksestänne. \n\n\n\n ",
         "MenusForDays": [
-            {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "10:30–14:00",
-                "SetMenus": []
-            },
             {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": null,
@@ -578,11 +603,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "10:30–14:00",
-                "SetMenus": []
-            },
-            {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": null,
                 "SetMenus": []
@@ -637,11 +657,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "10:30–19:45",
-                "SetMenus": []
-            },
-            {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": "11:00–14:45",
                 "SetMenus": []
@@ -663,11 +678,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "11:00–18:00",
-                "SetMenus": []
-            },
             {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": "11:00–16:00",
@@ -691,11 +701,6 @@
         "Footer": null,
         "MenusForDays": [
             {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "10:30–15:00",
-                "SetMenus": []
-            },
-            {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": "11:00–15:00",
                 "SetMenus": []
@@ -717,11 +722,6 @@
         "PriceHeader": null,
         "Footer": null,
         "MenusForDays": [
-            {
-                "Date": "2027-01-01T00:00:00+00:00",
-                "LunchTime": "10:30–15:00",
-                "SetMenus": []
-            },
             {
                 "Date": "2027-01-02T00:00:00+00:00",
                 "LunchTime": null,
